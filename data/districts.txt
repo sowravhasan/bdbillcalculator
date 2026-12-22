@@ -1,4 +1,4 @@
-﻿Dhaka ঢাকা|Dhaka ঢাকা,Faridpur ফরিদপুর,Gazipur গাজীপুর,Gopalganj গোপালগঞ্জ,Kishoreganj কিশোরগঞ্জ,Madaripur মাদারীপুর,Manikganj মানিকগঞ্জ,Munshiganj মুন্সিগঞ্জ,Narayanganj নারায়ণগঞ্জ,Narsingdi নরসিংদী,Rajbari রাজবাড়ী,Shariatpur শরীয়তপুর,Tangail টাঙ্গাইল
+Dhaka ঢাকা|Dhaka ঢাকা,Faridpur ফরিদপুর,Gazipur গাজীপুর,Gopalganj গোপালগঞ্জ,Kishoreganj কিশোরগঞ্জ,Madaripur মাদারীপুর,Manikganj মানিকগঞ্জ,Munshiganj মুন্সিগঞ্জ,Narayanganj নারায়ণগঞ্জ,Narsingdi নরসিংদী,Rajbari রাজবাড়ী,Shariatpur শরীয়তপুর,Tangail টাঙ্গাইল
 Chattogram চট্টগ্রাম|Bandarban বান্দরবান,Brahmanbaria ব্রাহ্মণবাড়িয়া,Chandpur চাঁদপুর,Chattogram চট্টগ্রাম Chittagong,Cumilla কুমিল্লা Comilla,Cox’s_Bazar কক্সবাজার, Feni ফেনী,Khagrachhari খাগড়াছড়ি,Lakshmipur লক্ষ্মীপুর,Noakhali নোয়াখালী,Rangamati রাঙ্গামাটি
 Barishal বরিশাল|Barguna বরগুনা,Barishal বরিশাল Barisal,Bhola ভোলা,Jhalakathi ঝালকাঠি,Patuakhali পটুয়াখালী,Pirojpur পিরোজপুর
 Khulna খুলনা|Bagerhat বাগেরহাট,Chuadanga চুয়াডাঙ্গা,Jashore যশোর Jessore,Jhenaidah ঝিনাইদহ,Khulna খুলনা,Kushtia কুষ্টিয়া,Magura মাগুরা,Meherpur মেহেরপুর,Narail নড়াইল,Satkhira সাতক্ষীরা

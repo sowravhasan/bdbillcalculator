@@ -1,4 +1,4 @@
-﻿LT-A|Household|আবাসিক|42
+LT-A|Household|আবাসিক|42
 LT-B|Irrigation and farm pumps|সেচ ও কৃষি পাম্প|42 604
 LT-C1|Small industry|ক্ষুদ্র শিল্প|48 1273 1145 1527
 LT-C2|Construction|নির্মাণ|120 1809

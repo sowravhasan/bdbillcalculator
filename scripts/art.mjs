@@ -1,4 +1,4 @@
-﻿import sharp from "sharp";
+import sharp from "sharp";
 import fs from "node:fs";
 import { createRequire } from "node:module";
 const lucide = createRequire(import.meta.url)("lucide-react");

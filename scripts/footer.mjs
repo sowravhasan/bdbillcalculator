@@ -1,4 +1,4 @@
-﻿import {server} from './server.mjs'
+import {server} from './server.mjs'
 import {chromium} from 'playwright'
 import {parseHTML} from 'linkedom'
 import fs from 'node:fs'

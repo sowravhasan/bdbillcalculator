@@ -1,4 +1,4 @@
-﻿export const tasks = [
+export const tasks = [
   [
     "bill",
     "Understand your bill",

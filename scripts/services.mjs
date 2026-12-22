@@ -1,4 +1,4 @@
-﻿import { chromium } from "playwright";
+import { chromium } from "playwright";
 import { AxeBuilder } from "@axe-core/playwright";
 import { server } from "./server.mjs";
 import fs from "node:fs";

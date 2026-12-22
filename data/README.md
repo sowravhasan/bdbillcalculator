@@ -1,4 +1,4 @@
-﻿# Electricity data • 22 December 2026
+# Electricity data • 22 December 2026
 All amounts in the tariff records are integer paisa per kWh except demand in taka per sanctioned kW per month. LT-A uses steps with cumulative upper limits and null for the last bound. Other prices are flat, off-peak, optional super off-peak and peak in that order. Null financial fields mean unverified. The order and correction are separate source records. Page locators refer to the scanned document. See reports/tariff-sources.md.
 
 sources records the leads, URL probes and manual evidence. HTTP success alone does not verify a claim. claims connects the editorial text and review dates to source_ids. geography contains 64 district records and one historical locality, separate from the 80 PBS directory entries. Unknown coverage is not a negative match. contacts separates hours, network and cost. procedures are preparation lists. meters contains no approved keypad codes. examples are scenarios, test_fixtures are historical checks. images and articles index project assets.

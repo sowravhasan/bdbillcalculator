@@ -1,4 +1,4 @@
-﻿// 00:05 Bangladesh time on January 1. Only configured Git deployments rebuild.
+// 00:05 Bangladesh time on January 1. Only configured Git deployments rebuild.
 export const config = { schedule: "5 18 31 12 *" };
 export default async function refreshCalendar() {
   const hook = process.env.YEARLY_BUILD_HOOK;

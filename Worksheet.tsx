@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 import { useState } from "react";
 import { version, bill, num, recharge, tariff } from "./engine";
 type Values = number[];
