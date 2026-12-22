@@ -2,6 +2,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Menu, Moon, Sun, X, ChevronDown } from "lucide-react";
 import { num, bill } from "./engine";
+import { enableBangla, disableBangla } from "./bn-mode";
 const nav = [
   "/",
   "/bangladesh-electricity-rates-2026",
@@ -15,7 +16,34 @@ export function Header({ path, tools }: { path: string; tools: string[][] }) {
   const bn = path === "bn",
     [open, O] = useState(false),
     [night, D] = useState(false),
+    [bangla, setBangla] = useState(bn),
     toggle = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (bn) return;
+    try {
+      if (localStorage.bdLang === "bn") {
+        setBangla(true);
+        // Wait for load + idle so lazy components finish hydrating first;
+        // translating their text earlier causes React hydration mismatches.
+        const start = () => {
+          if ("requestIdleCallback" in window)
+            requestIdleCallback(() => void enableBangla(), { timeout: 3000 });
+          else setTimeout(() => void enableBangla(), 1200);
+        };
+        if (document.readyState === "complete") start();
+        else window.addEventListener("load", start, { once: true });
+      }
+    } catch {}
+  }, [bn]);
+  const switchLang = () => {
+    const next = !bangla;
+    setBangla(next);
+    try {
+      localStorage.bdLang = next ? "bn" : "en";
+    } catch {}
+    if (next) void enableBangla();
+    else disableBangla();
+  };
   useEffect(() => {
     try {
       D(localStorage.theme === "dark");
@@ -115,9 +143,29 @@ export function Header({ path, tools }: { path: string; tools: string[][] }) {
           ))}
         </nav>
         <div className="flex items-center">
-          <a className="lang" href={bn ? "/" : "/bn"}>
-            {bn ? "EN" : "বাংলা"}
-          </a>
+          {bn ? (
+            <a
+              className="lang"
+              href="/"
+              onClick={() => {
+                try {
+                  localStorage.bdLang = "en";
+                } catch {}
+              }}
+            >
+              EN
+            </a>
+          ) : (
+            <button
+              type="button"
+              className="lang"
+              aria-label={bangla ? "Switch to English" : "বাংলায় দেখুন"}
+              aria-pressed={bangla}
+              onClick={switchLang}
+            >
+              {bangla ? "EN" : "বাংলা"}
+            </button>
+          )}
           <button
             aria-label={bn ? "থিম" : "Toggle dark mode"}
             onClick={() => {
@@ -152,6 +200,7 @@ export function Clear({ bn }: { bn: boolean }) {
         localStorage.removeItem("darkMode");
         localStorage.removeItem("bdb");
         localStorage.removeItem("theme");
+      localStorage.removeItem("bdLang");
         location.reload();
       }}
     >

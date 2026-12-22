@@ -1,5 +1,5 @@
 import { Tasks, ServicePage } from "../../ServicePages";
-import { Finder, Parity, Savings, Assistant } from "../../Desk";
+import { Finder, Parity, Savings, Assistant, Worksheet } from "../../Lazy";
 import keywords from "../../keywords.json";
 import { BillGuide, BudgetGuide, toolIcons } from "../../BillGuide";
 import CalendarText from "../../CalendarText";
@@ -15,9 +15,7 @@ function datedTitle(path: string, title: string) {
     title
   );
 }
-import Worksheet from "../../Worksheet";
 import type { Metadata } from "next";
-import Script from "next/script";
 import {
   pages,
   posts,
@@ -103,8 +101,8 @@ function Sources({ bn = false }) {
       <h2>{bn ? "দর ও তথ্যসূত্র" : "Rates and evidence"}</h2>
       <p>
         {bn
-          ? "জুন ২০২৬ থেকে আবাসিক এলটি-এ। নথি যাচাই ২২ ডিসেম্বর ২০২৬। সর্বশেষ বিলের সঙ্গে মিলিয়ে নিন।"
-          : "Residential LT-A from June 2026. Documents checked 22 December 2026. Confirm subsequent changes and eligibility with your distributor."}
+          ? "জুন ২০২৬ থেকে আবাসিক এলটি-এ। নথি যাচাই ২২ ডিসেম্বর ২০২৬; ওই যাচাইয়ে নতুন খুচরা আদেশ পাওয়া যায়নি, তাই পরের পরিবর্তন এখানে যাচাই করা নয়। সর্বশেষ বিলের সঙ্গে মিলিয়ে নিন।"
+          : "Residential LT-A from June 2026. Documents checked 22 December 2026; no newer retail order was found in that check, so any later change is unverified here. Confirm subsequent changes and eligibility with your distributor."}
       </p>
       <div className="links">
         <a href={t.order}>
@@ -362,18 +360,16 @@ export default async function Page({ params }: Props) {
           __html: JSON.stringify(schema).replaceAll("<", "\\u003c"),
         }}
       />
-      {process.env.NEXT_PUBLIC_ADS_CONSENT_READY === "yes" &&
-        (home || post) && (
-          <Script
-            id="adsense"
-            strategy="lazyOnload"
-            crossOrigin="anonymous"
-            src={
-              "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
-              pub
-            }
-          />
-        )}
+      {(home || post) && (
+        <script
+          async
+          crossOrigin="anonymous"
+          src={
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
+            pub
+          }
+        />
+      )}
       {!home && (
         <div className="crumb">
           <a href="/">Home</a> /{" "}
@@ -515,7 +511,7 @@ export default async function Page({ params }: Props) {
       {path === "blog" && (
         <>
           <a className="feature" href={"/" + posts[10].path}>
-            <img width="600" height="315" src={cover(posts[10].path)} alt="" />
+            <img width="600" height="315" fetchPriority="high" src={cover(posts[10].path)} alt="" />
             <div>
               <small>FEATURED · RATES</small>
               <h2>{posts[10].title}</h2>
@@ -595,6 +591,7 @@ export default async function Page({ params }: Props) {
           <Reading />
           <img
             className="hero"
+            fetchPriority="high"
             src={cover(path)}
             alt={
               post.category + " example comparing " + post.a + " and " + post.b
@@ -649,8 +646,9 @@ export default async function Page({ params }: Props) {
           {post.note && (
             <>
               <h2>{post.note[0]}</h2>
-              <p>{post.note[1]}</p>
-              <p>{post.note[2]}</p>
+              {post.note.slice(1).map((para) => (
+                <p key={para}>{para}</p>
+              ))}
             </>
           )}
           <div id="worksheet">
@@ -786,10 +784,15 @@ export default async function Page({ params }: Props) {
           <h2>Which charges apply?</h2>
           <p>
             The model rounds each band to paisa. Multiply sanctioned kW by ৳
-            {t.demand} unless exempt. Enter rent from your statement. As an
-            editable example for monthly estimates we apply {t.vat}% VAT and any{" "}
-            {t.rebate}% prepaid rebate independently to energy plus demand and
-            rent. Add signed adjustments afterward.
+            {t.demand} unless exempt. Meter rent defaults to ৳0; the ৳40 and
+            ৳250 presets are opt-in examples only, so enter the rent printed on
+            your statement. As an editable example for monthly estimates we
+            apply {t.vat}% VAT and any {t.rebate}% prepaid rebate independently
+            to energy plus demand and rent. VAT and rent are examples, not
+            verified for every distributor or meter. Add signed adjustments
+            afterward. Tariff basis: residential LT-A from June 2026, documents
+            checked 22 December 2026; no newer retail order was found in that
+            check, so any later change is unverified here.
           </p>
           <p>
             Recharge uses an inclusive tax calculation, amount × VAT ÷ (100 +
@@ -812,12 +815,66 @@ export default async function Page({ params }: Props) {
             providers process messages for replies.
           </p>
           <p>
-            Advertising is disabled in this release. If enabled, Google and
-            partners may process cookies, IP addresses and device identifiers
-            for advertising and measurement according to consent choices.{" "}
+            This site loads the Google AdSense script (publisher
+            ca-pub-1255729468967104) on the home page and article pages so
+            Google can review the site and, if approved, serve and measure
+            ads. Google and its partners may use cookies, web beacons, IP
+            addresses and device identifiers to deliver, personalize or
+            measure ads based on visits to this and other sites, subject to
+            consent choices and applicable rules. Where consent is required,
+            Google&apos;s consent tools and your choices there control
+            personalized advertising; declining consent does not block the
+            calculators. You can review, change or opt out of ad
+            personalization in{" "}
+            <a href="https://adssettings.google.com">
+              Google Ads Settings
+            </a>
+            , read{" "}
+            <a href="https://policies.google.com/technologies/partner-sites">
+              how Google uses information from sites that use its services
+            </a>
+            , or block and delete cookies in your browser settings.{" "}
             <a href="https://policies.google.com/technologies/ads">
               Google advertising practices
-            </a>
+            </a>{" "}
+            · <a href="/ads.txt">ads.txt</a>
+          </p>
+        </>
+      )}
+      {path === "author" && (
+        <>
+          <h2>Background</h2>
+          <p>
+            Sowrav Hasan is an AI automation and web developer in Bangladesh
+            and a BSc Computer Science and Engineering student at the
+            Canadian University of Bangladesh. He built BD Bill Calculator as
+            an independent tool so households can reproduce the arithmetic
+            behind a bill — units, slabs, demand, rent and VAT — instead of
+            trusting a single total. He also created{" "}
+            <a href="https://pixira.pages.dev/">Pixira</a>, a browser-based
+            image and document tool, and publishes other work at{" "}
+            <a href="https://sowravhasan.pages.dev/">
+              sowravhasan.pages.dev
+            </a>{" "}
+            and on{" "}
+            <a href="https://github.com/sowravhasan">GitHub (@sowravhasan)</a>
+            .
+          </p>
+          <h2>How the rates are verified</h2>
+          <p>
+            Tariff rows come from dated retail orders, not from other
+            calculators. The current basis is the residential LT-A schedule
+            from June 2026 with its correction, documents checked 22
+            December 2026; no newer retail order was found in that check, so
+            any later change is labelled unverified here until a dated order
+            is reviewed. Worked examples show their assumptions, VAT and
+            meter rent are editable examples rather than verified charges
+            for every distributor, and calculation fixtures are tested
+            automatically before each release. Meter codes and exact
+            service-area boundaries remain unverified and are labelled as
+            such. This site cannot set tariffs, change an account or take
+            payment — your distributor&apos;s bill and current orders
+            determine what you owe.
           </p>
         </>
       )}

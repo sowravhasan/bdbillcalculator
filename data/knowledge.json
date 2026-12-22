@@ -3438,7 +3438,12 @@
   "question_bn": "বাড়িওয়ালার ফ্ল্যাট রেট মিলাব কীভাবে?",
   "aliases": [
    "bariwala",
-   "vara bill"
+   "vara bill",
+   "ভাড়াটিয়া",
+   "ভাড়াটিয়া বিল",
+   "সাবমিটার",
+   "submeter",
+   "tenant"
   ],
   "answer_en": "Align dates, multiply submeter units by the agreed rate, then reconcile all rooms and common use to the main bill. Ask for the allocation in writing.",
   "answer_bn": "একই তারিখে সাবমিটারের ইউনিট চুক্তির দরে গুণ করুন। সব ঘর ও যৌথ ব্যবহার মূল বিলের সঙ্গে মেলান। লিখিত ভাগ চান।",
@@ -3630,7 +3635,11 @@
   "question_bn": "রিচার্জ করেছি মিটারে কম টাকা কেন?",
   "aliases": [
    "recharge kom",
-   "meter e kom"
+   "meter e kom",
+   "প্রিপেইড",
+   "প্রিপেইড মিটার",
+   "prepaid",
+   "prepaid meter"
   ],
   "answer_en": "Compare receipt VAT, first monthly demand and rent, prior debt and rebate. Check the balance before and after separately.",
   "answer_bn": "রসিদে ভ্যাট, মাসের প্রথম ডিমান্ড ও ভাড়া, পুরোনো দেনা ও রেয়াত মিলিয়ে নিন। আগের ও পরের ব্যালেন্স আলাদা দেখুন।",

@@ -12,9 +12,7 @@ const files = fs
 fs.mkdirSync("out/share/services", { recursive: true });
 let urls = "",
   items = "",
-  rules = fs
-    .readFileSync("public/_redirects", "utf8")
-    .replace("/?mode=appliances", "/appliance-calculator");
+  rules = fs.readFileSync("public/_redirects", "utf8");
 for (const file of files) {
   const { document } = parseHTML(fs.readFileSync(d + file, "utf8")),
     url = document.querySelector("link[rel=canonical]").href;
@@ -81,6 +79,10 @@ const variants = rules
   .join("\n");
 fs.writeFileSync(
   d + "_redirects",
+  // /Ads.txt stays a NON-forced 301 on purpose: Netlify serves the ads.txt
+  // file for both cases (verified identical live 2026-12-22), and forcing it
+  // risks a case-insensitive self-redirect loop. Documented exception --
+  // see docs/security-headers.md. Do not change to 301!.
   variants + "\n" + rules + "\n/index / 301!\n/Ads.txt /ads.txt 301\n",
 );
 console.log(files.length, "canonical pages");

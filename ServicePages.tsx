@@ -9,7 +9,7 @@ import {
   Paperwork,
   Parity,
   Savings,
-} from "./Desk";
+} from "./Lazy";
 import history from "./data/update_history.json";
 import kb from "./data/knowledge.json";
 import {
@@ -162,6 +162,36 @@ export function ServicePage({ path }: { path: string }) {
             </p>
             <Cite ids={["order", "amend", "prepaid"]} />
           </section>
+          <section className="desk">
+            <h2>Shared meter and tenants · সাবমিটার ও ভাড়াটিয়া</h2>
+            <p>
+              Worked example: the main meter records 320 units. Room A reports
+              120, Room B reports 160 and measured common use (pump, stairs)
+              is 25, leaving 15 units unexplained. Do not price a tenant
+              share until that gap is explained — a room read three days
+              early at five units a day would explain it exactly. If the
+              rooms then agree to split only the measured common use equally,
+              the allocated totals are 132.5 and 172.5 units. Pricing each
+              room as a separate lifeline home understates a single combined
+              LT-A account, because the higher bands apply to the combined
+              consumption.
+            </p>
+            <p>
+              VAT and meter rent in these examples are editable illustrations:
+              rent defaults to ৳0 and the ৳40 / ৳250 presets are opt-in
+              examples only, not verified charges. Source and date: June 2026
+              LT-A comparison, documents checked 22 December 2026; no newer
+              retail order was found in that check, so later changes are
+              unverified here. This does not decide what a landlord may
+              legally charge, and submeter accuracy is unverified here. Next
+              action: ask for same-date readings for the main meter, every
+              room and common loads, plus the written method for demand, rent,
+              VAT, old arrears and rounding.
+            </p>
+            <a href="/blog/shared-meter-reconciliation">
+              Reconcile a shared meter step by step →
+            </a>
+          </section>
           <a href="/meter-reading-calculator">Calculate from readings →</a>
         </>
       )}
@@ -178,8 +208,10 @@ export function ServicePage({ path }: { path: string }) {
             Check whether your device expects a private keypad token, card
             transfer or remote posting. Confirm the model and receipt status
             with support. For a smart meter check whether the displayed register
-            is taka or kWh. Never share a token, open a cover or try
-            undocumented codes.
+            is taka or kWh. Meter balance codes are unverified here — no
+            verified manual for your exact model is loaded, so ask your
+            distributor before entering any code. Never share a token, open a
+            cover or try undocumented codes.
           </p>
           <Cite ids={["prepaid", "order", "power"]} />
           <a href="/prepaid-calculator">Reconcile a deposit →</a>

@@ -13,11 +13,11 @@ import {
   normalize,
 } from "./guide";
 import { bill, num, units, version, providers } from "./engine";
-import contacts from "./data/contacts.json";
-import districts from "./data/geography.json";
-import groups from "./data/distributors.json";
-import pbs from "./data/pbs.json";
-import examples from "./data/examples.json";
+import contacts from "./data/client/contacts.json";
+import districts from "./data/client/geography.json";
+import groups from "./data/client/distributors.json";
+import pbs from "./data/client/pbs.json";
+import examples from "./data/client/examples.json";
 import type { ReactNode } from "react";
 const cash = (n: number) => "৳" + (n / 100).toFixed(2);
 const math = (u: number, life = true) =>
@@ -83,7 +83,13 @@ export function Cite({ ids }: { ids: string[] }) {
 export function Assistant({ bn = false }) {
   const [q, Q] = useState(""),
     [sent, S] = useState("");
-  const result = sent ? ask(sent) : null;
+  // In-page Bangla mode sets <html lang="bn">; answer in Bangla then even
+  // when the question was typed in English.
+  const bnMode =
+    bn ||
+    (typeof document !== "undefined" &&
+      document.documentElement.lang === "bn");
+  const result = sent ? ask(sent, bnMode) : null;
   return (
     <section className="desk">
       <h2>{bn ? "বিদ্যুৎ সহায়িকা" : "Ask the electricity guide"}</h2>
@@ -140,8 +146,8 @@ export function Assistant({ bn = false }) {
           .slice(0, 8)
           .map((x) => (
             <details key={x.id}>
-              <summary>{bn ? x.question_bn : x.intent}</summary>
-              <p>{bn ? x.answer_bn : x.answer_en}</p>
+              <summary>{bnMode ? x.question_bn : x.intent}</summary>
+              <p>{bnMode ? x.answer_bn : x.answer_en}</p>
               <Cite ids={x.source_ids} />
             </details>
           ))}
@@ -214,8 +220,8 @@ export function Finder({ full = false }) {
           </p>
         ) : (
           <p>
-            Districts can overlap service areas. Confirm the printed name before
-            calling.
+            Districts can overlap service areas and exact boundaries are
+            unverified here. Confirm the printed name before calling.
           </p>
         )}
         {(historical || region?.district === "Cumilla") && (
@@ -272,7 +278,7 @@ export function Parity() {
         {input("Custom kWh", u, U, true)}
         {pick("Examples", filter, H, ["All", "0–75", "76–400", "401+ "])}
         {input("Sanctioned kW", load, L, true)}
-        {input("Rent ৳", rent, R, true)}
+        {input("Rent ৳ (example, default 0)", rent, R, true)}
       </div>
       <label>
         <input type="checkbox" checked={life} onChange={() => F(!life)} />{" "}

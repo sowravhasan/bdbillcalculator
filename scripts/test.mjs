@@ -110,3 +110,76 @@ test("recharge stays within the model at discontinuities", () => {
   assert.equal(recharge(10, 0, 0, 0, 50, true).kwh, 0);
   assert.throws(() => recharge(50, 5, 0, 0, 0, true, 0, 55));
 });
+import { search } from "../guide.ts";
+test("explicit fixtures: Bangla digits, 200/100 units, DESCO alias", () => {
+  // Bangla-digit input parses to the same number as Latin digits.
+  assert.equal(num("২০০"), 200);
+  assert.equal(num("২০০"), num("200"));
+  // 200 kWh, 2 kW sanctioned load, 5% example VAT, rent default 0:
+  // energy ৳1,457.00 + demand ৳84.00 = ৳1,541.00; VAT ৳77.05.
+  const b200 = bill(200, { load: 2, vat: 5 });
+  assert.equal(b200.energy, 145700);
+  assert.equal(b200.rent, 0);
+  assert.equal(b200.total, 161805);
+  assert.equal(b200.total / 100, 1618.05);
+  // 100 kWh energy only: 75 x ৳5.26 + 25 x ৳8.50 = ৳607.00.
+  assert.equal(bill(100).energy, 60700);
+  assert.equal(bill(100).energy / 100, 607);
+  // Opt-in rent presets are examples only; default stays 0 above.
+  assert.equal(bill(100, { load: 2, vat: 5, rent: 40 }).total, 76755);
+  assert.equal(bill(100, { load: 2, vat: 5, rent: 250 }).total, 98805);
+  // DESCO alias resolves in English and Bangla, bare name routes to helpline.
+  assert.equal(findDistributor("DESCO").provider.id, "desco");
+  assert.equal(findDistributor("ডেসকো").provider.id, "desco");
+  assert.equal(findDistributor("DESCO").provider.public_phone, "16120");
+  const bare = ask("DESCO");
+  assert.equal(bare.id, "outage");
+  assert.equal(bare.page, "/services/hotlines");
+  assert.match(bare.answer, /16120/);
+  assert.match(ask("ডেসকো").answer, /16120/);
+  assert.equal(ask("ডেসকো").bn, true);
+  // Bangla knowledge aliases reach the tenant / prepaid records.
+  assert.equal(search("ভাড়াটিয়া")[0].id, "tenant");
+  assert.equal(search("সাবমিটার")[0].id, "tenant");
+  assert.equal(search("প্রিপেইড")[0].id, "less");
+});
+
+test("calculator boundaries 0/50/51/75/76/200/201, empty and negative", () => {
+  // Full residential fixture: 2 kW sanctioned, 5% VAT example, rent ৳0.
+  const opts = { load: 2, vat: 5, rent: 0 };
+  const expected = {
+    0: [0, 8820],
+    50: [23150, 33128], // lifeline energy; demand ৳84 charged at 50 too
+    51: [26826, 36987], // regular price from unit one; demand unchanged
+    75: [39450, 50243],
+    76: [40300, 51135],
+    200: [145700, 161805],
+    201: [146610, 162761],
+  };
+  for (const [u, [energy, total]] of Object.entries(expected)) {
+    const b = bill(Number(u), opts);
+    assert.equal(b.energy, energy, `energy at ${u}`);
+    assert.equal(b.demand, 8400, `demand at ${u}`);
+    assert.equal(b.total, total, `total at ${u}`);
+  }
+  assert.equal(bill(100, opts).total, 72555); // ৳725.55 fixture
+  // Empty / negative / malformed input is rejected, never silently zeroed.
+  for (const x of ["", " ", "-1", "-৫০", "abc", "1,000"])
+    assert.throws(() => num(x), `num(${JSON.stringify(x)})`);
+  assert.equal(num("২০০"), 200);
+  for (const x of [-1, -0.5, NaN, Infinity]) assert.throws(() => bill(x));
+  // Other calculator engines at their boundaries.
+  assert.equal(units(0, 1, 2, 30, 100), 0);
+  assert.throws(() => units(-1, 1, 2, 30, 100));
+  assert.throws(() => units(100, 0, 2, 30, 100));
+  assert.deepEqual(recharge(0, 5, 0, 0, 0, true), {
+    tax: 0,
+    rebate: 0,
+    balance: 0,
+    kwh: 0,
+  });
+  assert.throws(() => recharge(-5, 5, 0, 0, 0, true));
+  assert.equal(budgetUnits(0, opts), null); // fees alone exceed ৳0
+  assert.equal(budgetUnits(331.28, opts).units, 50);
+  assert.equal(budgetUnits(369.87, opts).units, 51);
+});

@@ -35,6 +35,8 @@ Production:
 
 Press Ctrl+C to stop. No account credentials are needed to build.
 
+Security headers live only in `public/_headers` — see [docs/security-headers.md](docs/security-headers.md) and run `npm run check:headers`. AdSense script (`ca-pub-1255729468967104`) loads on home + article pages for Google review/ad serving; approval is Google's decision and is not guaranteed. Bangla: every page has a বাংলা toggle (in-page translation, same 75 URLs); audit with `npm run check:bn` after a build.
+
 ## Credit
 
 Designed and built by **Sowrav Hasan** — [portfolio](https://sowravhasan.pages.dev/).

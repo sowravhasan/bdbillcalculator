@@ -1,10 +1,10 @@
 import { bill, num, recharge, version, providers } from "./engine.ts";
-import contacts from "./data/contacts.json" with { type: "json" };
-import sources from "./data/sources.json" with { type: "json" };
-import procedures from "./data/procedures.json" with { type: "json" };
-import pbs from "./data/pbs.json" with { type: "json" };
-import meters from "./data/meters.json" with { type: "json" };
-import kb from "./data/knowledge.json" with { type: "json" };
+import contacts from "./data/client/contacts.json" with { type: "json" };
+import sources from "./data/client/sources.json" with { type: "json" };
+import procedures from "./data/client/procedures.json" with { type: "json" };
+import pbs from "./data/client/pbs.json" with { type: "json" };
+import meters from "./data/client/meters.json" with { type: "json" };
+import kb from "./data/client/knowledge.json" with { type: "json" };
 export const normalize = (s: string) =>
   s
     .toLowerCase()
@@ -145,9 +145,10 @@ export function search(query: string) {
     .sort((a, b) => b.score - a.score)
     .map((m) => m.x);
 }
-export function ask(input: string) {
+export function ask(input: string, forceBn = false) {
   const q = normalize(input),
     bn =
+      forceBn ||
       /[ঀ-৿]|\b(ki|koto|keno|amar|er|nai|grame|hobe|dekhar|chai|lagse|kivabe|pore|beshi)\b/.test(
         q,
       );
@@ -176,6 +177,40 @@ export function ask(input: string) {
       "গোপন তথ্য বাদ দিন। শুধু বিলের সাধারণ বিষয় লিখুন। মিটার পরিবর্তন করবেন না।",
     );
   const { provider, historical, matches } = findDistributor(q);
+  // Bare distributor name (e.g. "DESCO" / "ডেসকো"): route to its public
+  // helpline instead of the generic fallback. Exact match only, so longer
+  // questions keep their normal routing below.
+  const bareNames: Record<string, string> = {
+    bpdb: "বিউবো",
+    breb: "পবিস",
+    dpdc: "ডিপিডিসি",
+    desco: "ডেসকো",
+    wzpdcl: "ওজোপাডিকো",
+    nesco: "নেসকো",
+  };
+  if (
+    !danger &&
+    provider &&
+    (q === provider.id || q === bareNames[provider.id])
+  )
+    return {
+      id: "outage",
+      answer: t(
+        provider.organization +
+          " public helpline " +
+          provider.public_phone +
+          " (checked 22 December 2026; hours and call cost unconfirmed). For an outage or billing problem, keep the complaint reference. Meter codes and service-area boundaries are unverified here — confirm them with " +
+          provider.organization +
+          ".",
+        bareNames[provider.id] +
+          " সরকারি হেল্পলাইন " +
+          provider.public_phone +
+          " (২২ ডিসেম্বর ২০২৬ যাচাই; সময় ও কল খরচ অনিশ্চিত)। বিদ্যুৎ না থাকলে বা বিলে সমস্যা হলে অভিযোগ নম্বর রাখুন। মিটার কোড ও সেবা এলাকার সীমানা এখানে যাচাই করা নয় — সংস্থার কাছে মিলিয়ে নিন।",
+      ),
+      refs: getSources(["power"]),
+      page: "/services/hotlines",
+      bn,
+    };
   const code = q.match(/\b(?:e?ht|lt|mt)-[a-z0-9]+/i)?.[0].toUpperCase();
   const amount = q.match(/(\d+(?:\.\d+)?)\s*(?:units?|kwh|ইউনিট)/)?.[1];
   if (

@@ -84,7 +84,7 @@ export default function Footer({ path = "" }: { path?: string }) {
             <Clear bn={bn} />
             {bn && (
               <p>
-                নিচের লিংকগুলো ইংরেজিতে। <a href="/">English home</a>
+                নিচের লিংকগুলো ইংরেজি পেজে যাবে; সেখানে উপরের বাংলা বোতাম চাপলে পুরো পেজ বাংলায় দেখা যাবে। <a href="/">English home</a>
               </p>
             )}
           </div>

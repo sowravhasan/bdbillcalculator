@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test scripts/test.mjs && node scripts/validate.mjs",
     "test:e2e": "node scripts/e2e.mjs",
-    "check:all": "npm run build && npm run lint && npm run typecheck && npm test && npm run check:seo && npm run test:e2e && npm run test:services && node scripts/footer.mjs",
+    "check:all": "npm run check:headers && npm run build && npm run check:headers && npm run lint && npm run typecheck && npm test && npm run check:seo && npm run test:e2e && npm run test:services && node scripts/footer.mjs",
     "check:seo": "node scripts/check.mjs",
     "check:images": "node scripts/check.mjs",
     "check:content": "node scripts/check.mjs",
@@ -20,7 +20,10 @@
     "performance": "node scripts/perf.mjs",
     "art": "node scripts/art.mjs",
     "test:services": "node scripts/services.mjs",
-    "check:data": "node scripts/validate.mjs"
+    "check:data": "node scripts/validate.mjs",
+    "check:headers": "node scripts/check-headers.mjs",
+    "data:client": "node scripts/client-data.mjs",
+    "check:bn": "node scripts/bn-audit.mjs"
   },
   "keywords": [],
   "author": "",
@@ -33,8 +36,7 @@
     "lucide-react": "^1.95.0",
     "next": "^16.5.3",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "zod": "^4.6.7"
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
@@ -50,7 +52,8 @@
     "prettier": "^3.10.3",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "zod": "^4.6.7"
   },
   "engines": {
     "node": "24.x"

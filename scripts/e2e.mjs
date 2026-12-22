@@ -15,7 +15,24 @@ for (const [name, type, options] of [
 ]) {
   let b;
   try {
-    b = await type.launch({ ...options, timeout: 18000 });
+    try {
+      b = await type.launch({ ...options, timeout: 18000 });
+    } catch (e) {
+      // Portability: branded Chrome/Edge channels are absent on many CI
+      // images; fall back to bundled Chromium and say so. Firefox/WebKit
+      // launch failures (missing host libraries) are SKIPPED loudly.
+      if (options.channel) {
+        console.log(name, "channel unavailable, using bundled Chromium");
+        b = await chromium.launch({ timeout: 18000 });
+      } else {
+        console.log(
+          name,
+          "SKIPPED (browser unavailable):",
+          String(e).split("\n")[0].slice(0, 160),
+        );
+        continue;
+      }
+    }
     const c = await b.newContext({
       viewport: { width: 1366, height: 900 },
       acceptDownloads: true,
@@ -23,12 +40,20 @@ for (const [name, type, options] of [
     const p = await c.newPage();
     p.setDefaultTimeout(8000);
     p.on("pageerror", (e) => problems.push([name, p.url(), e.message]));
+    // Third-party ad-network noise (AdSense/DoubleClick) is not a site
+    // defect; CSP violations are still reported.
+    const adNet =
+      /googlesyndication|doubleclick|googleadservices|fundingchoices|adtrafficquality/;
     p.on("console", (e) => {
-      if (e.type() === "error")
+      if (
+        e.type() === "error" &&
+        !((adNet.test(e.text()) || adNet.test(e.location().url || "")) && !/Content Security Policy/i.test(e.text()))
+      )
         problems.push([name, p.url(), e.text().slice(0, 250)]);
     });
     p.on("response", (r) => {
-      if (r.status() >= 400) problems.push([name, r.url(), r.status()]);
+      if (r.status() >= 400 && !adNet.test(r.url()))
+        problems.push([name, r.url(), r.status()]);
     });
     const go = async (path) => {
       await p.goto(root + path);
@@ -91,15 +116,23 @@ for (const [name, type, options] of [
     await p.screenshot({ path: "qa/dark.png" });
     await p.locator(".lang").click();
     await p.waitForSelector("html[lang=bn]");
+    // Bangla mode persists across pages (same URLs): blog renders in Bangla.
     await go("/blog");
-    await btn("Next");
+    await p.waitForSelector("html[lang=bn]");
+    await p.waitForFunction(() =>
+      document.body.textContent.includes("পরবর্তী"),
+    );
+    await btn("পরবর্তী");
     await visible("2 / 5");
-    await input("Search articles").fill("rice cooker");
+    await input("লেখা খুঁজুন").fill("rice cooker");
     await p
       .locator(".cards")
-      .getByText("Rice cooker costs", { exact: false })
+      .getByText("রাইস কুকারের খরচ", { exact: false })
       .first()
       .waitFor();
+    // Restore English for the remaining flows.
+    await p.locator(".lang").click();
+    await p.waitForSelector("html[lang=en]");
     await go("/contact");
     assert.equal(await p.locator('[href^="mailto:"]').count(), 1);
     if (name === "chrome") {

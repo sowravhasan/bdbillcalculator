@@ -1480,3 +1480,9 @@ body {
     break-inside: avoid;
   }
 }
+.lazyPlaceholder {
+  border: 1px dashed var(--line, #c9d4e8);
+  border-radius: 16px;
+  margin: 1rem 0;
+  opacity: 0.5;
+}

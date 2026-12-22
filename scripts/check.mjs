@@ -89,7 +89,7 @@ try {
       assert.ok(a, p);
       if (a.startsWith("#")) assert.ok(d.getElementById(a.slice(1)), p + a);
       if (a.startsWith("/"))
-        assert.ok(paths.includes(a) || a === "/feed.xml", p + " " + a);
+        assert.ok(paths.includes(a) || a === "/feed.xml" || a === "/ads.txt", p + " " + a);
       if (a.startsWith("https:")) external.add(a);
     }
     for (const a of d.querySelectorAll("img")) {

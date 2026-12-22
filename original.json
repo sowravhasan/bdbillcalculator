@@ -1,1 +1,244 @@
-{"about": {"date": "", "body": [["What you can check", "Try the same month three ways. Compare a meter difference with the units on a statement, then build an appliance list to see how much of that use you can explain. The difference can point to an overlooked load or an unrealistic runtime assumption."], ["How changes are documented", "The calculation notes explain the assumptions. The rate page links to the dated orders and corrections. These are estimates from a published schedule, without a live connection to your meter or utility account."]]}, "blog/business-energy-audit-bangladesh": {"date": "2025-09-12", "body": [["Build a daily load sheet", "For a shop open 26 days, ten 12 W lamps running nine hours use 28.08 kWh. Three 60 W fans over the same hours use 42.12 kWh. Together they explain 70.2 kWh. Record refrigeration, signage and security equipment separately because their schedules differ."], ["Look for overnight use", "If a closing reading is 5,160 and the opening reading is 5,163, three units were used overnight. Across 26 similar nights that could explain another 78 units. Check more than one night and include closed days separately."], ["Choose the correct tariff", "Read the connection class and any peak, off-peak or demand lines. For a single energy rate, use Custom flat rate with your own commercial price. For multiple rates, calculate each period separately and add charges from your contract. Residential LT-A totals are inappropriate for a commercial connection."]]}, "blog/electricity-bill-analysis-guide": {"date": "2025-09-09", "body": [["Start with the meter line", "Suppose the previous reading is 12,440 and the new reading is 12,690. With a multiplier of one, that is 250 kWh. Look for the meter number on your copy, especially if the building has several apartments. Check the reading dates and whether the reading was estimated. A 34-day bill and a 28-day bill can differ even at the same daily use."], ["Rebuild the energy line", "For 250 units, price the first 75 at ৳5.26, the next 125 at ৳8.50 and the last 50 at ৳9.10. The parts are ৳394.50, ৳1,062.50 and ৳455. Total energy is ৳1,912. Pricing all 250 at ৳9.10 would overstate this line by ৳363."], ["Reconcile the amount payable", "With 3 kW sanctioned load, demand adds ৳126. With no rent, the subtotal is ৳2,038. Five percent VAT adds ৳101.90. If your amount due exceeds ৳2,139.90 by exactly ৳250, first check for a previous balance or adjustment of that amount."], ["When the figures still disagree", "Compare the energy line alone before challenging the whole invoice. Record the month, two readings, multiplier and each disputed charge. Give private account details only to the distributor through its official channel."]]}, "blog/energy-efficient-appliances-bangladesh": {"date": "2025-09-15", "body": [["Convert a reading into units", "A fridge drawing 120 W while its compressor runs for eight equivalent hours uses 0.96 kWh per day. Over 30 days that is 28.8 units. Multiplying 120 W by all 24 hours would predict 86.4 units. Defrost cycles, room heat and door openings affect real use."], ["Compare labels on equal terms", "For labels of 365 and 255.5 kWh per year, divide by 365 and multiply by 30. That gives 30 and 21 kWh for a 30-day month. Confirm the labels use comparable testing standards and similar storage volumes."], ["Estimate payback", "Suppose other loads consume 210 units. Both alternatives stay below 300, so nine units save ৳81.90 a month. A ৳6,000 premium takes about 73 months to recover at that rate. Repeat with a high-use summer baseline before deciding."]]}, "blog/kitchen-energy-efficiency-tips": {"date": "2025-09-11", "body": [["Split the cycle", "A 700 W cooking phase for 30 minutes uses 0.35 kWh. A 45 W warm phase for four hours adds 0.18 kWh. One cycle daily for 30 days uses 15.9 kWh. In appliance mode add two entries with those separate power levels."], ["Compare two routines", "For a measured two-hour reduction in warm operation per day, the difference is 2.7 kWh per month. If total use falls from 202 to 199.3 units, the first two units saved are worth ৳18.20 and the other 0.7 is worth ৳5.95. Total savings are ৳24.15."], ["Check what the label means", "The large wattage on a nameplate can describe the heating phase only. Use the manual or a measured cycle for each setting. Compare equal portions and follow the appliance’s food-handling guidance."]]}, "blog/load-shedding-management-guide": {"date": "2025-09-18", "body": [["List what must stay on", "Two 35 W fans, two 9 W lights and a 12 W router add up to 100 W. Keep a second list for optional loads. A 60 W TV increases that total to 160 W."], ["Use usable capacity", "A nominal 12 V, 100 Ah battery stores about 1,200 Wh. If its documentation allows 50% usable capacity and conversion efficiency is 85%, about 510 Wh reaches the appliances. That is 5.1 hours at 100 W or about 3.2 hours at 160 W before standby loss."], ["Count charging energy once", "If 0.4 kWh reaches appliances and measured round-trip efficiency is 75%, grid recharge is about 0.53 kWh. Only 0.13 kWh is extra loss if those appliances were already counted. Battery age and inverter idle draw can shorten runtime. Use the limits supplied for your equipment."]]}, "blog/reduce-electricity-bill-bangladesh-40-percent": {"date": "2025-09-15", "body": [["Set a measurable target", "At 400 units, energy is ৳3,329. A 40% energy-cost reduction would leave ৳1,997.40. At 260 units the cost is ৳2,003, just above target. At 259 it is ৳1,993.90. You would need to remove about 141 whole units in this example."], ["Build a realistic list", "One hour less per day on an AC averaging 1,000 W removes 30 units over 30 days. Replacing four 60 W lamps with 10 W lamps used five hours daily removes another 30. Together these changes reach 340 units. That saves ৳577.20 in energy, about 17.3%, well short of the target."], ["Verify over a full cycle", "Record a starting meter photo privately, then compare daily kWh over similar weeks. Note guests, weather and outages. Recalculate with the actual month and fixed charges before spending money on equipment. A smaller sustainable reduction can be a better outcome than an unsupported promise."]]}, "blog/seasonal-energy-management-bangladesh": {"date": "2025-09-10", "body": [["Correct for billing length", "A 28-day winter bill of 196 units averages seven per day. A 32-day summer bill of 320 averages ten. At a common 30 days those become 210 and 300 units. The normalized increase is 90 units, smaller than the raw difference of 124."], ["Explain the change", "Three 65 W fans used eight additional hours daily add 46.8 units over 30 days. That leaves 43.2 units to investigate. Check fridge cycling, pumps, guests and AC hours before assuming a meter problem."], ["Compare costs at one tariff", "At the same June schedule, 210 units cost ৳1,548 and 300 cost ৳2,367 before fees. The ৳819 gap captures the usage change at a common tariff. Use actual billing periods and the rates in force for each month when reconciling payments."]]}, "blog/smart-ac-usage-bangladesh-summer": {"date": "2025-09-17", "body": [["Measure a representative evening", "Use your AC energy log or compare meter use during two similar periods with other loads held steady. If the AC adds 4.8 units over six hours, its average draw is 800 W. A second unit adding 6.6 units averages 1,100 W. These are hypothetical readings, not standard values for either size."], ["Add the household baseline", "At six hours daily for 30 days, the two examples consume 144 and 198 units. If the rest of the household uses 200 units, compare 344 with 398. Both end in the same band, so the difference is 54 × ৳9.62 = ৳519.48 before fees."], ["Compare inverter performance fairly", "Keep the setpoint, door openings, room and time window similar. Compare full sessions including initial cooling. An inverter may use less after the room cools, so extrapolating the first ten minutes can exaggerate monthly consumption."]]}, "blog/smart-home-technology-bangladesh": {"date": "2025-09-13", "body": [["Measure the idle period", "Suppose a group of devices draws 12 W while idle for 16 hours a day. Switching off that idle period saves 5.76 kWh in 30 days. A smart plug drawing 1 W all day uses 0.72 kWh. The net saving is 5.04 units."], ["Price the difference", "If use falls from 180 units to 174.96, the entire difference is in the second band. That saves ৳42.84 per month. At an illustrative purchase price of ৳900 the simple payback is just over 21 months."], ["Test a low-load case", "For a 1 W idle device switched off 16 hours daily, only 0.48 kWh is avoided. The same plug consumes more than that. Check the controller’s own consumption and compare with a manual routine before buying."]]}, "blog/solar-panel-guide-bangladesh-homes": {"date": "2025-09-14", "body": [["Estimate production from a proposal", "For an illustrative 2 kW array, four equivalent sun hours daily and a performance factor of 0.75 give 180 kWh over 30 days. Replace these assumptions with the installer’s monthly yield estimate for your roof and shading."], ["Separate imports from exports", "If 110 units are consumed on site and 70 are exported, a household previously importing 400 units could import 290 before any export settlement. Under the simple residential model that reduces energy from ৳3,329 to ৳2,276, a difference of ৳1,053."], ["Check the actual settlement", "For a net-metered system, consult the Power Division net metering guideline and your agreement. Apply export credits once. Include maintenance, financing, inverter replacement and seasonal output in a multi-year comparison. The household calculator does not settle exports."]]}, "energy-tips": {"date": "", "body": [["Days 1–2 · Set a baseline", "Take readings at the same hour. Record outages, guests and AC runtime. If readings are 8,410, 8,419 and 8,429, daily use was 9 and 10 units. A typical starting point is 9.5 kWh per day."], ["Days 3–5 · Change one habit", "Try reducing the runtime of an optional load. A 75 W fan running four fewer hours uses 0.3 kWh less daily. That small difference may be hidden by the fridge or a water pump. Compare several days and log exceptions."], ["Days 6–7 · Check and repeat", "If your new average is 9.2 units, compare 285 and 276 units for a 30-day month. The estimated saving is 9 × ৳9.10, or ৳81.90 before taxes. Repeat in similar weather before treating the result as permanent."], ["1 ton vs 1.5 ton AC electricity cost", "Compare measured electrical input and runtime. Cooling capacity in tons alone cannot tell you the electricity cost."], ["How much electricity does a refrigerator use?", "Turn a measured day or an annual label into a monthly household cost. Use the same method to compare two refrigerators."]]}, "privacy": {"date": "", "body": [["Calculator data", "The calculator does not submit readings, appliance names or estimates to our own backend. Theme preferences and one comparison (units, method and total) may stay in local storage on this device. Clear the saved comparison under the result or clear site data in your browser. CSV and print exports are controlled by you."], ["Hosting and ads", "Netlify hosts this site and may process IP addresses, page requests and device information to deliver and protect it. See Netlify’s privacy notice. Google AdSense scripts load on calculator and guide pages. Google and its partners may use cookies, web beacons, IP addresses and other identifiers to deliver, personalize or measure ads based on visits to this and other sites, subject to your choices and applicable rules."], ["Messages", "Email sends your contact details and message through email providers for replies. Avoid sharing personal billing documents. Contact the developer about access, correction or deletion. Updated 21 December 2026."]]}, "terms": {"date": "", "body": [["Check before paying", "Your distributor’s invoice, current orders and connection terms determine what you owe. Verify your readings, tariff and fees before relying on an estimate. Published examples are illustrative. No savings are guaranteed."], ["Using the site", "You may print and share your calculations. Do not misrepresent an estimate as an official invoice, disrupt the site or submit other people’s private details. External sites have their own terms."]]}}
+{
+  "about": {
+    "date": "",
+    "body": [
+      [
+        "What you can check",
+        "Try the same month three ways. Compare a meter difference with the units on a statement, then build an appliance list to see how much of that use you can explain. The difference can point to an overlooked load or an unrealistic runtime assumption."
+      ],
+      [
+        "How changes are documented",
+        "The calculation notes explain the assumptions. The rate page links to the dated orders and corrections. These are estimates from a published schedule, without a live connection to your meter or utility account."
+      ]
+    ]
+  },
+  "blog/business-energy-audit-bangladesh": {
+    "date": "2025-09-12",
+    "body": [
+      [
+        "Build a daily load sheet",
+        "For a shop open 26 days, ten 12 W lamps running nine hours use 28.08 kWh. Three 60 W fans over the same hours use 42.12 kWh. Together they explain 70.2 kWh. Record refrigeration, signage and security equipment separately because their schedules differ."
+      ],
+      [
+        "Look for overnight use",
+        "If a closing reading is 5,160 and the opening reading is 5,163, three units were used overnight. Across 26 similar nights that could explain another 78 units. Check more than one night and include closed days separately."
+      ],
+      [
+        "Choose the correct tariff",
+        "Read the connection class and any peak, off-peak or demand lines. For a single energy rate, use Custom flat rate with your own commercial price. For multiple rates, calculate each period separately and add charges from your contract. Residential LT-A totals are inappropriate for a commercial connection."
+      ]
+    ]
+  },
+  "blog/electricity-bill-analysis-guide": {
+    "date": "2025-09-09",
+    "body": [
+      [
+        "Start with the meter line",
+        "Suppose the previous reading is 12,440 and the new reading is 12,690. With a multiplier of one, that is 250 kWh. Look for the meter number on your copy, especially if the building has several apartments. Check the reading dates and whether the reading was estimated. A 34-day bill and a 28-day bill can differ even at the same daily use."
+      ],
+      [
+        "Rebuild the energy line",
+        "For 250 units, price the first 75 at ৳5.26, the next 125 at ৳8.50 and the last 50 at ৳9.10. The parts are ৳394.50, ৳1,062.50 and ৳455. Total energy is ৳1,912. Pricing all 250 at ৳9.10 would overstate this line by ৳363."
+      ],
+      [
+        "Reconcile the amount payable",
+        "With 3 kW sanctioned load, demand adds ৳126. With no rent, the subtotal is ৳2,038. Five percent VAT adds ৳101.90. If your amount due exceeds ৳2,139.90 by exactly ৳250, first check for a previous balance or adjustment of that amount."
+      ],
+      [
+        "When the figures still disagree",
+        "Compare the energy line alone before challenging the whole invoice. Record the month, two readings, multiplier and each disputed charge. Give private account details only to the distributor through its official channel."
+      ]
+    ]
+  },
+  "blog/energy-efficient-appliances-bangladesh": {
+    "date": "2025-09-15",
+    "body": [
+      [
+        "Convert a reading into units",
+        "A fridge drawing 120 W while its compressor runs for eight equivalent hours uses 0.96 kWh per day. Over 30 days that is 28.8 units. Multiplying 120 W by all 24 hours would predict 86.4 units. Defrost cycles, room heat and door openings affect real use."
+      ],
+      [
+        "Compare labels on equal terms",
+        "For labels of 365 and 255.5 kWh per year, divide by 365 and multiply by 30. That gives 30 and 21 kWh for a 30-day month. Confirm the labels use comparable testing standards and similar storage volumes."
+      ],
+      [
+        "Estimate payback",
+        "Suppose other loads consume 210 units. Both alternatives stay below 300, so nine units save ৳81.90 a month. A ৳6,000 premium takes about 73 months to recover at that rate. Repeat with a high-use summer baseline before deciding."
+      ]
+    ]
+  },
+  "blog/kitchen-energy-efficiency-tips": {
+    "date": "2025-09-11",
+    "body": [
+      [
+        "Split the cycle",
+        "A 700 W cooking phase for 30 minutes uses 0.35 kWh. A 45 W warm phase for four hours adds 0.18 kWh. One cycle daily for 30 days uses 15.9 kWh. In appliance mode add two entries with those separate power levels."
+      ],
+      [
+        "Compare two routines",
+        "For a measured two-hour reduction in warm operation per day, the difference is 2.7 kWh per month. If total use falls from 202 to 199.3 units, the first two units saved are worth ৳18.20 and the other 0.7 is worth ৳5.95. Total savings are ৳24.15."
+      ],
+      [
+        "Check what the label means",
+        "The large wattage on a nameplate can describe the heating phase only. Use the manual or a measured cycle for each setting. Compare equal portions and follow the appliance’s food-handling guidance."
+      ]
+    ]
+  },
+  "blog/load-shedding-management-guide": {
+    "date": "2025-09-18",
+    "body": [
+      [
+        "List what must stay on",
+        "Two 35 W fans, two 9 W lights and a 12 W router add up to 100 W. Keep a second list for optional loads. A 60 W TV increases that total to 160 W."
+      ],
+      [
+        "Use usable capacity",
+        "A nominal 12 V, 100 Ah battery stores about 1,200 Wh. If its documentation allows 50% usable capacity and conversion efficiency is 85%, about 510 Wh reaches the appliances. That is 5.1 hours at 100 W or about 3.2 hours at 160 W before standby loss."
+      ],
+      [
+        "Count charging energy once",
+        "If 0.4 kWh reaches appliances and measured round-trip efficiency is 75%, grid recharge is about 0.53 kWh. Only 0.13 kWh is extra loss if those appliances were already counted. Battery age and inverter idle draw can shorten runtime. Use the limits supplied for your equipment."
+      ]
+    ]
+  },
+  "blog/reduce-electricity-bill-bangladesh-40-percent": {
+    "date": "2025-09-15",
+    "body": [
+      [
+        "Set a measurable target",
+        "At 400 units, energy is ৳3,329. A 40% energy-cost reduction would leave ৳1,997.40. At 260 units the cost is ৳2,003, just above target. At 259 it is ৳1,993.90. You would need to remove about 141 whole units in this example."
+      ],
+      [
+        "Build a realistic list",
+        "One hour less per day on an AC averaging 1,000 W removes 30 units over 30 days. Replacing four 60 W lamps with 10 W lamps used five hours daily removes another 30. Together these changes reach 340 units. That saves ৳577.20 in energy, about 17.3%, well short of the target."
+      ],
+      [
+        "Verify over a full cycle",
+        "Record a starting meter photo privately, then compare daily kWh over similar weeks. Note guests, weather and outages. Recalculate with the actual month and fixed charges before spending money on equipment. A smaller sustainable reduction can be a better outcome than an unsupported promise."
+      ]
+    ]
+  },
+  "blog/seasonal-energy-management-bangladesh": {
+    "date": "2025-09-10",
+    "body": [
+      [
+        "Correct for billing length",
+        "A 28-day winter bill of 196 units averages seven per day. A 32-day summer bill of 320 averages ten. At a common 30 days those become 210 and 300 units. The normalized increase is 90 units, smaller than the raw difference of 124."
+      ],
+      [
+        "Explain the change",
+        "Three 65 W fans used eight additional hours daily add 46.8 units over 30 days. That leaves 43.2 units to investigate. Check fridge cycling, pumps, guests and AC hours before assuming a meter problem."
+      ],
+      [
+        "Compare costs at one tariff",
+        "At the same June schedule, 210 units cost ৳1,548 and 300 cost ৳2,367 before fees. The ৳819 gap captures the usage change at a common tariff. Use actual billing periods and the rates in force for each month when reconciling payments."
+      ]
+    ]
+  },
+  "blog/smart-ac-usage-bangladesh-summer": {
+    "date": "2025-09-17",
+    "body": [
+      [
+        "Measure a representative evening",
+        "Use your AC energy log or compare meter use during two similar periods with other loads held steady. If the AC adds 4.8 units over six hours, its average draw is 800 W. A second unit adding 6.6 units averages 1,100 W. These are hypothetical readings, not standard values for either size."
+      ],
+      [
+        "Add the household baseline",
+        "At six hours daily for 30 days, the two examples consume 144 and 198 units. If the rest of the household uses 200 units, compare 344 with 398. Both end in the same band, so the difference is 54 × ৳9.62 = ৳519.48 before fees."
+      ],
+      [
+        "Compare inverter performance fairly",
+        "Keep the setpoint, door openings, room and time window similar. Compare full sessions including initial cooling. An inverter may use less after the room cools, so extrapolating the first ten minutes can exaggerate monthly consumption."
+      ]
+    ]
+  },
+  "blog/smart-home-technology-bangladesh": {
+    "date": "2025-09-13",
+    "body": [
+      [
+        "Measure the idle period",
+        "Suppose a group of devices draws 12 W while idle for 16 hours a day. Switching off that idle period saves 5.76 kWh in 30 days. A smart plug drawing 1 W all day uses 0.72 kWh. The net saving is 5.04 units."
+      ],
+      [
+        "Price the difference",
+        "If use falls from 180 units to 174.96, the entire difference is in the second band. That saves ৳42.84 per month. At an illustrative purchase price of ৳900 the simple payback is just over 21 months."
+      ],
+      [
+        "Test a low-load case",
+        "For a 1 W idle device switched off 16 hours daily, only 0.48 kWh is avoided. The same plug consumes more than that. Check the controller’s own consumption and compare with a manual routine before buying."
+      ]
+    ]
+  },
+  "blog/solar-panel-guide-bangladesh-homes": {
+    "date": "2025-09-14",
+    "body": [
+      [
+        "Estimate production from a proposal",
+        "For an illustrative 2 kW array, four equivalent sun hours daily and a performance factor of 0.75 give 180 kWh over 30 days. Replace these assumptions with the installer’s monthly yield estimate for your roof and shading."
+      ],
+      [
+        "Separate imports from exports",
+        "If 110 units are consumed on site and 70 are exported, a household previously importing 400 units could import 290 before any export settlement. Under the simple residential model that reduces energy from ৳3,329 to ৳2,276, a difference of ৳1,053."
+      ],
+      [
+        "Check the actual settlement",
+        "For a net-metered system, consult the Power Division net metering guideline and your agreement. Apply export credits once. Include maintenance, financing, inverter replacement and seasonal output in a multi-year comparison. The household calculator does not settle exports."
+      ]
+    ]
+  },
+  "energy-tips": {
+    "date": "",
+    "body": [
+      [
+        "Days 1–2 · Set a baseline",
+        "Take readings at the same hour. Record outages, guests and AC runtime. If readings are 8,410, 8,419 and 8,429, daily use was 9 and 10 units. A typical starting point is 9.5 kWh per day."
+      ],
+      [
+        "Days 3–5 · Change one habit",
+        "Try reducing the runtime of an optional load. A 75 W fan running four fewer hours uses 0.3 kWh less daily. That small difference may be hidden by the fridge or a water pump. Compare several days and log exceptions."
+      ],
+      [
+        "Days 6–7 · Check and repeat",
+        "If your new average is 9.2 units, compare 285 and 276 units for a 30-day month. The estimated saving is 9 × ৳9.10, or ৳81.90 before taxes. Repeat in similar weather before treating the result as permanent."
+      ],
+      [
+        "1 ton vs 1.5 ton AC electricity cost",
+        "Compare measured electrical input and runtime. Cooling capacity in tons alone cannot tell you the electricity cost."
+      ],
+      [
+        "How much electricity does a refrigerator use?",
+        "Turn a measured day or an annual label into a monthly household cost. Use the same method to compare two refrigerators."
+      ]
+    ]
+  },
+  "privacy": {
+    "date": "",
+    "body": [
+      [
+        "Calculator data",
+        "The calculator does not submit readings, appliance names or estimates to our own backend. Theme preferences and one comparison (units, method and total) may stay in local storage on this device. Clear the saved comparison under the result or clear site data in your browser. CSV and print exports are controlled by you."
+      ],
+      [
+        "Hosting and ads",
+        "Netlify hosts this site and may process IP addresses, page requests and device information to deliver and protect it. See Netlify’s privacy notice. The Google AdSense script (publisher ca-pub-1255729468967104) loads on the home page and article pages so Google can review the site and, if approved, serve and measure ads. Google and its partners may use cookies, web beacons, IP addresses and other identifiers to deliver, personalize or measure ads based on visits to this and other sites, subject to consent choices and applicable rules. Where consent is required, Google consent tools and your choices there control personalized advertising. Opt out or change ad personalization at adssettings.google.com, read how Google uses information from sites that use its services at policies.google.com/technologies/partner-sites, or block and delete cookies in your browser. See Google advertising practices and /ads.txt."
+      ],
+      [
+        "Messages",
+        "Email sends your contact details and message through email providers for replies. Avoid sharing personal billing documents. Contact the developer about access, correction or deletion. Updated 22 December 2026."
+      ]
+    ]
+  },
+  "terms": {
+    "date": "",
+    "body": [
+      [
+        "Check before paying",
+        "Your distributor’s invoice, current orders and connection terms determine what you owe. Verify your readings, tariff and fees before relying on an estimate. Published examples are illustrative. No savings are guaranteed."
+      ],
+      [
+        "Using the site",
+        "You may print and share your calculations. Do not misrepresent an estimate as an official invoice, disrupt the site or submit other people’s private details. External sites have their own terms."
+      ]
+    ]
+  }
+}

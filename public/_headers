@@ -1,3 +1,10 @@
+# SINGLE SOURCE OF TRUTH for security/cache headers (v7).
+# Next.js copies this file to out/_headers, so it applies to both Git and
+# manual-ZIP Netlify deploys. Do NOT re-add [[headers]] to netlify.toml or
+# headers() to next.config.mjs -- scripts/check-headers.mjs fails on duplicates.
+# AdSense origins below are required: adsbygoogle.js loads on home + article
+# pages (publisher ca-pub-1255729468967104) for Google review / ad serving.
+# See docs/security-headers.md.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

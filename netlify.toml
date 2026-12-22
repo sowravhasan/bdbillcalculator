@@ -7,17 +7,8 @@ NETLIFY_NEXT_PLUGIN_SKIP = "true"
 [build.processing]
 skip_processing = true
 
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "geolocation=(), camera=(), microphone=()"
-    X-Frame-Options = "DENY"
-    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googlesyndication.com https://*.googleadservices.com https://*.doubleclick.net https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googlesyndication.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com; font-src 'self' data:; connect-src 'self' https://*.googlesyndication.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com https://ep1.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com https://www.google.com; child-src 'self' blob: https://*.googlesyndication.com https://*.doubleclick.net; worker-src 'self' blob:; manifest-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
-
-[[headers]]
-  for = "/_next/static/*"
-  [headers.values]
-    Cache-Control = "public,max-age=31536000,immutable"
+# Security/cache headers live ONLY in public/_headers (copied to out/_headers).
+# Do not add [[headers]] here: duplicate policies drift. Guard: npm run check:headers
+# AdSense script (ca-pub-1255729468967104) loads unconditionally on home +
+# article pages for Google review / ad serving; no env var is needed or used.
+# Do not re-add a NEXT_PUBLIC_ADS_CONSENT_READY gate.

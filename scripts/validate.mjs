@@ -3,6 +3,8 @@ import { z } from "zod";
 import assert from "node:assert/strict";
 import { ask, getSources } from "../guide.ts";
 import { bill } from "../engine.ts";
+import { clientFields, project } from "./client-data.mjs";
+import { buildGenerated } from "./bn-generated.mjs";
 const read = (k) =>
   fs
     .readFileSync("data/" + k, "utf8")
@@ -96,6 +98,17 @@ for (const [key, fields] of Object.entries(schemas)) {
     .join("\n");
   fs.writeFileSync("reports/review/" + key + ".csv", "\ufeff" + csv);
 }
+for (const name of Object.keys(clientFields))
+  assert.deepEqual(
+    JSON.parse(read("client/" + name + ".json")),
+    project(name, json(name)),
+    "data/client/" + name + ".json drifted; run npm run data:client",
+  );
+assert.deepEqual(
+  JSON.parse(fs.readFileSync("data/bn/generated.json", "utf8")),
+  buildGenerated(),
+  "data/bn/generated.json drifted; run node scripts/bn-generated.mjs",
+);
 const kb = json("knowledge");
 assert.ok(kb.length >= 150);
 assert.equal(json("pbs").length, 80);

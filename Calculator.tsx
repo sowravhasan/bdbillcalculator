@@ -230,7 +230,7 @@ export default function Calculator({
           [t("Opening credit", "আগের জমা"), n("opening") * 100],
           [t("Fee from deposit", "পেমেন্ট ফি"), -n("channelFee") * 100],
           [t("Gross recharge", "রিচার্জ"), n("amount") * 100],
-          [t("Included VAT", "ভ্যাট"), -r.tax],
+          [t("Included VAT (example)", "ভ্যাট (উদাহরণ)"), -r.tax],
           [t("Monthly fees", "মাসিক চার্জ"), -Math.round(fixed * 100)],
           [
             t("Recoveries", "বকেয়া ও ঋণ"),
@@ -243,8 +243,8 @@ export default function Calculator({
           ...(full
             ? ([
                 [t("Demand", "ডিমান্ড"), b.demand],
-                [t("Meter rent", "মিটার ভাড়া"), b.rent],
-                [t("VAT", "ভ্যাট"), b.tax],
+                [t("Meter rent (example)", "মিটার ভাড়া (উদাহরণ)"), b.rent],
+                [t("VAT (example)", "ভ্যাট (উদাহরণ)"), b.tax],
                 [t("Rebate", "রেয়াত"), -b.rebate],
                 [t("Adjustments & dues", "সমন্বয় ও বকেয়া"), b.extra],
               ] as [string, number][])
@@ -872,11 +872,48 @@ export default function Calculator({
                       "load",
                       t("Sanctioned load (kW)", "অনুমোদিত লোড (কিলোওয়াট)"),
                     )}
-                    {field("rent", t("Meter rent (৳)", "মিটার ভাড়া (৳)"))}
+                    {field(
+                      "rent",
+                      t(
+                        "Meter rent (৳, example — use your bill)",
+                        "মিটার ভাড়া (৳, উদাহরণ — বিল দেখুন)",
+                      ),
+                    )}
                     {field("demand", t("Demand (৳/kW)", "ডিমান্ড (৳/কিলোওয়াট)"))}
                   </>
                 )}
-                {field("vat", t("VAT (%)", "ভ্যাট (%)"))}
+                {field(
+                  "vat",
+                  t("VAT (%, example)", "ভ্যাট (%, উদাহরণ)"),
+                )}
+              </div>
+            )}
+            {full && (!charge || !paid) && (
+              <div className="rentPresets">
+                <span>
+                  {t(
+                    "Meter rent example (opt-in, default ৳0):",
+                    "মিটার ভাড়ার উদাহরণ (নিজে বাছুন, শুরুতে ৳০):",
+                  )}
+                </span>
+                <div className="chips">
+                  {[0, 40, 250].map((x) => (
+                    <button
+                      key={x}
+                      type="button"
+                      aria-pressed={v.rent === String(x)}
+                      onClick={() => V({ ...v, rent: String(x) })}
+                    >
+                      ৳{fmt(x)}
+                    </button>
+                  ))}
+                </div>
+                <p>
+                  {t(
+                    "VAT 5% and these rent amounts are editable examples, not verified for every distributor or meter. Use the rent and VAT printed on your bill or receipt; leave rent at ৳0 if none is charged.",
+                    "৫% ভ্যাট ও এই ভাড়ার অঙ্ক সম্পাদনাযোগ্য উদাহরণ, সব সংস্থা বা মিটারের জন্য যাচাই করা নয়। বিল বা রসিদে ছাপা ভাড়া ও ভ্যাট ব্যবহার করুন; ভাড়া না থাকলে ৳০ রাখুন।",
+                  )}
+                </p>
               </div>
             )}
             {(charge || plan !== "flat") && (
@@ -939,6 +976,12 @@ export default function Calculator({
                     "ভ্যাট, ভাড়া ও ফি উদাহরণ। ভ্যাট আলাদা হলে শূন্য দিন। রসিদ দেখুন।",
                   )}
                 </p>
+                <p>
+                  {t(
+                    "Tariff: residential LT-A from June 2026, documents checked 22 December 2026. No newer retail order was found in that check, so any later change is unverified here — confirm with your distributor.",
+                    "দর: জুন ২০২৬ থেকে আবাসিক এলটি-এ, নথি যাচাই ২২ ডিসেম্বর ২০২৬। ওই যাচাইয়ে নতুন খুচরা আদেশ পাওয়া যায়নি, তাই পরের কোনো পরিবর্তন এখানে যাচাই করা নয় — সংস্থার কাছে মিলিয়ে নিন।",
+                  )}
+                </p>
               </details>
             )}
             <p>
@@ -996,8 +1039,8 @@ export default function Calculator({
               </b>
               <p>
                 {t(
-                  "At 51 units the regular price applies from unit one. In this example, demand also returns. The jump includes both changes and VAT.",
-                  "৫১ ইউনিট হলে প্রথম ইউনিট থেকেই সাধারণ দর প্রযোজ্য হয়। এই উদাহরণে ডিমান্ড চার্জও যোগ হয়।",
+                  "At 51 units the regular price applies from unit one, so every unit is repriced. Demand is charged at 50 units too; it does not return at 51. The jump is that repricing plus VAT on the higher subtotal.",
+                  "৫১ ইউনিটে প্রথম ইউনিট থেকেই সাধারণ দর প্রযোজ্য, তাই প্রতি ইউনিটের দাম নতুন করে ধরা হয়। ৫০ ইউনিটেও ডিমান্ড চার্জ থাকে; ৫১-তে তা ফিরে আসে না। লাফটি এই পুনর্মূল্যায়ন ও বেশি উপমোটের উপর ভ্যাট।",
                 )}
               </p>
               <button

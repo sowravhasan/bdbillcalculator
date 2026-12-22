@@ -3,7 +3,7 @@
 /dpdc-calculator /?provider=DPDC 301
 /wzpdcl-calculator /?provider=WZPDCL 301
 /bangladesh-electricity-rates-2025 /bangladesh-electricity-rates-2026 301
-/appliance-power-consumption-bangladesh /?mode=appliances 301
+/appliance-power-consumption-bangladesh /appliance-calculator 301
 /energy-saving-tips-bangladesh /energy-tips 301
 /privacy-policy /privacy 301
 /terms-of-service /terms 301
