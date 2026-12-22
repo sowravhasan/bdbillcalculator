@@ -50,6 +50,17 @@ export function server() {
       f = base + "/404.html";
       res.statusCode = 404;
     }
+    // Apply Netlify _headers rules so local preview matches production headers.
+    try {
+      let pattern = null;
+      for (const line of fs.readFileSync(path.join(base, "_headers"), "utf8").split("\n")) {
+        if (line && !/^\s/.test(line)) pattern = line.trim();
+        else if (pattern && line.trim() && (pattern === "/*" || (pattern.endsWith("/*") && p.startsWith(pattern.slice(0, -1))))) {
+          const i = line.indexOf(":");
+          if (i > 0) res.setHeader(line.slice(0, i).trim(), line.slice(i + 1).trim());
+        }
+      }
+    } catch {}
     res.setHeader(
       "Content-Type",
       {

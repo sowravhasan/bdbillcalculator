@@ -1,4 +1,4 @@
-﻿"""Run from the package root after npm run check:seo."""
+"""Run from the package root after npm run check:seo."""
 from pathlib import Path
 import csv,json,xml.etree.ElementTree as ET
 R=Path('reports') if Path('reports').exists() else Path('../reports')

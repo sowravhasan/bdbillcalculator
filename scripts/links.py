@@ -1,4 +1,4 @@
-﻿"""HEAD only for public directory targets. No lookups on customer portals."""
+"""HEAD only for public directory targets. No lookups on customer portals."""
 import concurrent.futures,subprocess,json
 from pathlib import Path
 from urllib.parse import urlparse

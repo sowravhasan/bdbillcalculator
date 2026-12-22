@@ -1,4 +1,4 @@
-﻿"""Manual public-source review queue. Writes reports only, never publishes rates."""
+"""Manual public-source review queue. Writes reports only, never publishes rates."""
 from pathlib import Path
 import csv,subprocess,concurrent.futures,hashlib,json,time,urllib.robotparser,urllib.parse,re,datetime
 from bs4 import BeautifulSoup
