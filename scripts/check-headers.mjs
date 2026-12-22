@@ -117,6 +117,7 @@ if (headersText) {
         "https://*.googleadservices.com",
         "https://*.doubleclick.net",
         "https://fundingchoicesmessages.google.com",
+        "https://*.adtrafficquality.google",
       ]);
       if ((directives.get("script-src") || []).includes("'unsafe-eval'"))
         fail("CSP script-src: 'unsafe-eval' must not be added");
