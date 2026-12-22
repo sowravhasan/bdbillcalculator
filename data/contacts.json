@@ -1,0 +1,107 @@
+[
+ {
+  "id": "power",
+  "organization": "Power Division",
+  "office": "Central",
+  "purpose": "Service",
+  "public_phone": "16999",
+  "verified_hours": null,
+  "call_cost": null,
+  "supported_networks": null,
+  "escalation_route": "grs",
+  "source_ids": [
+   "power"
+  ],
+  "last_verified": "2026-12-22"
+ },
+ {
+  "id": "bpdb",
+  "organization": "BPDB",
+  "office": "Central",
+  "purpose": "Service",
+  "public_phone": "16200",
+  "verified_hours": null,
+  "call_cost": null,
+  "supported_networks": null,
+  "escalation_route": "grs",
+  "source_ids": [
+   "power"
+  ],
+  "last_verified": "2026-12-22"
+ },
+ {
+  "id": "breb",
+  "organization": "BREB / Palli Bidyut",
+  "office": "Central",
+  "purpose": "Service",
+  "public_phone": "16899",
+  "verified_hours": null,
+  "call_cost": null,
+  "supported_networks": null,
+  "escalation_route": "grs",
+  "source_ids": [
+   "power"
+  ],
+  "last_verified": "2026-12-22"
+ },
+ {
+  "id": "dpdc",
+  "organization": "DPDC",
+  "office": "Central",
+  "purpose": "Service",
+  "public_phone": "16116",
+  "verified_hours": null,
+  "call_cost": null,
+  "supported_networks": null,
+  "escalation_route": "grs",
+  "source_ids": [
+   "power"
+  ],
+  "last_verified": "2026-12-22"
+ },
+ {
+  "id": "desco",
+  "organization": "DESCO",
+  "office": "Central",
+  "purpose": "Service",
+  "public_phone": "16120",
+  "verified_hours": null,
+  "call_cost": null,
+  "supported_networks": null,
+  "escalation_route": "grs",
+  "source_ids": [
+   "power"
+  ],
+  "last_verified": "2026-12-22"
+ },
+ {
+  "id": "wzpdcl",
+  "organization": "WZPDCL",
+  "office": "Central",
+  "purpose": "Service",
+  "public_phone": "16117",
+  "verified_hours": null,
+  "call_cost": null,
+  "supported_networks": null,
+  "escalation_route": "grs",
+  "source_ids": [
+   "power"
+  ],
+  "last_verified": "2026-12-22"
+ },
+ {
+  "id": "nesco",
+  "organization": "NESCO",
+  "office": "Central",
+  "purpose": "Service",
+  "public_phone": "16603",
+  "verified_hours": null,
+  "call_cost": null,
+  "supported_networks": null,
+  "escalation_route": "grs",
+  "source_ids": [
+   "power"
+  ],
+  "last_verified": "2026-12-22"
+ }
+]

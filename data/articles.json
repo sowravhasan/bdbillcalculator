@@ -1,0 +1,202 @@
+[
+ {
+  "id": "business-energy-audit-bangladesh",
+  "title": "Small Business Energy Audit in Bangladesh",
+  "category": "Business"
+ },
+ {
+  "id": "electricity-bill-analysis-guide",
+  "title": "Bangladesh Electricity Bill Analysis Guide for DESCO, DPDC and BPDB",
+  "category": "Bills"
+ },
+ {
+  "id": "energy-efficient-appliances-bangladesh",
+  "title": "Energy-Efficient Appliances in Bangladesh",
+  "category": "Appliances"
+ },
+ {
+  "id": "kitchen-energy-efficiency-tips",
+  "title": "Kitchen Energy Efficiency Tips for Bangladesh Homes: Rice cooker costs",
+  "category": "Appliances"
+ },
+ {
+  "id": "load-shedding-management-guide",
+  "title": "Load Shedding Management Guide for Bangladesh",
+  "category": "Backup"
+ },
+ {
+  "id": "reduce-electricity-bill-bangladesh-40-percent",
+  "title": "Can You Reduce Your Bangladesh Electricity Bill by 40%?",
+  "category": "Savings"
+ },
+ {
+  "id": "seasonal-energy-management-bangladesh",
+  "title": "Seasonal Energy Management in Bangladesh",
+  "category": "Savings"
+ },
+ {
+  "id": "smart-ac-usage-bangladesh-summer",
+  "title": "Smart AC Usage in Bangladesh During Summer",
+  "category": "Cooling"
+ },
+ {
+  "id": "smart-home-technology-bangladesh",
+  "title": "Smart Home Technology in Bangladesh",
+  "category": "Savings"
+ },
+ {
+  "id": "solar-panel-guide-bangladesh-homes",
+  "title": "Solar Panel Guide for Bangladesh Homes",
+  "category": "Solar"
+ },
+ {
+  "id": "lifeline-threshold",
+  "title": "Why the 51st electricity unit changes the first 50",
+  "category": "Rates"
+ },
+ {
+  "id": "residential-slab-calculation",
+  "title": "How progressive electricity slabs work above 75 units",
+  "category": "Rates"
+ },
+ {
+  "id": "hundred-unit-budget",
+  "title": "Budget for 100 to 500 units in Bangladesh",
+  "category": "Bills"
+ },
+ {
+  "id": "demand-charge-vat",
+  "title": "Find the VAT base and the sanctioned load on a bill",
+  "category": "Bills"
+ },
+ {
+  "id": "prepaid-first-recharge",
+  "title": "Reconcile a prepaid top-up with the vend receipt",
+  "category": "Prepaid"
+ },
+ {
+  "id": "prepaid-versus-postpaid",
+  "title": "Compare prepaid and postpaid costs over a complete month",
+  "category": "Prepaid"
+ },
+ {
+  "id": "unexpected-bill-increase",
+  "title": "Diagnose a sudden electricity bill increase",
+  "category": "Bills"
+ },
+ {
+  "id": "meter-reading-multiplier",
+  "title": "Calculate consumption when a meter has a multiplier",
+  "category": "Meters"
+ },
+ {
+  "id": "watts-kwh",
+  "title": "Convert watts to units without losing the minutes",
+  "category": "Meters"
+ },
+ {
+  "id": "one-ton-ac",
+  "title": "Estimate a one-ton AC bill from a measured night",
+  "category": "Cooling"
+ },
+ {
+  "id": "ac-size-comparison",
+  "title": "Compare AC sizes by energy per occupied hour",
+  "category": "Cooling"
+ },
+ {
+  "id": "inverter-ac-profile",
+  "title": "Read an inverter AC power profile",
+  "category": "Cooling"
+ },
+ {
+  "id": "fridge-duty-cycle",
+  "title": "Estimate refrigerator cost from a week of readings",
+  "category": "Appliances"
+ },
+ {
+  "id": "ceiling-fan-hours",
+  "title": "Count fan hours by room before replacing motors",
+  "category": "Appliances"
+ },
+ {
+  "id": "led-lighting",
+  "title": "Which lamps should you replace first?",
+  "category": "Savings"
+ },
+ {
+  "id": "gaming-pc",
+  "title": "Build a gaming PC electricity budget by activity",
+  "category": "Appliances"
+ },
+ {
+  "id": "laptop-charging",
+  "title": "Separate laptop charging from desk use",
+  "category": "Appliances"
+ },
+ {
+  "id": "router-ont",
+  "title": "Measure a router and fibre terminal together",
+  "category": "Appliances"
+ },
+ {
+  "id": "washing-machine",
+  "title": "Estimate laundry costs by programme and load",
+  "category": "Appliances"
+ },
+ {
+  "id": "water-pump",
+  "title": "Allocate a shared water pump bill by runtime",
+  "category": "Appliances"
+ },
+ {
+  "id": "water-heater",
+  "title": "Calculate the cost of an electric water heater",
+  "category": "Appliances"
+ },
+ {
+  "id": "ips-backup",
+  "title": "Estimate IPS runtime and the next recharge",
+  "category": "Backup"
+ },
+ {
+  "id": "solar-net-import",
+  "title": "Keep solar imports, exports and credits in separate columns",
+  "category": "Solar"
+ },
+ {
+  "id": "family-budget",
+  "title": "Build a family electricity budget with a mid-month check",
+  "category": "Bills"
+ },
+ {
+  "id": "night-baseload",
+  "title": "Find a persistent overnight load from meter readings",
+  "category": "Meters"
+ },
+ {
+  "id": "shared-meter-reconciliation",
+  "title": "When room submeters do not add up to the main bill",
+  "category": "Bills"
+ },
+ {
+  "id": "irrigation-pump-account",
+  "title": "How to check an LT-B irrigation pump bill in a dry month",
+  "category": "Farms"
+ },
+ {
+  "id": "shop-registers",
+  "title": "Checking a shop bill when the meter shows peak and off-peak",
+  "category": "Shops"
+ },
+ {
+  "id": "pbs-first-bill",
+  "title": "Your first Palli Bidyut bill after moving into a home",
+  "category": "Bills"
+ },
+ {
+  "id": "connection-load-list",
+  "title": "Preparing a load list before applying for a home connection",
+  "category": "Connections"
+ }
+]

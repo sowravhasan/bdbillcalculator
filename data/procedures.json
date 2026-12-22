@@ -1,0 +1,662 @@
+[
+ {
+  "id": "bpdbLT-A",
+  "provider": "bpdb",
+  "customer_type": "LT-A",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Ask about applicable rooftop rules and building clearance for taller buildings."
+  ],
+  "channel": "bpdbapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "bpdbapply"
+  ]
+ },
+ {
+  "id": "bpdbLT-B",
+  "provider": "bpdb",
+  "customer_type": "LT-B",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Irrigation committee approval. Confirm land use and pump load."
+  ],
+  "channel": "bpdbapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "bpdbapply"
+  ]
+ },
+ {
+  "id": "bpdbLT-E",
+  "provider": "bpdb",
+  "customer_type": "LT-E",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence. Check rooftop and building requirements."
+  ],
+  "channel": "bpdbapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "bpdbapply"
+  ]
+ },
+ {
+  "id": "bpdbLT-C1",
+  "provider": "bpdb",
+  "customer_type": "LT-C1",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence and industrial site evidence. Confirm rooftop rules."
+  ],
+  "channel": "bpdbapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "bpdbapply"
+  ]
+ },
+ {
+  "id": "bpdbLT-T",
+  "provider": "bpdb",
+  "customer_type": "LT-T",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Purpose, duration, permission from the appropriate authority and tenancy evidence if applicable."
+  ],
+  "channel": "bpdbapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "bpdbapply"
+  ]
+ },
+ {
+  "id": "brebLT-A",
+  "provider": "breb",
+  "customer_type": "LT-A",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Ask about applicable rooftop rules and building clearance for taller buildings."
+  ],
+  "channel": "pbsapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "pbsapply"
+  ]
+ },
+ {
+  "id": "brebLT-B",
+  "provider": "breb",
+  "customer_type": "LT-B",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Irrigation committee approval. Confirm land use and pump load."
+  ],
+  "channel": "pbsapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "pbsapply"
+  ]
+ },
+ {
+  "id": "brebLT-E",
+  "provider": "breb",
+  "customer_type": "LT-E",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence. Check rooftop and building requirements."
+  ],
+  "channel": "pbsapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "pbsapply"
+  ]
+ },
+ {
+  "id": "brebLT-C1",
+  "provider": "breb",
+  "customer_type": "LT-C1",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence and industrial site evidence. Confirm rooftop rules."
+  ],
+  "channel": "pbsapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "pbsapply"
+  ]
+ },
+ {
+  "id": "brebLT-T",
+  "provider": "breb",
+  "customer_type": "LT-T",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Purpose, duration, permission from the appropriate authority and tenancy evidence if applicable."
+  ],
+  "channel": "pbsapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "pbsapply"
+  ]
+ },
+ {
+  "id": "dpdcLT-A",
+  "provider": "dpdc",
+  "customer_type": "LT-A",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Ask about applicable rooftop rules and building clearance for taller buildings."
+  ],
+  "channel": "dpdcapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "dpdcapply"
+  ]
+ },
+ {
+  "id": "dpdcLT-B",
+  "provider": "dpdc",
+  "customer_type": "LT-B",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Irrigation committee approval. Confirm land use and pump load."
+  ],
+  "channel": "dpdcapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "dpdcapply"
+  ]
+ },
+ {
+  "id": "dpdcLT-E",
+  "provider": "dpdc",
+  "customer_type": "LT-E",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence. Check rooftop and building requirements."
+  ],
+  "channel": "dpdcapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "dpdcapply"
+  ]
+ },
+ {
+  "id": "dpdcLT-C1",
+  "provider": "dpdc",
+  "customer_type": "LT-C1",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence and industrial site evidence. Confirm rooftop rules."
+  ],
+  "channel": "dpdcapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "dpdcapply"
+  ]
+ },
+ {
+  "id": "dpdcLT-T",
+  "provider": "dpdc",
+  "customer_type": "LT-T",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Purpose, duration, permission from the appropriate authority and tenancy evidence if applicable."
+  ],
+  "channel": "dpdcapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "dpdcapply"
+  ]
+ },
+ {
+  "id": "descoLT-A",
+  "provider": "desco",
+  "customer_type": "LT-A",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Ask about applicable rooftop rules and building clearance for taller buildings."
+  ],
+  "channel": "descoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "descoapply"
+  ]
+ },
+ {
+  "id": "descoLT-B",
+  "provider": "desco",
+  "customer_type": "LT-B",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Irrigation committee approval. Confirm land use and pump load."
+  ],
+  "channel": "descoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "descoapply"
+  ]
+ },
+ {
+  "id": "descoLT-E",
+  "provider": "desco",
+  "customer_type": "LT-E",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence. Check rooftop and building requirements."
+  ],
+  "channel": "descoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "descoapply"
+  ]
+ },
+ {
+  "id": "descoLT-C1",
+  "provider": "desco",
+  "customer_type": "LT-C1",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence and industrial site evidence. Confirm rooftop rules."
+  ],
+  "channel": "descoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "descoapply"
+  ]
+ },
+ {
+  "id": "descoLT-T",
+  "provider": "desco",
+  "customer_type": "LT-T",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Purpose, duration, permission from the appropriate authority and tenancy evidence if applicable."
+  ],
+  "channel": "descoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "descoapply"
+  ]
+ },
+ {
+  "id": "wzpdclLT-A",
+  "provider": "wzpdcl",
+  "customer_type": "LT-A",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Ask about applicable rooftop rules and building clearance for taller buildings."
+  ],
+  "channel": "wzpdclapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "wzpdclapply"
+  ]
+ },
+ {
+  "id": "wzpdclLT-B",
+  "provider": "wzpdcl",
+  "customer_type": "LT-B",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Irrigation committee approval. Confirm land use and pump load."
+  ],
+  "channel": "wzpdclapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "wzpdclapply"
+  ]
+ },
+ {
+  "id": "wzpdclLT-E",
+  "provider": "wzpdcl",
+  "customer_type": "LT-E",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence. Check rooftop and building requirements."
+  ],
+  "channel": "wzpdclapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "wzpdclapply"
+  ]
+ },
+ {
+  "id": "wzpdclLT-C1",
+  "provider": "wzpdcl",
+  "customer_type": "LT-C1",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence and industrial site evidence. Confirm rooftop rules."
+  ],
+  "channel": "wzpdclapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "wzpdclapply"
+  ]
+ },
+ {
+  "id": "wzpdclLT-T",
+  "provider": "wzpdcl",
+  "customer_type": "LT-T",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Purpose, duration, permission from the appropriate authority and tenancy evidence if applicable."
+  ],
+  "channel": "wzpdclapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "wzpdclapply"
+  ]
+ },
+ {
+  "id": "nescoLT-A",
+  "provider": "nesco",
+  "customer_type": "LT-A",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Ask about applicable rooftop rules and building clearance for taller buildings."
+  ],
+  "channel": "nescoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "nescoapply"
+  ]
+ },
+ {
+  "id": "nescoLT-B",
+  "provider": "nesco",
+  "customer_type": "LT-B",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Irrigation committee approval. Confirm land use and pump load."
+  ],
+  "channel": "nescoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "nescoapply"
+  ]
+ },
+ {
+  "id": "nescoLT-E",
+  "provider": "nesco",
+  "customer_type": "LT-E",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence. Check rooftop and building requirements."
+  ],
+  "channel": "nescoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "nescoapply"
+  ]
+ },
+ {
+  "id": "nescoLT-C1",
+  "provider": "nesco",
+  "customer_type": "LT-C1",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Trade licence and industrial site evidence. Confirm rooftop rules."
+  ],
+  "channel": "nescoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "nescoapply"
+  ]
+ },
+ {
+  "id": "nescoLT-T",
+  "provider": "nesco",
+  "customer_type": "LT-T",
+  "request": "New supply",
+  "prerequisites": "Match class and office first",
+  "checklist": [
+   "Photo and an accepted identity document",
+   "Requested load",
+   "Site rights or applicable lease evidence",
+   "Purpose, duration, permission from the appropriate authority and tenancy evidence if applicable."
+  ],
+  "channel": "nescoapply",
+  "fee": null,
+  "turnaround": null,
+  "escalation": "grs",
+  "source_ids": [
+   "docs",
+   "applications",
+   "nescoapply"
+  ]
+ }
+]

@@ -1,0 +1,387 @@
+[
+ {
+  "id": "BD-2026-06-r1",
+  "authority": "BERC",
+  "order": "2026/22",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "effective_from": "2026-06",
+  "effective_to": null,
+  "checked_at": "2026-12-22",
+  "unit": "paisa/kWh",
+  "classes": [
+   {
+    "id": "LT-A",
+    "name": "Household",
+    "bn": "আবাসিক",
+    "voltage": "230/400 V",
+    "phase": "1/3",
+    "contract": "≤7.5 / ≤80 kW",
+    "demand": 42,
+    "prices": [],
+    "page": 1
+   },
+   {
+    "id": "LT-B",
+    "name": "Irrigation and farm pumps",
+    "bn": "সেচ ও কৃষি পাম্প",
+    "voltage": "230/400 V",
+    "phase": "1/3",
+    "contract": "≤7.5 / ≤80 kW",
+    "demand": 42,
+    "prices": [
+     604
+    ],
+    "page": 1
+   },
+   {
+    "id": "LT-C1",
+    "name": "Small industry",
+    "bn": "ক্ষুদ্র শিল্প",
+    "voltage": "230/400 V",
+    "phase": "1/3",
+    "contract": "≤7.5 / ≤80 kW",
+    "demand": 48,
+    "prices": [
+     1273,
+     1145,
+     1527
+    ],
+    "page": 1
+   },
+   {
+    "id": "LT-C2",
+    "name": "Construction",
+    "bn": "নির্মাণ",
+    "voltage": "230/400 V",
+    "phase": "1/3",
+    "contract": "≤7.5 / ≤80 kW",
+    "demand": 120,
+    "prices": [
+     1809
+    ],
+    "page": 1
+   },
+   {
+    "id": "LT-D1",
+    "name": "Education, religious, charitable institutions and hospitals",
+    "bn": "শিক্ষা, ধর্মীয় ও দাতব্য প্রতিষ্ঠান এবং হাসপাতাল",
+    "voltage": "230/400 V",
+    "phase": "1/3",
+    "contract": "≤7.5 / ≤80 kW",
+    "demand": 60,
+    "prices": [
+     905
+    ],
+    "page": 1
+   },
+   {
+    "id": "LT-D2",
+    "name": "Street lighting and water pumps",
+    "bn": "রাস্তার আলো ও পানির পাম্প",
+    "voltage": "230/400 V",
+    "phase": "1/3",
+    "contract": "≤7.5 / ≤80 kW",
+    "demand": 90,
+    "prices": [
+     1146
+    ],
+    "page": 1
+   },
+   {
+    "id": "LT-D3",
+    "name": "EV and battery charging",
+    "bn": "ইভি ও ব্যাটারি চার্জিং",
+    "voltage": "230/400 V",
+    "phase": "1/3",
+    "contract": "≤7.5 / ≤80 kW",
+    "demand": 90,
+    "prices": [
+     1136,
+     1022,
+     909,
+     1420
+    ],
+    "page": 1
+   },
+   {
+    "id": "LT-E",
+    "name": "Commercial and office",
+    "bn": "বাণিজ্যিক ও অফিস",
+    "voltage": "230/400 V",
+    "phase": "1/3",
+    "contract": "≤7.5 / ≤80 kW",
+    "demand": 90,
+    "prices": [
+     1536,
+     1382,
+     1843
+    ],
+    "page": 2
+   },
+   {
+    "id": "LT-T",
+    "name": "Temporary supply",
+    "bn": "অস্থায়ী সংযোগ",
+    "voltage": "230/400 V",
+    "phase": "1/3",
+    "contract": "≤7.5 / ≤80 kW",
+    "demand": 120,
+    "prices": [
+     2381
+    ],
+    "page": 2
+   },
+   {
+    "id": "MT-1",
+    "name": "Residential",
+    "bn": "আবাসিক",
+    "voltage": "11 kV",
+    "phase": "3",
+    "contract": ">50 kW to 5 MW",
+    "demand": 90,
+    "prices": [
+     1250,
+     1125,
+     1562
+    ],
+    "page": 2
+   },
+   {
+    "id": "MT-2",
+    "name": "Shops and offices",
+    "bn": "দোকান ও অফিস",
+    "voltage": "11 kV",
+    "phase": "3",
+    "contract": ">50 kW to 5 MW",
+    "demand": 90,
+    "prices": [
+     1393,
+     1254,
+     1741
+    ],
+    "page": 2
+   },
+   {
+    "id": "MT-3",
+    "name": "Industry",
+    "bn": "শিল্প",
+    "voltage": "11 kV",
+    "phase": "3",
+    "contract": ">50 kW to 5 MW",
+    "demand": 90,
+    "prices": [
+     1285,
+     1156,
+     1606
+    ],
+    "page": 2
+   },
+   {
+    "id": "MT-4",
+    "name": "Construction",
+    "bn": "নির্মাণ",
+    "voltage": "11 kV",
+    "phase": "3",
+    "contract": ">50 kW to 5 MW",
+    "demand": 120,
+    "prices": [
+     1716,
+     1544,
+     2145
+    ],
+    "page": 2
+   },
+   {
+    "id": "MT-5",
+    "name": "General, special campus rules",
+    "bn": "সাধারণ, বিশেষ ক্যাম্পাস বিধি",
+    "voltage": "11 kV",
+    "phase": "3",
+    "contract": ">50 kW to 5 MW",
+    "demand": 90,
+    "prices": [
+     1258,
+     1132,
+     1572
+    ],
+    "page": 2
+   },
+   {
+    "id": "MT-6",
+    "name": "Temporary",
+    "bn": "অস্থায়ী",
+    "voltage": "11 kV",
+    "phase": "3",
+    "contract": ">50 kW to 5 MW",
+    "demand": 120,
+    "prices": [
+     2256
+    ],
+    "page": 2
+   },
+   {
+    "id": "MT-7",
+    "name": "EV and battery charging",
+    "bn": "ইভি ও ব্যাটারি চার্জিং",
+    "voltage": "11 kV",
+    "phase": "3",
+    "contract": ">50 kW to 5 MW",
+    "demand": 90,
+    "prices": [
+     1131,
+     1018,
+     905,
+     1414
+    ],
+    "page": 3
+   },
+   {
+    "id": "MT-8",
+    "name": "Irrigation",
+    "bn": "সেচ",
+    "voltage": "11 kV",
+    "phase": "3",
+    "contract": ">50 kW to 5 MW",
+    "demand": 90,
+    "prices": [
+     738,
+     664,
+     923
+    ],
+    "page": 3
+   },
+   {
+    "id": "HT-1",
+    "name": "General",
+    "bn": "সাধারণ",
+    "voltage": "33 kV",
+    "phase": "3",
+    "contract": ">5 to 30 MW",
+    "demand": 90,
+    "prices": [
+     1254,
+     1128,
+     1567
+    ],
+    "page": 3
+   },
+   {
+    "id": "HT-2",
+    "name": "Office",
+    "bn": "অফিস",
+    "voltage": "33 kV",
+    "phase": "3",
+    "contract": ">5 to 30 MW",
+    "demand": 90,
+    "prices": [
+     1364,
+     1228,
+     1705
+    ],
+    "page": 3
+   },
+   {
+    "id": "HT-3",
+    "name": "Industry",
+    "bn": "শিল্প",
+    "voltage": "33 kV",
+    "phase": "3",
+    "contract": ">5 to 30 MW",
+    "demand": 90,
+    "prices": [
+     1275,
+     1147,
+     1593
+    ],
+    "page": 3
+   },
+   {
+    "id": "HT-4",
+    "name": "Construction",
+    "bn": "নির্মাণ",
+    "voltage": "33 kV",
+    "phase": "3",
+    "contract": ">5 to 30 MW",
+    "demand": 90,
+    "prices": [
+     1596,
+     1436,
+     1995
+    ],
+    "page": 3
+   },
+   {
+    "id": "EHT-1",
+    "name": "General 20–140 MW",
+    "bn": "সাধারণ ২০–১৪০ মেগাওয়াট",
+    "voltage": "132/230 kV",
+    "phase": "3",
+    "contract": "General 20–140 MW",
+    "demand": 90,
+    "prices": [
+     1266,
+     1139,
+     1582
+    ],
+    "page": 3
+   },
+   {
+    "id": "EHT-2",
+    "name": "General over 140 MW",
+    "bn": "সাধারণ ১৪০ মেগাওয়াটের বেশি",
+    "voltage": "132/230 kV",
+    "phase": "3",
+    "contract": "General over 140 MW",
+    "demand": 90,
+    "prices": [
+     1261,
+     1135,
+     1576
+    ],
+    "page": 3
+   }
+  ],
+  "life": 463,
+  "cap": 50,
+  "steps": [
+   [
+    75,
+    526
+   ],
+   [
+    200,
+    850
+   ],
+   [
+    300,
+    910
+   ],
+   [
+    400,
+    962
+   ],
+   [
+    600,
+    1501
+   ],
+   [
+    null,
+    1735
+   ]
+  ],
+  "meter": [
+   "pre",
+   "post"
+  ],
+  "minimum": null,
+  "rent": null,
+  "vat": null,
+  "exemptions": null,
+  "rounding": null,
+  "rebate": 0.5,
+  "terms": "p4 notes 2–7. Sanctioned kW for LT/MT. Higher of recorded maximum and 80% sanctioned for HT/EHT. MT-5 campus exception. Peak 17–23, EV super off-peak 05–09. Prepaid rebate on net excluding VAT."
+ }
+]

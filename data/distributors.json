@@ -1,0 +1,306 @@
+[
+ {
+  "id": "bpdb",
+  "name": "BPDB",
+  "official": "হোম | বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড",
+  "aliases": [
+   "BPDB"
+  ],
+  "role": "Distributor",
+  "territory": null,
+  "portal": "bpdb",
+  "application": "bpdbapply",
+  "payment": null,
+  "billing": null,
+  "complaint": "grs",
+  "outage": null,
+  "tariff": "order",
+  "source_ids": [
+   "bpdb",
+   "bpdbapply",
+   "applications",
+   "power"
+  ],
+  "links": {
+   "website": {
+    "source_id": "bpdb",
+    "url": "https://bpdb.gov.bd/"
+   },
+   "application": {
+    "source_id": "bpdbapply",
+    "url": "https://newconnection.bpdb.gov.bd/"
+   },
+   "billing": null,
+   "complaint": {
+    "source_id": "grs",
+    "url": "https://www.grs.gov.bd/"
+   },
+   "payment": null,
+   "outage": {
+    "source_id": "bpdb",
+    "url": "https://bpdb.gov.bd/pages/static-pages/6922de2e933eb65569e18d6c"
+   },
+   "tariff": {
+    "source_id": "order",
+    "url": "https://customer.nesco.gov.bd/uploads/acts_and_policies/Retail-electricity-tariff-2026.pdf"
+   }
+  }
+ },
+ {
+  "id": "breb",
+  "name": "BREB / Palli Bidyut",
+  "official": "হোম | বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড",
+  "aliases": [
+   "BREB / Palli Bidyut",
+   "polli biddut",
+   "পল্লী বিদ্যুৎ",
+   "pbs",
+   "palli bidyut",
+   "পল্লী"
+  ],
+  "role": "Board / PBS",
+  "territory": null,
+  "portal": "breb",
+  "application": "pbsapply",
+  "payment": null,
+  "billing": null,
+  "complaint": "grs",
+  "outage": null,
+  "tariff": "order",
+  "source_ids": [
+   "breb",
+   "pbsapply",
+   "applications",
+   "power"
+  ],
+  "links": {
+   "website": {
+    "source_id": "breb",
+    "url": "https://reb.gov.bd/"
+   },
+   "application": {
+    "source_id": "pbsapply",
+    "url": "https://www.rebpbs.com/"
+   },
+   "billing": null,
+   "complaint": {
+    "source_id": "grs",
+    "url": "https://www.grs.gov.bd/"
+   },
+   "payment": {
+    "source_id": "breb",
+    "url": "https://reb.gov.bd/pages/static-pages/6922dcac933eb65569e11845"
+   },
+   "outage": null,
+   "tariff": {
+    "source_id": "order",
+    "url": "https://customer.nesco.gov.bd/uploads/acts_and_policies/Retail-electricity-tariff-2026.pdf"
+   },
+   "office": {
+    "source_id": "breb",
+    "url": "https://reb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d7"
+   }
+  }
+ },
+ {
+  "id": "dpdc",
+  "name": "DPDC",
+  "official": "হোম | ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লিমিটেড (ডিপিডিসি)",
+  "aliases": [
+   "DPDC"
+  ],
+  "role": "Distributor",
+  "territory": null,
+  "portal": "dpdc",
+  "application": "dpdcapply",
+  "payment": null,
+  "billing": null,
+  "complaint": "grs",
+  "outage": null,
+  "tariff": "order",
+  "source_ids": [
+   "dpdc",
+   "dpdcapply",
+   "applications",
+   "power"
+  ],
+  "links": {
+   "website": {
+    "source_id": "dpdc",
+    "url": "https://dpdc.gov.bd/"
+   },
+   "application": {
+    "source_id": "dpdcapply",
+    "url": "https://onlineapplication.dpdc.org.bd/"
+   },
+   "billing": {
+    "source_id": "dpdc",
+    "url": "https://dpdc.gov.bd/pages/static-pages/6922dee2933eb65569e1e1bb"
+   },
+   "complaint": {
+    "source_id": "grs",
+    "url": "https://www.grs.gov.bd/"
+   },
+   "payment": {
+    "source_id": "dpdc",
+    "url": "https://dpdc.gov.bd/pages/static-pages/6922ddfb933eb65569e176f6"
+   },
+   "outage": null,
+   "tariff": {
+    "source_id": "order",
+    "url": "https://customer.nesco.gov.bd/uploads/acts_and_policies/Retail-electricity-tariff-2026.pdf"
+   }
+  }
+ },
+ {
+  "id": "desco",
+  "name": "DESCO",
+  "official": "হোম | ঢাকা ইলেকট্রিসিটি সাপ্লাই পিএলসি (ডেসকো)",
+  "aliases": [
+   "DESCO"
+  ],
+  "role": "Distributor",
+  "territory": null,
+  "portal": "desco",
+  "application": "descoapply",
+  "payment": null,
+  "billing": "descopre",
+  "complaint": "grs",
+  "outage": null,
+  "tariff": "order",
+  "source_ids": [
+   "desco",
+   "descoapply",
+   "applications",
+   "power"
+  ],
+  "links": {
+   "website": {
+    "source_id": "desco",
+    "url": "https://desco.gov.bd/"
+   },
+   "application": {
+    "source_id": "descoapply",
+    "url": "https://ocsms.desco.org.bd/"
+   },
+   "billing": {
+    "source_id": "desco",
+    "url": "https://desco.gov.bd/pages/static-pages/6922e007933eb65569e251c9"
+   },
+   "complaint": {
+    "source_id": "grs",
+    "url": "https://www.grs.gov.bd/"
+   },
+   "payment": {
+    "source_id": "desco",
+    "url": "https://desco.gov.bd/pages/static-pages/6922de0f933eb65569e17ea9"
+   },
+   "outage": null,
+   "tariff": {
+    "source_id": "order",
+    "url": "https://customer.nesco.gov.bd/uploads/acts_and_policies/Retail-electricity-tariff-2026.pdf"
+   }
+  }
+ },
+ {
+  "id": "wzpdcl",
+  "name": "WZPDCL",
+  "official": "হোম | ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি.",
+  "aliases": [
+   "WZPDCL"
+  ],
+  "role": "Distributor",
+  "territory": null,
+  "portal": "wzpdcl",
+  "application": "wzpdclapply",
+  "payment": null,
+  "billing": null,
+  "complaint": "grs",
+  "outage": null,
+  "tariff": "order",
+  "source_ids": [
+   "wzpdcl",
+   "wzpdclapply",
+   "applications",
+   "power"
+  ],
+  "links": {
+   "website": {
+    "source_id": "wzpdcl",
+    "url": "https://wzpdcl.gov.bd/"
+   },
+   "application": {
+    "source_id": "wzpdclapply",
+    "url": "https://newconnection.wzpdcl.gov.bd/"
+   },
+   "billing": null,
+   "complaint": {
+    "source_id": "grs",
+    "url": "https://www.grs.gov.bd/"
+   },
+   "payment": null,
+   "outage": {
+    "source_id": "wzpdcl",
+    "url": "https://wzpdcl.gov.bd/pages/files/6965dba2af6c385f9948de39"
+   },
+   "tariff": {
+    "source_id": "order",
+    "url": "https://customer.nesco.gov.bd/uploads/acts_and_policies/Retail-electricity-tariff-2026.pdf"
+   }
+  }
+ },
+ {
+  "id": "nesco",
+  "name": "NESCO",
+  "official": "হোম | নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি",
+  "aliases": [
+   "NESCO"
+  ],
+  "role": "Distributor",
+  "territory": null,
+  "portal": "nesco",
+  "application": "nescoapply",
+  "payment": null,
+  "billing": "nescoportal",
+  "complaint": "grs",
+  "outage": null,
+  "tariff": "order",
+  "source_ids": [
+   "nesco",
+   "nescoapply",
+   "applications",
+   "power"
+  ],
+  "links": {
+   "website": {
+    "source_id": "nesco",
+    "url": "https://nesco.gov.bd/"
+   },
+   "application": {
+    "source_id": "nescoapply",
+    "url": "https://connection.nesco.gov.bd/"
+   },
+   "billing": {
+    "source_id": "nescoportal",
+    "url": "https://customer.nesco.gov.bd/"
+   },
+   "complaint": {
+    "source_id": "library",
+    "url": "https://complain.nesco.gov.bd/nesco-citizen-complaint"
+   },
+   "payment": {
+    "source_id": "library",
+    "url": "https://customer.nesco.gov.bd/bill-payment-media"
+   },
+   "outage": null,
+   "tariff": {
+    "source_id": "order",
+    "url": "https://customer.nesco.gov.bd/uploads/acts_and_policies/Retail-electricity-tariff-2026.pdf"
+   },
+   "office": {
+    "source_id": "library",
+    "url": "https://customer.nesco.gov.bd/office-wise-complain"
+   }
+  }
+ }
+]

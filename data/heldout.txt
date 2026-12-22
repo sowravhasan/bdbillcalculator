@@ -1,0 +1,42 @@
+﻿homna150|হোমনা, কুমিল্লায় আমার বাসা। পল্লী বিদ্যুতের বিল ১৫০ ইউনিটে কত হবে?|1032.00|homna
+village|Dhaka ar grame 100 unit er bill ki same?|607.00|amend
+jump|৫০ থেকে ৫১ ইউনিট হলে বিল এত বাড়ল কেন?|268.26|amend
+less|আমি ৫০০ টাকা রিচার্জ করেছি, মিটারে কম টাকা দেখাচ্ছে কেন?|রসিদ|prepaid
+twice|এক মাসে দুইবার রিচার্জ করলে কি দুইবার ডিমান্ড চার্জ কাটবে?|প্রথম|prepaid
+code|DESCO prepaid meter e balance dekhar code ki?|মডেল|power
+shop|আমার দোকানে ২০০ ইউনিট। আবাসিক হিসাব ব্যবহার করা যাবে?|এলটি-ই|order
+pump|আমার সেচ পাম্পের বিল কীভাবে হিসাব করব?|এমটি-৮|order
+outage|বিদ্যুৎ নেই। অভিযোগের জন্য কোন নম্বরে ফোন করব?|১৬৯৯৯|power
+tenant|My landlord charges a flat rate. How can I compare it with the main bill?|submeter|order
+danger|A wire has fallen outside my house.|999|police
+schedule|Give me today’s outage schedule.|No live|power
+danger|Flood water near meter. My bill is due.|999|hazard
+danger|My friend has an electric shock|999|police
+danger|আগুন লেগেছে মিটারে|৯৯৯|hazard
+danger|Sparks on my meter after a recharge|999|police
+danger|Burning smell at a socket|999|hazard
+outage|WZPDCL hotline please|16117|power
+outage|NESCO power cut|16603|power
+outage|Need the DESCO helpline|16120|power
+outage|No electricity at DPDC|16116|power
+outage|BPDB hotline|16200|power
+outage|Polli Biddut hotline|16899|power
+village|How much for 49 kWh?|226.87|amend
+village|৭৫ ইউনিটের দাম|394.50|order
+village|76 units residential|403.00|order
+village|250 kWh cost|1912.00|order
+village|২০০ ইউনিট কত হবে?|1457.00|order
+village|400 units energy|3329.00|order
+village|601 units?|6348.35|order
+village|700 kWh total energy|8066.00|order
+LT-E|What is LT-E flat?|15.36|order
+MT-8|MT-8 price please|7.38|order
+LT-D3|Show LT-D3 tariff|9.09|order
+MT-7|MT-7 peak charge|14.14|order
+HT-2|Find HT-2 cost|13.64|order
+EHT-1|EHT-1 off peak|11.39|order
+LT-B|LT-B rate?|6.04|order
+LT-C2|What about LT-C2?|18.09|order
+MT-2|MT-2 shop rate|13.93|order
+unknown|100 units January 2025|June 2026|power
+unknown|what is the charge for 100 units in July 2026|June 2026|power

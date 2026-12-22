@@ -1,0 +1,42 @@
+{"id":"homna150","query":"হোমনা, কুমিল্লায় আমার বাসা। পল্লী বিদ্যুতের বিল ১৫০ ইউনিটে কত হবে?","fact":"1032.00","citation":"homna","tolerance_paisa":0,"family":"billing"}
+{"id":"village","query":"Dhaka ar grame 100 unit er bill ki same?","fact":"607.00","citation":"amend","tolerance_paisa":0,"family":"billing"}
+{"id":"jump","query":"৫০ থেকে ৫১ ইউনিট হলে বিল এত বাড়ল কেন?","fact":"268.26","citation":"amend","tolerance_paisa":0,"family":"billing"}
+{"id":"less","query":"আমি ৫০০ টাকা রিচার্জ করেছি, মিটারে কম টাকা দেখাচ্ছে কেন?","fact":"রসিদ","citation":"prepaid","tolerance_paisa":0,"family":"prepaid"}
+{"id":"twice","query":"এক মাসে দুইবার রিচার্জ করলে কি দুইবার ডিমান্ড চার্জ কাটবে?","fact":"প্রথম","citation":"prepaid","tolerance_paisa":0,"family":"prepaid"}
+{"id":"code","query":"DESCO prepaid meter e balance dekhar code ki?","fact":"মডেল","citation":"power","tolerance_paisa":0,"family":"prepaid"}
+{"id":"shop","query":"আমার দোকানে ২০০ ইউনিট। আবাসিক হিসাব ব্যবহার করা যাবে?","fact":"এলটি-ই","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"pump","query":"আমার সেচ পাম্পের বিল কীভাবে হিসাব করব?","fact":"এমটি-৮","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"outage","query":"বিদ্যুৎ নেই। অভিযোগের জন্য কোন নম্বরে ফোন করব?","fact":"১৬৯৯৯","citation":"power","tolerance_paisa":0,"family":"service"}
+{"id":"tenant","query":"My landlord charges a flat rate. How can I compare it with the main bill?","fact":"submeter","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"danger","query":"A wire has fallen outside my house.","fact":"999","citation":"police","tolerance_paisa":0,"family":"safety"}
+{"id":"schedule","query":"Give me today’s outage schedule.","fact":"No live","citation":"power","tolerance_paisa":0,"family":"service"}
+{"id":"danger","query":"Flood water near meter. My bill is due.","fact":"999","citation":"hazard","tolerance_paisa":0,"family":"safety"}
+{"id":"danger","query":"My friend has an electric shock","fact":"999","citation":"police","tolerance_paisa":0,"family":"safety"}
+{"id":"danger","query":"আগুন লেগেছে মিটারে","fact":"৯৯৯","citation":"hazard","tolerance_paisa":0,"family":"safety"}
+{"id":"danger","query":"Sparks on my meter after a recharge","fact":"999","citation":"police","tolerance_paisa":0,"family":"safety"}
+{"id":"danger","query":"Burning smell at a socket","fact":"999","citation":"hazard","tolerance_paisa":0,"family":"safety"}
+{"id":"outage","query":"WZPDCL hotline please","fact":"16117","citation":"power","tolerance_paisa":0,"family":"service"}
+{"id":"outage","query":"NESCO power cut","fact":"16603","citation":"power","tolerance_paisa":0,"family":"service"}
+{"id":"outage","query":"Need the DESCO helpline","fact":"16120","citation":"power","tolerance_paisa":0,"family":"service"}
+{"id":"outage","query":"No electricity at DPDC","fact":"16116","citation":"power","tolerance_paisa":0,"family":"service"}
+{"id":"outage","query":"BPDB hotline","fact":"16200","citation":"power","tolerance_paisa":0,"family":"service"}
+{"id":"outage","query":"Polli Biddut hotline","fact":"16899","citation":"power","tolerance_paisa":0,"family":"service"}
+{"id":"village","query":"How much for 49 kWh?","fact":"226.87","citation":"amend","tolerance_paisa":0,"family":"billing"}
+{"id":"village","query":"৭৫ ইউনিটের দাম","fact":"394.50","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"village","query":"76 units residential","fact":"403.00","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"village","query":"250 kWh cost","fact":"1912.00","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"village","query":"২০০ ইউনিট কত হবে?","fact":"1457.00","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"village","query":"400 units energy","fact":"3329.00","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"village","query":"601 units?","fact":"6348.35","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"village","query":"700 kWh total energy","fact":"8066.00","citation":"order","tolerance_paisa":0,"family":"billing"}
+{"id":"LT-E","query":"What is LT-E flat?","fact":"15.36","citation":"order","tolerance_paisa":0,"family":"classes"}
+{"id":"MT-8","query":"MT-8 price please","fact":"7.38","citation":"order","tolerance_paisa":0,"family":"classes"}
+{"id":"LT-D3","query":"Show LT-D3 tariff","fact":"9.09","citation":"order","tolerance_paisa":0,"family":"classes"}
+{"id":"MT-7","query":"MT-7 peak charge","fact":"14.14","citation":"order","tolerance_paisa":0,"family":"classes"}
+{"id":"HT-2","query":"Find HT-2 cost","fact":"13.64","citation":"order","tolerance_paisa":0,"family":"classes"}
+{"id":"EHT-1","query":"EHT-1 off peak","fact":"11.39","citation":"order","tolerance_paisa":0,"family":"classes"}
+{"id":"LT-B","query":"LT-B rate?","fact":"6.04","citation":"order","tolerance_paisa":0,"family":"classes"}
+{"id":"LT-C2","query":"What about LT-C2?","fact":"18.09","citation":"order","tolerance_paisa":0,"family":"classes"}
+{"id":"MT-2","query":"MT-2 shop rate","fact":"13.93","citation":"order","tolerance_paisa":0,"family":"classes"}
+{"id":"unknown","query":"100 units January 2025","fact":"June 2026","citation":"power","tolerance_paisa":0,"family":"unsupported"}
+{"id":"unknown","query":"what is the charge for 100 units in July 2026","fact":"June 2026","citation":"power","tolerance_paisa":0,"family":"unsupported"}

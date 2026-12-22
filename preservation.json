@@ -1,0 +1,108 @@
+{
+  "routes": {
+    "/about": [
+      "About BD Bill Calculator"
+    ],
+    "/bangladesh-electricity-rates-2026": [
+      "Electricity Unit Price in Bangladesh"
+    ],
+    "/blog/business-energy-audit-bangladesh": [
+      "Small Business Energy Audit in Bangladesh"
+    ],
+    "/blog/electricity-bill-analysis-guide": [
+      "Bangladesh Electricity Bill Analysis Guide for DESCO, DPDC and BPDB"
+    ],
+    "/blog/energy-efficient-appliances-bangladesh": [
+      "Energy-Efficient Appliances in Bangladesh"
+    ],
+    "/blog/kitchen-energy-efficiency-tips": [
+      "Kitchen Energy Efficiency Tips for Bangladesh Homes"
+    ],
+    "/blog/load-shedding-management-guide": [
+      "Load Shedding Management Guide for Bangladesh"
+    ],
+    "/blog/reduce-electricity-bill-bangladesh-40-percent": [
+      "Can You Reduce Your Bangladesh Electricity Bill by 40%?"
+    ],
+    "/blog/seasonal-energy-management-bangladesh": [
+      "Seasonal Energy Management in Bangladesh"
+    ],
+    "/blog/smart-ac-usage-bangladesh-summer": [
+      "Smart AC Usage in Bangladesh During Summer"
+    ],
+    "/blog/smart-home-technology-bangladesh": [
+      "Smart Home Technology in Bangladesh"
+    ],
+    "/blog/solar-panel-guide-bangladesh-homes": [
+      "Solar Panel Guide for Bangladesh Homes"
+    ],
+    "/blog": [
+      "Energy Saving Tips",
+      "Blog"
+    ],
+    "/bn": [
+      "বিদ্যুৎ বিল ক্যালকুলেটর"
+    ],
+    "/contact": [
+      "Contact",
+      "Sowrav Hasan"
+    ],
+    "/energy-tips": [
+      "Energy Saving Tips",
+      "Bangladesh"
+    ],
+    "/": [
+      "Bangladesh Electricity Bill Calculator",
+      "BPDB",
+      "DESCO",
+      "DPDC",
+      "WZPDCL"
+    ],
+    "/methodology": [
+      "Electricity Bill Calculation"
+    ],
+    "/privacy": [
+      "Privacy Policy"
+    ],
+    "/terms": [
+      "Terms of Service"
+    ],
+    "/blog/solar-panel-guide-bangladesh-homes.html": "/blog/solar-panel-guide-bangladesh-homes",
+    "/blog/energy-efficient-appliances-bangladesh.html": "/blog/energy-efficient-appliances-bangladesh",
+    "/blog/electricity-bill-analysis-guide.html": "/blog/electricity-bill-analysis-guide",
+    "/blog/load-shedding-management-guide.html": "/blog/load-shedding-management-guide",
+    "/blog/smart-ac-usage-bangladesh-summer.html": "/blog/smart-ac-usage-bangladesh-summer",
+    "/energy-tips.html": "/energy-tips",
+    "/blog/reduce-electricity-bill-bangladesh-40-percent.html": "/blog/reduce-electricity-bill-bangladesh-40-percent",
+    "/privacy-policy": "/privacy",
+    "/terms-of-service": "/terms",
+    "/bpdb-calculator": "/?provider=BPDB",
+    "/desco-calculator": "/?provider=DESCO",
+    "/dpdc-calculator": "/?provider=DPDC",
+    "/wzpdcl-calculator": "/?provider=WZPDCL",
+    "/energy-saving-tips-bangladesh": "/energy-tips",
+    "/appliance-power-consumption-bangladesh": "/appliance-calculator"
+  },
+  "anchors": [
+    "faq",
+    "calculator",
+    "energy-tips",
+    "appliance-guide"
+  ],
+  "searchConsole": [
+    "/",
+    "/blog/solar-panel-guide-bangladesh-homes.html",
+    "/blog/energy-efficient-appliances-bangladesh.html",
+    "/blog/electricity-bill-analysis-guide.html",
+    "/blog/load-shedding-management-guide.html",
+    "/about",
+    "/blog/smart-ac-usage-bangladesh-summer.html",
+    "/blog",
+    "/contact",
+    "/blog/business-energy-audit-bangladesh",
+    "/energy-tips.html",
+    "/energy-tips",
+    "/terms",
+    "/blog/reduce-electricity-bill-bangladesh-40-percent.html"
+  ]
+}

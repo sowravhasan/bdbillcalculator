@@ -1,0 +1,4943 @@
+[
+ {
+  "id": "LT-A",
+  "family": "classes",
+  "intent": "LT-A Household rate?",
+  "question_bn": "LT-A আবাসিক দর কত?",
+  "aliases": [
+   "LT-A er dam koto",
+   "LT-A rate ki"
+  ],
+  "answer_en": "Household. Apply lifeline or regular bands, never both. · ৳42/kW/month. Check special terms.",
+  "answer_bn": "আবাসিক। লাইফলাইন অথবা সাধারণ ধাপ। · ৳42/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-A, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-A, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "LT-B",
+  "family": "classes",
+  "intent": "LT-B Irrigation and farm pumps rate?",
+  "question_bn": "LT-B সেচ ও কৃষি পাম্প দর কত?",
+  "aliases": [
+   "LT-B er dam koto",
+   "LT-B rate ki"
+  ],
+  "answer_en": "Irrigation and farm pumps. Flat, then off, optional super-off and peak where listed. ৳6.04 · ৳42/kW/month. Check special terms.",
+  "answer_bn": "সেচ ও কৃষি পাম্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳6.04 · ৳42/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-B, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-B, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "LT-C1",
+  "family": "classes",
+  "intent": "LT-C1 Small industry rate?",
+  "question_bn": "LT-C1 ক্ষুদ্র শিল্প দর কত?",
+  "aliases": [
+   "LT-C1 er dam koto",
+   "LT-C1 rate ki"
+  ],
+  "answer_en": "Small industry. Flat, then off, optional super-off and peak where listed. ৳12.73 / ৳11.45 / ৳15.27 · ৳48/kW/month. Check special terms.",
+  "answer_bn": "ক্ষুদ্র শিল্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.73 / ৳11.45 / ৳15.27 · ৳48/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-C1, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-C1, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "LT-C2",
+  "family": "classes",
+  "intent": "LT-C2 Construction rate?",
+  "question_bn": "LT-C2 নির্মাণ দর কত?",
+  "aliases": [
+   "LT-C2 er dam koto",
+   "LT-C2 rate ki"
+  ],
+  "answer_en": "Construction. Flat, then off, optional super-off and peak where listed. ৳18.09 · ৳120/kW/month. Check special terms.",
+  "answer_bn": "নির্মাণ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳18.09 · ৳120/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-C2, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-C2, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "LT-D1",
+  "family": "classes",
+  "intent": "LT-D1 Education, religious, charitable institutions and hospitals rate?",
+  "question_bn": "LT-D1 শিক্ষা, ধর্মীয় ও দাতব্য প্রতিষ্ঠান এবং হাসপাতাল দর কত?",
+  "aliases": [
+   "LT-D1 er dam koto",
+   "LT-D1 rate ki"
+  ],
+  "answer_en": "Education, religious, charitable institutions and hospitals. Flat, then off, optional super-off and peak where listed. ৳9.05 · ৳60/kW/month. Check special terms.",
+  "answer_bn": "শিক্ষা, ধর্মীয় ও দাতব্য প্রতিষ্ঠান এবং হাসপাতাল। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳9.05 · ৳60/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-D1, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-D1, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "LT-D2",
+  "family": "classes",
+  "intent": "LT-D2 Street lighting and water pumps rate?",
+  "question_bn": "LT-D2 রাস্তার আলো ও পানির পাম্প দর কত?",
+  "aliases": [
+   "LT-D2 er dam koto",
+   "LT-D2 rate ki"
+  ],
+  "answer_en": "Street lighting and water pumps. Flat, then off, optional super-off and peak where listed. ৳11.46 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "রাস্তার আলো ও পানির পাম্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳11.46 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-D2, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-D2, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "LT-D3",
+  "family": "classes",
+  "intent": "LT-D3 EV and battery charging rate?",
+  "question_bn": "LT-D3 ইভি ও ব্যাটারি চার্জিং দর কত?",
+  "aliases": [
+   "LT-D3 er dam koto",
+   "LT-D3 rate ki"
+  ],
+  "answer_en": "EV and battery charging. Flat, then off, optional super-off and peak where listed. ৳11.36 / ৳10.22 / ৳9.09 / ৳14.20 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "ইভি ও ব্যাটারি চার্জিং। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳11.36 / ৳10.22 / ৳9.09 / ৳14.20 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-D3, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-D3, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "LT-E",
+  "family": "classes",
+  "intent": "LT-E Commercial and office rate?",
+  "question_bn": "LT-E বাণিজ্যিক ও অফিস দর কত?",
+  "aliases": [
+   "LT-E er dam koto",
+   "LT-E rate ki"
+  ],
+  "answer_en": "Commercial and office. Flat, then off, optional super-off and peak where listed. ৳15.36 / ৳13.82 / ৳18.43 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "বাণিজ্যিক ও অফিস। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳15.36 / ৳13.82 / ৳18.43 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p2 LT-E, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p2 LT-E, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "LT-T",
+  "family": "classes",
+  "intent": "LT-T Temporary supply rate?",
+  "question_bn": "LT-T অস্থায়ী সংযোগ দর কত?",
+  "aliases": [
+   "LT-T er dam koto",
+   "LT-T rate ki"
+  ],
+  "answer_en": "Temporary supply. Flat, then off, optional super-off and peak where listed. ৳23.81 · ৳120/kW/month. Check special terms.",
+  "answer_bn": "অস্থায়ী সংযোগ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳23.81 · ৳120/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p2 LT-T, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p2 LT-T, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "MT-1",
+  "family": "classes",
+  "intent": "MT-1 Residential rate?",
+  "question_bn": "MT-1 আবাসিক দর কত?",
+  "aliases": [
+   "MT-1 er dam koto",
+   "MT-1 rate ki"
+  ],
+  "answer_en": "Residential. Flat, then off, optional super-off and peak where listed. ৳12.50 / ৳11.25 / ৳15.62 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "আবাসিক। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.50 / ৳11.25 / ৳15.62 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p2 MT-1, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p2 MT-1, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "MT-2",
+  "family": "classes",
+  "intent": "MT-2 Shops and offices rate?",
+  "question_bn": "MT-2 দোকান ও অফিস দর কত?",
+  "aliases": [
+   "MT-2 er dam koto",
+   "MT-2 rate ki"
+  ],
+  "answer_en": "Shops and offices. Flat, then off, optional super-off and peak where listed. ৳13.93 / ৳12.54 / ৳17.41 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "দোকান ও অফিস। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳13.93 / ৳12.54 / ৳17.41 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p2 MT-2, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p2 MT-2, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "MT-3",
+  "family": "classes",
+  "intent": "MT-3 Industry rate?",
+  "question_bn": "MT-3 শিল্প দর কত?",
+  "aliases": [
+   "MT-3 er dam koto",
+   "MT-3 rate ki"
+  ],
+  "answer_en": "Industry. Flat, then off, optional super-off and peak where listed. ৳12.85 / ৳11.56 / ৳16.06 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "শিল্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.85 / ৳11.56 / ৳16.06 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p2 MT-3, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p2 MT-3, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "MT-4",
+  "family": "classes",
+  "intent": "MT-4 Construction rate?",
+  "question_bn": "MT-4 নির্মাণ দর কত?",
+  "aliases": [
+   "MT-4 er dam koto",
+   "MT-4 rate ki"
+  ],
+  "answer_en": "Construction. Flat, then off, optional super-off and peak where listed. ৳17.16 / ৳15.44 / ৳21.45 · ৳120/kW/month. Check special terms.",
+  "answer_bn": "নির্মাণ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳17.16 / ৳15.44 / ৳21.45 · ৳120/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p2 MT-4, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p2 MT-4, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "MT-5",
+  "family": "classes",
+  "intent": "MT-5 General, special campus rules rate?",
+  "question_bn": "MT-5 সাধারণ, বিশেষ ক্যাম্পাস বিধি দর কত?",
+  "aliases": [
+   "MT-5 er dam koto",
+   "MT-5 rate ki"
+  ],
+  "answer_en": "General, special campus rules. Flat, then off, optional super-off and peak where listed. ৳12.58 / ৳11.32 / ৳15.72 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "সাধারণ, বিশেষ ক্যাম্পাস বিধি। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.58 / ৳11.32 / ৳15.72 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p2 MT-5, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p2 MT-5, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "MT-6",
+  "family": "classes",
+  "intent": "MT-6 Temporary rate?",
+  "question_bn": "MT-6 অস্থায়ী দর কত?",
+  "aliases": [
+   "MT-6 er dam koto",
+   "MT-6 rate ki"
+  ],
+  "answer_en": "Temporary. Flat, then off, optional super-off and peak where listed. ৳22.56 · ৳120/kW/month. Check special terms.",
+  "answer_bn": "অস্থায়ী। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳22.56 · ৳120/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p2 MT-6, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p2 MT-6, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "MT-7",
+  "family": "classes",
+  "intent": "MT-7 EV and battery charging rate?",
+  "question_bn": "MT-7 ইভি ও ব্যাটারি চার্জিং দর কত?",
+  "aliases": [
+   "MT-7 er dam koto",
+   "MT-7 rate ki"
+  ],
+  "answer_en": "EV and battery charging. Flat, then off, optional super-off and peak where listed. ৳11.31 / ৳10.18 / ৳9.05 / ৳14.14 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "ইভি ও ব্যাটারি চার্জিং। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳11.31 / ৳10.18 / ৳9.05 / ৳14.14 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p3 MT-7, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p3 MT-7, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "MT-8",
+  "family": "classes",
+  "intent": "MT-8 Irrigation rate?",
+  "question_bn": "MT-8 সেচ দর কত?",
+  "aliases": [
+   "MT-8 er dam koto",
+   "MT-8 rate ki"
+  ],
+  "answer_en": "Irrigation. Flat, then off, optional super-off and peak where listed. ৳7.38 / ৳6.64 / ৳9.23 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "সেচ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳7.38 / ৳6.64 / ৳9.23 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p3 MT-8, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p3 MT-8, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "HT-1",
+  "family": "classes",
+  "intent": "HT-1 General rate?",
+  "question_bn": "HT-1 সাধারণ দর কত?",
+  "aliases": [
+   "HT-1 er dam koto",
+   "HT-1 rate ki"
+  ],
+  "answer_en": "General. Flat, then off, optional super-off and peak where listed. ৳12.54 / ৳11.28 / ৳15.67 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "সাধারণ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.54 / ৳11.28 / ৳15.67 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p3 HT-1, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p3 HT-1, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "HT-2",
+  "family": "classes",
+  "intent": "HT-2 Office rate?",
+  "question_bn": "HT-2 অফিস দর কত?",
+  "aliases": [
+   "HT-2 er dam koto",
+   "HT-2 rate ki"
+  ],
+  "answer_en": "Office. Flat, then off, optional super-off and peak where listed. ৳13.64 / ৳12.28 / ৳17.05 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "অফিস। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳13.64 / ৳12.28 / ৳17.05 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p3 HT-2, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p3 HT-2, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "HT-3",
+  "family": "classes",
+  "intent": "HT-3 Industry rate?",
+  "question_bn": "HT-3 শিল্প দর কত?",
+  "aliases": [
+   "HT-3 er dam koto",
+   "HT-3 rate ki"
+  ],
+  "answer_en": "Industry. Flat, then off, optional super-off and peak where listed. ৳12.75 / ৳11.47 / ৳15.93 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "শিল্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.75 / ৳11.47 / ৳15.93 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p3 HT-3, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p3 HT-3, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "HT-4",
+  "family": "classes",
+  "intent": "HT-4 Construction rate?",
+  "question_bn": "HT-4 নির্মাণ দর কত?",
+  "aliases": [
+   "HT-4 er dam koto",
+   "HT-4 rate ki"
+  ],
+  "answer_en": "Construction. Flat, then off, optional super-off and peak where listed. ৳15.96 / ৳14.36 / ৳19.95 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "নির্মাণ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳15.96 / ৳14.36 / ৳19.95 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p3 HT-4, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p3 HT-4, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "EHT-1",
+  "family": "classes",
+  "intent": "EHT-1 General 20–140 MW rate?",
+  "question_bn": "EHT-1 সাধারণ ২০–১৪০ মেগাওয়াট দর কত?",
+  "aliases": [
+   "EHT-1 er dam koto",
+   "EHT-1 rate ki"
+  ],
+  "answer_en": "General 20–140 MW. Flat, then off, optional super-off and peak where listed. ৳12.66 / ৳11.39 / ৳15.82 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "সাধারণ ২০–১৪০ মেগাওয়াট। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.66 / ৳11.39 / ৳15.82 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p3 EHT-1, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p3 EHT-1, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "EHT-2",
+  "family": "classes",
+  "intent": "EHT-2 General over 140 MW rate?",
+  "question_bn": "EHT-2 সাধারণ ১৪০ মেগাওয়াটের বেশি দর কত?",
+  "aliases": [
+   "EHT-2 er dam koto",
+   "EHT-2 rate ki"
+  ],
+  "answer_en": "General over 140 MW. Flat, then off, optional super-off and peak where listed. ৳12.61 / ৳11.35 / ৳15.76 · ৳90/kW/month. Check special terms.",
+  "answer_bn": "সাধারণ ১৪০ মেগাওয়াটের বেশি। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.61 / ৳11.35 / ৳15.76 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p3 EHT-2, p4 notes 2–7 and correction",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p3 EHT-2, p4 notes 2–7 and correction"
+ },
+ {
+  "id": "pbs-bagerhat-pbs",
+  "family": "local",
+  "intent": "Where is the Bagerhat PBS website?",
+  "question_bn": "Bagerhat PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Bagerhat PBS er website koi",
+   "Bagerhat PBS link chai"
+  ],
+  "answer_en": "Use the Bagerhat PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Bagerhat PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Bagerhat PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Bagerhat PBS"
+ },
+ {
+  "id": "pbs-kushtia-pbs",
+  "family": "local",
+  "intent": "Where is the Kushtia PBS website?",
+  "question_bn": "Kushtia PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Kushtia PBS er website koi",
+   "Kushtia PBS link chai"
+  ],
+  "answer_en": "Use the Kushtia PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Kushtia PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Kushtia PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Kushtia PBS"
+ },
+ {
+  "id": "pbs-barisal-pbs-1",
+  "family": "local",
+  "intent": "Where is the Barisal PBS-1 website?",
+  "question_bn": "Barisal PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Barisal PBS-1 er website koi",
+   "Barisal PBS-1 link chai"
+  ],
+  "answer_en": "Use the Barisal PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Barisal PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Barisal PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Barisal PBS-1"
+ },
+ {
+  "id": "pbs-laximipur-pbs",
+  "family": "local",
+  "intent": "Where is the Laximipur PBS website?",
+  "question_bn": "Laximipur PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Laximipur PBS er website koi",
+   "Laximipur PBS link chai"
+  ],
+  "answer_en": "Use the Laximipur PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Laximipur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Laximipur PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Laximipur PBS"
+ },
+ {
+  "id": "pbs-barisal-pbs-2",
+  "family": "local",
+  "intent": "Where is the Barisal PBS-2 website?",
+  "question_bn": "Barisal PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Barisal PBS-2 er website koi",
+   "Barisal PBS-2 link chai"
+  ],
+  "answer_en": "Use the Barisal PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Barisal PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Barisal PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Barisal PBS-2"
+ },
+ {
+  "id": "pbs-madaripur-pbs",
+  "family": "local",
+  "intent": "Where is the Madaripur PBS website?",
+  "question_bn": "Madaripur PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Madaripur PBS er website koi",
+   "Madaripur PBS link chai"
+  ],
+  "answer_en": "Use the Madaripur PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Madaripur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Madaripur PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Madaripur PBS"
+ },
+ {
+  "id": "pbs-bhola-pbs",
+  "family": "local",
+  "intent": "Where is the Bhola PBS website?",
+  "question_bn": "Bhola PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Bhola PBS er website koi",
+   "Bhola PBS link chai"
+  ],
+  "answer_en": "Use the Bhola PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Bhola PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Bhola PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Bhola PBS"
+ },
+ {
+  "id": "pbs-magura-pbs",
+  "family": "local",
+  "intent": "Where is the Magura PBS website?",
+  "question_bn": "Magura PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Magura PBS er website koi",
+   "Magura PBS link chai"
+  ],
+  "answer_en": "Use the Magura PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Magura PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Magura PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Magura PBS"
+ },
+ {
+  "id": "pbs-bogra-pbs-1",
+  "family": "local",
+  "intent": "Where is the Bogra PBS-1 website?",
+  "question_bn": "Bogra PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Bogra PBS-1 er website koi",
+   "Bogra PBS-1 link chai"
+  ],
+  "answer_en": "Use the Bogra PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Bogra PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Bogra PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Bogra PBS-1"
+ },
+ {
+  "id": "pbs-manikgonj-pbs",
+  "family": "local",
+  "intent": "Where is the Manikgonj PBS website?",
+  "question_bn": "Manikgonj PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Manikgonj PBS er website koi",
+   "Manikgonj PBS link chai"
+  ],
+  "answer_en": "Use the Manikgonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Manikgonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Manikgonj PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Manikgonj PBS"
+ },
+ {
+  "id": "pbs-bogra-pbs-2",
+  "family": "local",
+  "intent": "Where is the Bogra PBS-2 website?",
+  "question_bn": "Bogra PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Bogra PBS-2 er website koi",
+   "Bogra PBS-2 link chai"
+  ],
+  "answer_en": "Use the Bogra PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Bogra PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Bogra PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Bogra PBS-2"
+ },
+ {
+  "id": "pbs-meherpur-pbs",
+  "family": "local",
+  "intent": "Where is the Meherpur PBS website?",
+  "question_bn": "Meherpur PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Meherpur PBS er website koi",
+   "Meherpur PBS link chai"
+  ],
+  "answer_en": "Use the Meherpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Meherpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Meherpur PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Meherpur PBS"
+ },
+ {
+  "id": "pbs-brahman-baria-pbs",
+  "family": "local",
+  "intent": "Where is the Brahman Baria PBS website?",
+  "question_bn": "Brahman Baria PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Brahman Baria PBS er website koi",
+   "Brahman Baria PBS link chai"
+  ],
+  "answer_en": "Use the Brahman Baria PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Brahman Baria PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Brahman Baria PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Brahman Baria PBS"
+ },
+ {
+  "id": "pbs-moulvibazar-pbs",
+  "family": "local",
+  "intent": "Where is the Moulvibazar PBS website?",
+  "question_bn": "Moulvibazar PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Moulvibazar PBS er website koi",
+   "Moulvibazar PBS link chai"
+  ],
+  "answer_en": "Use the Moulvibazar PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Moulvibazar PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Moulvibazar PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Moulvibazar PBS"
+ },
+ {
+  "id": "pbs-chandpur-pbs-1",
+  "family": "local",
+  "intent": "Where is the Chandpur PBS-1 website?",
+  "question_bn": "Chandpur PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Chandpur PBS-1 er website koi",
+   "Chandpur PBS-1 link chai"
+  ],
+  "answer_en": "Use the Chandpur PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Chandpur PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Chandpur PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Chandpur PBS-1"
+ },
+ {
+  "id": "pbs-munshigonj-pbs",
+  "family": "local",
+  "intent": "Where is the Munshigonj PBS website?",
+  "question_bn": "Munshigonj PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Munshigonj PBS er website koi",
+   "Munshigonj PBS link chai"
+  ],
+  "answer_en": "Use the Munshigonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Munshigonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Munshigonj PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Munshigonj PBS"
+ },
+ {
+  "id": "pbs-chandpur-pbs-2",
+  "family": "local",
+  "intent": "Where is the Chandpur PBS-2 website?",
+  "question_bn": "Chandpur PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Chandpur PBS-2 er website koi",
+   "Chandpur PBS-2 link chai"
+  ],
+  "answer_en": "Use the Chandpur PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Chandpur PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Chandpur PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Chandpur PBS-2"
+ },
+ {
+  "id": "pbs-mymensingh-pbs-1",
+  "family": "local",
+  "intent": "Where is the Mymensingh PBS-1 website?",
+  "question_bn": "Mymensingh PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Mymensingh PBS-1 er website koi",
+   "Mymensingh PBS-1 link chai"
+  ],
+  "answer_en": "Use the Mymensingh PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Mymensingh PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Mymensingh PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Mymensingh PBS-1"
+ },
+ {
+  "id": "pbs-chapainawabgonj-pbs",
+  "family": "local",
+  "intent": "Where is the ChapaiNawabgonj PBS website?",
+  "question_bn": "ChapaiNawabgonj PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "ChapaiNawabgonj PBS er website koi",
+   "ChapaiNawabgonj PBS link chai"
+  ],
+  "answer_en": "Use the ChapaiNawabgonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় ChapaiNawabgonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "ChapaiNawabgonj PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "ChapaiNawabgonj PBS"
+ },
+ {
+  "id": "pbs-mymensingh-pbs-2",
+  "family": "local",
+  "intent": "Where is the Mymensingh PBS-2 website?",
+  "question_bn": "Mymensingh PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Mymensingh PBS-2 er website koi",
+   "Mymensingh PBS-2 link chai"
+  ],
+  "answer_en": "Use the Mymensingh PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Mymensingh PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Mymensingh PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Mymensingh PBS-2"
+ },
+ {
+  "id": "pbs-chittagong-pbs-1",
+  "family": "local",
+  "intent": "Where is the Chittagong PBS-1 website?",
+  "question_bn": "Chittagong PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Chittagong PBS-1 er website koi",
+   "Chittagong PBS-1 link chai"
+  ],
+  "answer_en": "Use the Chittagong PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Chittagong PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Chittagong PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Chittagong PBS-1"
+ },
+ {
+  "id": "pbs-mymensingh-pbs-3",
+  "family": "local",
+  "intent": "Where is the Mymensingh PBS-3 website?",
+  "question_bn": "Mymensingh PBS-3 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Mymensingh PBS-3 er website koi",
+   "Mymensingh PBS-3 link chai"
+  ],
+  "answer_en": "Use the Mymensingh PBS-3 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Mymensingh PBS-3 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Mymensingh PBS-3",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Mymensingh PBS-3"
+ },
+ {
+  "id": "pbs-chittagong-pbs-2",
+  "family": "local",
+  "intent": "Where is the Chittagong PBS-2 website?",
+  "question_bn": "Chittagong PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Chittagong PBS-2 er website koi",
+   "Chittagong PBS-2 link chai"
+  ],
+  "answer_en": "Use the Chittagong PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Chittagong PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Chittagong PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Chittagong PBS-2"
+ },
+ {
+  "id": "pbs-naogaon-pbs-1",
+  "family": "local",
+  "intent": "Where is the Naogaon PBS-1 website?",
+  "question_bn": "Naogaon PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Naogaon PBS-1 er website koi",
+   "Naogaon PBS-1 link chai"
+  ],
+  "answer_en": "Use the Naogaon PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Naogaon PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Naogaon PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Naogaon PBS-1"
+ },
+ {
+  "id": "pbs-chittagong-pbs-3",
+  "family": "local",
+  "intent": "Where is the Chittagong PBS-3 website?",
+  "question_bn": "Chittagong PBS-3 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Chittagong PBS-3 er website koi",
+   "Chittagong PBS-3 link chai"
+  ],
+  "answer_en": "Use the Chittagong PBS-3 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Chittagong PBS-3 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Chittagong PBS-3",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Chittagong PBS-3"
+ },
+ {
+  "id": "pbs-naogaon-pbs-2",
+  "family": "local",
+  "intent": "Where is the Naogaon PBS-2 website?",
+  "question_bn": "Naogaon PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Naogaon PBS-2 er website koi",
+   "Naogaon PBS-2 link chai"
+  ],
+  "answer_en": "Use the Naogaon PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Naogaon PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Naogaon PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Naogaon PBS-2"
+ },
+ {
+  "id": "pbs-comilla-pbs-1",
+  "family": "local",
+  "intent": "Where is the Comilla PBS-1 website?",
+  "question_bn": "Comilla PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Comilla PBS-1 er website koi",
+   "Comilla PBS-1 link chai"
+  ],
+  "answer_en": "Use the Comilla PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Comilla PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Comilla PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Comilla PBS-1"
+ },
+ {
+  "id": "pbs-narayangonj-pbs-1",
+  "family": "local",
+  "intent": "Where is the Narayangonj PBS-1 website?",
+  "question_bn": "Narayangonj PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Narayangonj PBS-1 er website koi",
+   "Narayangonj PBS-1 link chai"
+  ],
+  "answer_en": "Use the Narayangonj PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Narayangonj PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Narayangonj PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Narayangonj PBS-1"
+ },
+ {
+  "id": "pbs-comilla-pbs-2",
+  "family": "local",
+  "intent": "Where is the Comilla PBS-2 website?",
+  "question_bn": "Comilla PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Comilla PBS-2 er website koi",
+   "Comilla PBS-2 link chai"
+  ],
+  "answer_en": "Use the Comilla PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Comilla PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Comilla PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Comilla PBS-2"
+ },
+ {
+  "id": "pbs-narayangonj-pbs-2",
+  "family": "local",
+  "intent": "Where is the Narayangonj PBS-2 website?",
+  "question_bn": "Narayangonj PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Narayangonj PBS-2 er website koi",
+   "Narayangonj PBS-2 link chai"
+  ],
+  "answer_en": "Use the Narayangonj PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Narayangonj PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Narayangonj PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Narayangonj PBS-2"
+ },
+ {
+  "id": "pbs-comilla-pbs-3",
+  "family": "local",
+  "intent": "Where is the Comilla PBS-3 website?",
+  "question_bn": "Comilla PBS-3 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Comilla PBS-3 er website koi",
+   "Comilla PBS-3 link chai"
+  ],
+  "answer_en": "Use the Comilla PBS-3 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Comilla PBS-3 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Comilla PBS-3",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Comilla PBS-3"
+ },
+ {
+  "id": "pbs-narsingdi-pbs-1",
+  "family": "local",
+  "intent": "Where is the Narsingdi PBS-1 website?",
+  "question_bn": "Narsingdi PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Narsingdi PBS-1 er website koi",
+   "Narsingdi PBS-1 link chai"
+  ],
+  "answer_en": "Use the Narsingdi PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Narsingdi PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Narsingdi PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Narsingdi PBS-1"
+ },
+ {
+  "id": "pbs-comilla-pbs-4",
+  "family": "local",
+  "intent": "Where is the Comilla PBS-4 website?",
+  "question_bn": "Comilla PBS-4 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Comilla PBS-4 er website koi",
+   "Comilla PBS-4 link chai"
+  ],
+  "answer_en": "Use the Comilla PBS-4 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Comilla PBS-4 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Comilla PBS-4",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Comilla PBS-4"
+ },
+ {
+  "id": "pbs-narsingdi-pbs-2",
+  "family": "local",
+  "intent": "Where is the Narsingdi PBS-2 website?",
+  "question_bn": "Narsingdi PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Narsingdi PBS-2 er website koi",
+   "Narsingdi PBS-2 link chai"
+  ],
+  "answer_en": "Use the Narsingdi PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Narsingdi PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Narsingdi PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Narsingdi PBS-2"
+ },
+ {
+  "id": "pbs-cox-s-bazar-pbs",
+  "family": "local",
+  "intent": "Where is the Cox's Bazar PBS website?",
+  "question_bn": "Cox's Bazar PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Cox's Bazar PBS er website koi",
+   "Cox's Bazar PBS link chai"
+  ],
+  "answer_en": "Use the Cox's Bazar PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Cox's Bazar PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Cox's Bazar PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Cox's Bazar PBS"
+ },
+ {
+  "id": "pbs-natore-pbs-1",
+  "family": "local",
+  "intent": "Where is the Natore PBS-1 website?",
+  "question_bn": "Natore PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Natore PBS-1 er website koi",
+   "Natore PBS-1 link chai"
+  ],
+  "answer_en": "Use the Natore PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Natore PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Natore PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Natore PBS-1"
+ },
+ {
+  "id": "pbs-dhaka-pbs-1",
+  "family": "local",
+  "intent": "Where is the Dhaka PBS-1 website?",
+  "question_bn": "Dhaka PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Dhaka PBS-1 er website koi",
+   "Dhaka PBS-1 link chai"
+  ],
+  "answer_en": "Use the Dhaka PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Dhaka PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Dhaka PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Dhaka PBS-1"
+ },
+ {
+  "id": "pbs-natore-pbs-2",
+  "family": "local",
+  "intent": "Where is the Natore PBS-2 website?",
+  "question_bn": "Natore PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Natore PBS-2 er website koi",
+   "Natore PBS-2 link chai"
+  ],
+  "answer_en": "Use the Natore PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Natore PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Natore PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Natore PBS-2"
+ },
+ {
+  "id": "pbs-dhaka-pbs-2",
+  "family": "local",
+  "intent": "Where is the Dhaka PBS-2 website?",
+  "question_bn": "Dhaka PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Dhaka PBS-2 er website koi",
+   "Dhaka PBS-2 link chai"
+  ],
+  "answer_en": "Use the Dhaka PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Dhaka PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Dhaka PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Dhaka PBS-2"
+ },
+ {
+  "id": "pbs-netrokona-pbs",
+  "family": "local",
+  "intent": "Where is the Netrokona PBS website?",
+  "question_bn": "Netrokona PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Netrokona PBS er website koi",
+   "Netrokona PBS link chai"
+  ],
+  "answer_en": "Use the Netrokona PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Netrokona PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Netrokona PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Netrokona PBS"
+ },
+ {
+  "id": "pbs-dhaka-pbs-3",
+  "family": "local",
+  "intent": "Where is the Dhaka PBS-3 website?",
+  "question_bn": "Dhaka PBS-3 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Dhaka PBS-3 er website koi",
+   "Dhaka PBS-3 link chai"
+  ],
+  "answer_en": "Use the Dhaka PBS-3 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Dhaka PBS-3 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Dhaka PBS-3",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Dhaka PBS-3"
+ },
+ {
+  "id": "pbs-nilphamari-pbs",
+  "family": "local",
+  "intent": "Where is the Nilphamari PBS website?",
+  "question_bn": "Nilphamari PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Nilphamari PBS er website koi",
+   "Nilphamari PBS link chai"
+  ],
+  "answer_en": "Use the Nilphamari PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Nilphamari PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Nilphamari PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Nilphamari PBS"
+ },
+ {
+  "id": "pbs-dhaka-pbs-4",
+  "family": "local",
+  "intent": "Where is the Dhaka PBS-4 website?",
+  "question_bn": "Dhaka PBS-4 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Dhaka PBS-4 er website koi",
+   "Dhaka PBS-4 link chai"
+  ],
+  "answer_en": "Use the Dhaka PBS-4 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Dhaka PBS-4 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Dhaka PBS-4",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Dhaka PBS-4"
+ },
+ {
+  "id": "pbs-noakhali-pbs",
+  "family": "local",
+  "intent": "Where is the Noakhali PBS website?",
+  "question_bn": "Noakhali PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Noakhali PBS er website koi",
+   "Noakhali PBS link chai"
+  ],
+  "answer_en": "Use the Noakhali PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Noakhali PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Noakhali PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Noakhali PBS"
+ },
+ {
+  "id": "pbs-dinajpur-pbs-1",
+  "family": "local",
+  "intent": "Where is the Dinajpur PBS-1 website?",
+  "question_bn": "Dinajpur PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Dinajpur PBS-1 er website koi",
+   "Dinajpur PBS-1 link chai"
+  ],
+  "answer_en": "Use the Dinajpur PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Dinajpur PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Dinajpur PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Dinajpur PBS-1"
+ },
+ {
+  "id": "pbs-pabna-pbs-1",
+  "family": "local",
+  "intent": "Where is the Pabna PBS-1 website?",
+  "question_bn": "Pabna PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Pabna PBS-1 er website koi",
+   "Pabna PBS-1 link chai"
+  ],
+  "answer_en": "Use the Pabna PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Pabna PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Pabna PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Pabna PBS-1"
+ },
+ {
+  "id": "pbs-dinajpur-pbs-2",
+  "family": "local",
+  "intent": "Where is the Dinajpur PBS-2 website?",
+  "question_bn": "Dinajpur PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Dinajpur PBS-2 er website koi",
+   "Dinajpur PBS-2 link chai"
+  ],
+  "answer_en": "Use the Dinajpur PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Dinajpur PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Dinajpur PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Dinajpur PBS-2"
+ },
+ {
+  "id": "pbs-pabna-pbs-2",
+  "family": "local",
+  "intent": "Where is the Pabna PBS-2 website?",
+  "question_bn": "Pabna PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Pabna PBS-2 er website koi",
+   "Pabna PBS-2 link chai"
+  ],
+  "answer_en": "Use the Pabna PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Pabna PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Pabna PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Pabna PBS-2"
+ },
+ {
+  "id": "pbs-faridpur-pbs",
+  "family": "local",
+  "intent": "Where is the Faridpur PBS website?",
+  "question_bn": "Faridpur PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Faridpur PBS er website koi",
+   "Faridpur PBS link chai"
+  ],
+  "answer_en": "Use the Faridpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Faridpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Faridpur PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Faridpur PBS"
+ },
+ {
+  "id": "pbs-patuakhali-pbs",
+  "family": "local",
+  "intent": "Where is the Patuakhali PBS website?",
+  "question_bn": "Patuakhali PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Patuakhali PBS er website koi",
+   "Patuakhali PBS link chai"
+  ],
+  "answer_en": "Use the Patuakhali PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Patuakhali PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Patuakhali PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Patuakhali PBS"
+ },
+ {
+  "id": "pbs-feni-pbs",
+  "family": "local",
+  "intent": "Where is the Feni PBS website?",
+  "question_bn": "Feni PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Feni PBS er website koi",
+   "Feni PBS link chai"
+  ],
+  "answer_en": "Use the Feni PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Feni PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Feni PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Feni PBS"
+ },
+ {
+  "id": "pbs-pirojpur-pbs",
+  "family": "local",
+  "intent": "Where is the Pirojpur PBS website?",
+  "question_bn": "Pirojpur PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Pirojpur PBS er website koi",
+   "Pirojpur PBS link chai"
+  ],
+  "answer_en": "Use the Pirojpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Pirojpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Pirojpur PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Pirojpur PBS"
+ },
+ {
+  "id": "pbs-gaibandha-pbs",
+  "family": "local",
+  "intent": "Where is the Gaibandha PBS website?",
+  "question_bn": "Gaibandha PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Gaibandha PBS er website koi",
+   "Gaibandha PBS link chai"
+  ],
+  "answer_en": "Use the Gaibandha PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Gaibandha PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Gaibandha PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Gaibandha PBS"
+ },
+ {
+  "id": "pbs-rajbari-pbs",
+  "family": "local",
+  "intent": "Where is the Rajbari PBS website?",
+  "question_bn": "Rajbari PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Rajbari PBS er website koi",
+   "Rajbari PBS link chai"
+  ],
+  "answer_en": "Use the Rajbari PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Rajbari PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Rajbari PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Rajbari PBS"
+ },
+ {
+  "id": "pbs-gazipur-pbs-1",
+  "family": "local",
+  "intent": "Where is the Gazipur PBS-1 website?",
+  "question_bn": "Gazipur PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Gazipur PBS-1 er website koi",
+   "Gazipur PBS-1 link chai"
+  ],
+  "answer_en": "Use the Gazipur PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Gazipur PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Gazipur PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Gazipur PBS-1"
+ },
+ {
+  "id": "pbs-rajshahi-pbs",
+  "family": "local",
+  "intent": "Where is the Rajshahi PBS website?",
+  "question_bn": "Rajshahi PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Rajshahi PBS er website koi",
+   "Rajshahi PBS link chai"
+  ],
+  "answer_en": "Use the Rajshahi PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Rajshahi PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Rajshahi PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Rajshahi PBS"
+ },
+ {
+  "id": "pbs-gazipur-pbs-2",
+  "family": "local",
+  "intent": "Where is the Gazipur PBS-2 website?",
+  "question_bn": "Gazipur PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Gazipur PBS-2 er website koi",
+   "Gazipur PBS-2 link chai"
+  ],
+  "answer_en": "Use the Gazipur PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Gazipur PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Gazipur PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Gazipur PBS-2"
+ },
+ {
+  "id": "pbs-rangpur-pbs-1",
+  "family": "local",
+  "intent": "Where is the Rangpur PBS-1 website?",
+  "question_bn": "Rangpur PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Rangpur PBS-1 er website koi",
+   "Rangpur PBS-1 link chai"
+  ],
+  "answer_en": "Use the Rangpur PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Rangpur PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Rangpur PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Rangpur PBS-1"
+ },
+ {
+  "id": "pbs-gopalgonj-pbs",
+  "family": "local",
+  "intent": "Where is the Gopalgonj PBS website?",
+  "question_bn": "Gopalgonj PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Gopalgonj PBS er website koi",
+   "Gopalgonj PBS link chai"
+  ],
+  "answer_en": "Use the Gopalgonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Gopalgonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Gopalgonj PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Gopalgonj PBS"
+ },
+ {
+  "id": "pbs-rangpur-pbs-2",
+  "family": "local",
+  "intent": "Where is the Rangpur PBS-2 website?",
+  "question_bn": "Rangpur PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Rangpur PBS-2 er website koi",
+   "Rangpur PBS-2 link chai"
+  ],
+  "answer_en": "Use the Rangpur PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Rangpur PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Rangpur PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Rangpur PBS-2"
+ },
+ {
+  "id": "pbs-hobigonj-pbs",
+  "family": "local",
+  "intent": "Where is the Hobigonj PBS website?",
+  "question_bn": "Hobigonj PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Hobigonj PBS er website koi",
+   "Hobigonj PBS link chai"
+  ],
+  "answer_en": "Use the Hobigonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Hobigonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Hobigonj PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Hobigonj PBS"
+ },
+ {
+  "id": "pbs-satkhira-pbs",
+  "family": "local",
+  "intent": "Where is the Satkhira PBS website?",
+  "question_bn": "Satkhira PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Satkhira PBS er website koi",
+   "Satkhira PBS link chai"
+  ],
+  "answer_en": "Use the Satkhira PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Satkhira PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Satkhira PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Satkhira PBS"
+ },
+ {
+  "id": "pbs-jamalpur-pbs",
+  "family": "local",
+  "intent": "Where is the Jamalpur PBS website?",
+  "question_bn": "Jamalpur PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Jamalpur PBS er website koi",
+   "Jamalpur PBS link chai"
+  ],
+  "answer_en": "Use the Jamalpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Jamalpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Jamalpur PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Jamalpur PBS"
+ },
+ {
+  "id": "pbs-shariatpur-pbs",
+  "family": "local",
+  "intent": "Where is the Shariatpur PBS website?",
+  "question_bn": "Shariatpur PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Shariatpur PBS er website koi",
+   "Shariatpur PBS link chai"
+  ],
+  "answer_en": "Use the Shariatpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Shariatpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Shariatpur PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Shariatpur PBS"
+ },
+ {
+  "id": "pbs-jessore-pbs-1",
+  "family": "local",
+  "intent": "Where is the Jessore PBS-1 website?",
+  "question_bn": "Jessore PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Jessore PBS-1 er website koi",
+   "Jessore PBS-1 link chai"
+  ],
+  "answer_en": "Use the Jessore PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Jessore PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Jessore PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Jessore PBS-1"
+ },
+ {
+  "id": "pbs-sherpur-pbs",
+  "family": "local",
+  "intent": "Where is the Sherpur PBS website?",
+  "question_bn": "Sherpur PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Sherpur PBS er website koi",
+   "Sherpur PBS link chai"
+  ],
+  "answer_en": "Use the Sherpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Sherpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Sherpur PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Sherpur PBS"
+ },
+ {
+  "id": "pbs-jessore-pbs-2",
+  "family": "local",
+  "intent": "Where is the Jessore PBS-2 website?",
+  "question_bn": "Jessore PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Jessore PBS-2 er website koi",
+   "Jessore PBS-2 link chai"
+  ],
+  "answer_en": "Use the Jessore PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Jessore PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Jessore PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Jessore PBS-2"
+ },
+ {
+  "id": "pbs-sirajgonj-pbs-1",
+  "family": "local",
+  "intent": "Where is the Sirajgonj PBS-1 website?",
+  "question_bn": "Sirajgonj PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Sirajgonj PBS-1 er website koi",
+   "Sirajgonj PBS-1 link chai"
+  ],
+  "answer_en": "Use the Sirajgonj PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Sirajgonj PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Sirajgonj PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Sirajgonj PBS-1"
+ },
+ {
+  "id": "pbs-jhalakati-pbs",
+  "family": "local",
+  "intent": "Where is the Jhalakati PBS website?",
+  "question_bn": "Jhalakati PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Jhalakati PBS er website koi",
+   "Jhalakati PBS link chai"
+  ],
+  "answer_en": "Use the Jhalakati PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Jhalakati PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Jhalakati PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Jhalakati PBS"
+ },
+ {
+  "id": "pbs-sirajgonj-pbs-2",
+  "family": "local",
+  "intent": "Where is the Sirajgonj PBS-2 website?",
+  "question_bn": "Sirajgonj PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Sirajgonj PBS-2 er website koi",
+   "Sirajgonj PBS-2 link chai"
+  ],
+  "answer_en": "Use the Sirajgonj PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Sirajgonj PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Sirajgonj PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Sirajgonj PBS-2"
+ },
+ {
+  "id": "pbs-jhenaidah-pbs",
+  "family": "local",
+  "intent": "Where is the Jhenaidah PBS website?",
+  "question_bn": "Jhenaidah PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Jhenaidah PBS er website koi",
+   "Jhenaidah PBS link chai"
+  ],
+  "answer_en": "Use the Jhenaidah PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Jhenaidah PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Jhenaidah PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Jhenaidah PBS"
+ },
+ {
+  "id": "pbs-sunamgonj-pbs",
+  "family": "local",
+  "intent": "Where is the Sunamgonj PBS website?",
+  "question_bn": "Sunamgonj PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Sunamgonj PBS er website koi",
+   "Sunamgonj PBS link chai"
+  ],
+  "answer_en": "Use the Sunamgonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Sunamgonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Sunamgonj PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Sunamgonj PBS"
+ },
+ {
+  "id": "pbs-joypurhat-pbs",
+  "family": "local",
+  "intent": "Where is the Joypurhat PBS website?",
+  "question_bn": "Joypurhat PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Joypurhat PBS er website koi",
+   "Joypurhat PBS link chai"
+  ],
+  "answer_en": "Use the Joypurhat PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Joypurhat PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Joypurhat PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Joypurhat PBS"
+ },
+ {
+  "id": "pbs-sylhet-pbs-1",
+  "family": "local",
+  "intent": "Where is the Sylhet PBS-1 website?",
+  "question_bn": "Sylhet PBS-1 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Sylhet PBS-1 er website koi",
+   "Sylhet PBS-1 link chai"
+  ],
+  "answer_en": "Use the Sylhet PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Sylhet PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Sylhet PBS-1",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Sylhet PBS-1"
+ },
+ {
+  "id": "pbs-khulna-pbs",
+  "family": "local",
+  "intent": "Where is the Khulna PBS website?",
+  "question_bn": "Khulna PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Khulna PBS er website koi",
+   "Khulna PBS link chai"
+  ],
+  "answer_en": "Use the Khulna PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Khulna PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Khulna PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Khulna PBS"
+ },
+ {
+  "id": "pbs-sylhet-pbs-2",
+  "family": "local",
+  "intent": "Where is the Sylhet PBS-2 website?",
+  "question_bn": "Sylhet PBS-2 এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Sylhet PBS-2 er website koi",
+   "Sylhet PBS-2 link chai"
+  ],
+  "answer_en": "Use the Sylhet PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Sylhet PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Sylhet PBS-2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Sylhet PBS-2"
+ },
+ {
+  "id": "pbs-kishoreganj-pbs",
+  "family": "local",
+  "intent": "Where is the Kishoreganj PBS website?",
+  "question_bn": "Kishoreganj PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Kishoreganj PBS er website koi",
+   "Kishoreganj PBS link chai"
+  ],
+  "answer_en": "Use the Kishoreganj PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Kishoreganj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Kishoreganj PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Kishoreganj PBS"
+ },
+ {
+  "id": "pbs-tangail-pbs",
+  "family": "local",
+  "intent": "Where is the Tangail PBS website?",
+  "question_bn": "Tangail PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Tangail PBS er website koi",
+   "Tangail PBS link chai"
+  ],
+  "answer_en": "Use the Tangail PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Tangail PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Tangail PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Tangail PBS"
+ },
+ {
+  "id": "pbs-kur-lalmoni-pbs",
+  "family": "local",
+  "intent": "Where is the Kur-Lalmoni PBS website?",
+  "question_bn": "Kur-Lalmoni PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Kur-Lalmoni PBS er website koi",
+   "Kur-Lalmoni PBS link chai"
+  ],
+  "answer_en": "Use the Kur-Lalmoni PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Kur-Lalmoni PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Kur-Lalmoni PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Kur-Lalmoni PBS"
+ },
+ {
+  "id": "pbs-thakurgaon-pbs",
+  "family": "local",
+  "intent": "Where is the Thakurgaon PBS website?",
+  "question_bn": "Thakurgaon PBS এর ওয়েবসাইট কোনটি?",
+  "aliases": [
+   "Thakurgaon PBS er website koi",
+   "Thakurgaon PBS link chai"
+  ],
+  "answer_en": "Use the Thakurgaon PBS entry in the BREB directory. Confirm the full branch number.",
+  "answer_bn": "বিআরইবি তালিকায় Thakurgaon PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "source_ids": [
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "PBS"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Thakurgaon PBS",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Thakurgaon PBS"
+ },
+ {
+  "id": "village",
+  "family": "billing",
+  "intent": "Do rural and city households pay different electricity rates?",
+  "question_bn": "গ্রাম ও শহরে কি একই দর?",
+  "aliases": [
+   "dhaka ar grame same",
+   "gramer bill"
+  ],
+  "answer_en": "With identical LT-A terms the six distributors use the same energy bands. Check class, eligibility, month, rent and load separately.",
+  "answer_bn": "একই এলটি-এ শর্তে ছয় সংস্থার ইউনিটের দর একই। মাস, শ্রেণি, ভাড়া ও লোড মিলিয়ে নিন।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "compareBills",
+  "needed_inputs": [
+   "class",
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-A",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-A"
+ },
+ {
+  "id": "homna150",
+  "family": "billing",
+  "intent": "Who supplies Homna Cumilla?",
+  "question_bn": "হোমনা কুমিল্লায় কোন পল্লী বিদ্যুৎ?",
+  "aliases": [
+   "homna comilla",
+   "homna polli"
+  ],
+  "answer_en": "Cumilla PBS-3 is a historical possibility. Confirm the statement heading before choosing an office.",
+  "answer_bn": "পুরোনো তালিকায় কুমিল্লা পবিস-৩ সম্ভাব্য। বিলের শিরোনাম দেখে নিশ্চিত হন।",
+  "source_ids": [
+   "homna",
+   "pbs"
+  ],
+  "calculator_id": "findDistributor",
+  "needed_inputs": [
+   "heading"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Regional list p102",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/finder"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Regional list p102"
+ },
+ {
+  "id": "jump",
+  "family": "billing",
+  "intent": "Why the jump from 50 to 51 units?",
+  "question_bn": "৫০ থেকে ৫১ ইউনিট হলে বিল এত বাড়ল কেন?",
+  "aliases": [
+   "51 unit beshi",
+   "ponchash par"
+  ],
+  "answer_en": "At 51 the regular rate replaces lifeline on the whole month. Demand is a separate line.",
+  "answer_bn": "৫১ হলে পুরো মাসে সাধারণ প্রথম ধাপ প্রযোজ্য। ডিমান্ড আলাদা।",
+  "source_ids": [
+   "amend",
+   "order"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "month",
+   "class"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Correction 3–4",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Correction 3–4"
+ },
+ {
+  "id": "second",
+  "family": "billing",
+  "intent": "What changes at 76 units?",
+  "question_bn": "৭৬ ইউনিটে কী বদলায়?",
+  "aliases": [
+   "76 unit koto",
+   "75 par"
+  ],
+  "answer_en": "Only the portion above 75 enters the next band. Keep the first 75 intact.",
+  "answer_bn": "৭৫ এর বেশি অংশ পরের ধাপে যায়। প্রথম ৭৫ আগের দরেই থাকে।",
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "month"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-A",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-A"
+ },
+ {
+  "id": "shop",
+  "family": "billing",
+  "intent": "Can a shop use residential rates?",
+  "question_bn": "দোকানে আবাসিক হিসাব ব্যবহার করা যাবে?",
+  "aliases": [
+   "dokan er bill",
+   "shop bill"
+  ],
+  "answer_en": "Read the contract code. For LT-E use the commercial register prices. Check flat versus timed first.",
+  "answer_bn": "চুক্তির কোড দেখুন। এলটি-ই হলে বাণিজ্যিক দর নিন। ফ্ল্যাট না সময়ভিত্তিক মিলিয়ে নিন।",
+  "source_ids": [
+   "order"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class",
+   "register"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p2 LT-E",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p2 LT-E"
+ },
+ {
+  "id": "pump",
+  "family": "billing",
+  "intent": "How do I calculate irrigation pump energy?",
+  "question_bn": "সেচ পাম্পের বিল কীভাবে হিসাব করব?",
+  "aliases": [
+   "sech pump",
+   "krishi bill"
+  ],
+  "answer_en": "Check LT-B versus MT-8 before multiplying the metered units. Separate demand from energy.",
+  "answer_bn": "মিটারের ইউনিটের আগে এলটি-বি না এমটি-৮ দেখুন। ডিমান্ড আলাদা রাখুন।",
+  "source_ids": [
+   "order"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "pp1,3",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "pp1,3"
+ },
+ {
+  "id": "tenant",
+  "family": "billing",
+  "intent": "How to compare my landlord’s flat rate?",
+  "question_bn": "বাড়িওয়ালার ফ্ল্যাট রেট মিলাব কীভাবে?",
+  "aliases": [
+   "bariwala",
+   "vara bill"
+  ],
+  "answer_en": "Align dates, multiply submeter units by the agreed rate, then reconcile all rooms and common use to the main bill. Ask for the allocation in writing.",
+  "answer_bn": "একই তারিখে সাবমিটারের ইউনিট চুক্তির দরে গুণ করুন। সব ঘর ও যৌথ ব্যবহার মূল বিলের সঙ্গে মেলান। লিখিত ভাগ চান।",
+  "source_ids": [
+   "order",
+   "measurement"
+  ],
+  "calculator_id": "compareBills",
+  "needed_inputs": [
+   "dates",
+   "rate"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p1 LT-A comparison only",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/bill"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p1 LT-A comparison only"
+ },
+ {
+  "id": "demand",
+  "family": "billing",
+  "intent": "What is demand charge?",
+  "question_bn": "ডিমান্ড চার্জ কী?",
+  "aliases": [
+   "demand charge keno",
+   "load taka"
+  ],
+  "answer_en": "For LT multiply sanctioned kW by the class demand rate per month. Reducing runtime alone leaves that input unchanged.",
+  "answer_bn": "এলটিতে অনুমোদিত কিলোওয়াটকে মাসিক ডিমান্ড দর দিয়ে গুণ করুন। সময় কমালে লোড বদলায় না।",
+  "source_ids": [
+   "order"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "load",
+   "class"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p4 note 2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p4 note 2"
+ },
+ {
+  "id": "vat",
+  "family": "billing",
+  "intent": "What is my VAT base?",
+  "question_bn": "ভ্যাট কিসের ওপর?",
+  "aliases": [
+   "vat koto",
+   "musok"
+  ],
+  "answer_en": "Use the printed VAT and rate to check the implied taxable subtotal. The 5% example cannot establish your tax treatment.",
+  "answer_bn": "বিলের ভ্যাটকে দশমিক হারে ভাগ করে ভিত্তি দেখুন। ৫% শুধু উদাহরণ।",
+  "source_ids": [
+   "prepaid"
+  ],
+  "calculator_id": "getSources",
+  "needed_inputs": [
+   "receipt"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "15 October example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/bill"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "15 October example"
+ },
+ {
+  "id": "high",
+  "family": "billing",
+  "intent": "Why is my bill too high?",
+  "question_bn": "বিল বেশি কেন?",
+  "aliases": [
+   "bill beshi",
+   "onek taka"
+  ],
+  "answer_en": "Divide units by billing days first. Check actual versus estimated readings, multiplier and old dues before requesting inspection.",
+  "answer_bn": "আগে দিনের সংখ্যা দিয়ে ইউনিট ভাগ করুন। রিডিং, গুণক ও বকেয়া দেখে পরিদর্শন চান।",
+  "source_ids": [
+   "measurement",
+   "power"
+  ],
+  "calculator_id": "compareBills",
+  "needed_inputs": [
+   "days",
+   "units"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh and contact directory",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/dispute"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh and contact directory"
+ },
+ {
+  "id": "zero",
+  "family": "billing",
+  "intent": "Do zero units mean zero cost?",
+  "question_bn": "শূন্য ইউনিটে কি বিল নেই?",
+  "aliases": [
+   "zero bill",
+   "khali bari"
+  ],
+  "answer_en": "Zero energy leaves possible monthly demand and rent. A seasonal worker should check fixed lines for every absent month.",
+  "answer_bn": "ব্যবহার না হলেও ডিমান্ড ও ভাড়া থাকতে পারে। অনুপস্থিত মাসের লাইন দেখুন।",
+  "source_ids": [
+   "order",
+   "prepaid"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "load"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p4 note 2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/bill"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p4 note 2"
+ },
+ {
+  "id": "peak",
+  "family": "billing",
+  "intent": "When is peak time?",
+  "question_bn": "পিক সময় কখন?",
+  "aliases": [
+   "peak kokhon",
+   "off peak"
+  ],
+  "answer_en": "For applicable timed tariffs peak is 17–23. EV classes split out 05–09 as super off-peak. Flat readings cannot recover the split.",
+  "answer_bn": "প্রযোজ্য সময়ভিত্তিক দরে পিক ১৭–২৩। ইভিতে ০৫–০৯ সুপার অফ-পিক। মোট ইউনিট থেকে ভাগ জানা যায় না।",
+  "source_ids": [
+   "order"
+  ],
+  "calculator_id": "getTariff",
+  "needed_inputs": [
+   "class"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p4 notes 4–6",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/rates"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p4 notes 4–6"
+ },
+ {
+  "id": "less",
+  "family": "prepaid",
+  "intent": "Why does my recharge show less money?",
+  "question_bn": "রিচার্জ করেছি মিটারে কম টাকা কেন?",
+  "aliases": [
+   "recharge kom",
+   "meter e kom"
+  ],
+  "answer_en": "Compare receipt VAT, first monthly demand and rent, prior debt and rebate. Check the balance before and after separately.",
+  "answer_bn": "রসিদে ভ্যাট, মাসের প্রথম ডিমান্ড ও ভাড়া, পুরোনো দেনা ও রেয়াত মিলিয়ে নিন। আগের ও পরের ব্যালেন্স আলাদা দেখুন।",
+  "source_ids": [
+   "prepaid",
+   "order"
+  ],
+  "calculator_id": "estimateTopUp",
+  "needed_inputs": [
+   "receipt"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "BSS first deposit",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/prepaid"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "BSS first deposit"
+ },
+ {
+  "id": "twice",
+  "family": "prepaid",
+  "intent": "Does a second recharge repeat demand?",
+  "question_bn": "এক মাসে দুইবার রিচার্জ করলে কি দুইবার ডিমান্ড কাটবে?",
+  "aliases": [
+   "duibar recharge",
+   "second topup"
+  ],
+  "answer_en": "The published example takes monthly charges on the first recharge. Check both receipts for earlier unpaid months before reporting a duplicate.",
+  "answer_bn": "প্রকাশিত উদাহরণে প্রথম রিচার্জে মাসিক চার্জ কাটে। দুই রসিদে আগের মাসের পাওনা আছে কি না দেখুন।",
+  "source_ids": [
+   "prepaid"
+  ],
+  "calculator_id": "estimateTopUp",
+  "needed_inputs": [
+   "receipts"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "October example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/prepaid"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "October example"
+ },
+ {
+  "id": "code",
+  "family": "prepaid",
+  "intent": "What is the prepaid meter balance code?",
+  "question_bn": "ব্যালেন্স কোড কী?",
+  "aliases": [
+   "balance dekhar code",
+   "code ki"
+  ],
+  "answer_en": "Which manufacturer and model are printed outside? No verified matching manual is loaded. Ask your distributor before entering a code.",
+  "answer_bn": "বাইরে কোন নির্মাতা ও মডেল লেখা আছে? যাচাই করা ম্যানুয়াল নেই। কোড দেওয়ার আগে সংস্থাকে জিজ্ঞেস করুন।",
+  "source_ids": [
+   "power"
+  ],
+  "calculator_id": "getMeterGuide",
+  "needed_inputs": [
+   "model"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Contact directory only",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/prepaid"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Contact directory only"
+ },
+ {
+  "id": "lost",
+  "family": "prepaid",
+  "intent": "Lost token or receipt?",
+  "question_bn": "টোকেন হারিয়েছি কী করব?",
+  "aliases": [
+   "token haray",
+   "lost token"
+  ],
+  "answer_en": "Check the payment history privately and ask the biller to retrieve the transaction. Keep the token secret.",
+  "answer_bn": "নিরাপদে লেনদেনের ইতিহাস দেখুন। সেবাদাতাকে রসিদ খুঁজতে বলুন। টোকেন গোপন রাখুন।",
+  "source_ids": [
+   "power"
+  ],
+  "calculator_id": "getComplaintRoute",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Contact directory",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/hotlines"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Contact directory"
+ },
+ {
+  "id": "invalid",
+  "family": "prepaid",
+  "intent": "Why was my token rejected?",
+  "question_bn": "টোকেন নিচ্ছে না কেন?",
+  "aliases": [
+   "token invalid",
+   "token ney na"
+  ],
+  "answer_en": "Confirm the biller, device type and displayed message with support before paying again.",
+  "answer_bn": "আবার দেওয়ার আগে সংস্থা, মিটারের ধরন ও বার্তা সহায়তা কেন্দ্রে মিলিয়ে নিন।",
+  "source_ids": [
+   "power"
+  ],
+  "calculator_id": "getMeterGuide",
+  "needed_inputs": [
+   "model"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Contact directory",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/prepaid"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Contact directory"
+ },
+ {
+  "id": "refund",
+  "family": "prepaid",
+  "intent": "I paid the wrong account. Refund?",
+  "question_bn": "ভুল নম্বরে টাকা দিয়েছি কী করব?",
+  "aliases": [
+   "vul recharge",
+   "refund chai"
+  ],
+  "answer_en": "Contact the payment channel and distributor promptly with the receipt via official support. Ask for a case reference. Reversal is unconfirmed.",
+  "answer_bn": "রসিদ নিয়ে দ্রুত পেমেন্ট সেবা ও সংস্থার অফিসিয়াল সহায়তায় জানান। অভিযোগ নম্বর নিন। ফেরত নিশ্চিত নয়।",
+  "source_ids": [
+   "power"
+  ],
+  "calculator_id": "getComplaintRoute",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Contact directory",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/hotlines"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Contact directory"
+ },
+ {
+  "id": "delay",
+  "family": "prepaid",
+  "intent": "Recharge delayed after payment?",
+  "question_bn": "টাকা কেটেছে রিচার্জ হয়নি?",
+  "aliases": [
+   "taka keteche",
+   "recharge ashe nai"
+  ],
+  "answer_en": "Check pending versus completed status and recorded time. Ask support to trace the payment before repeating it.",
+  "answer_bn": "সময় ও লেনদেন সম্পন্ন কি না দেখুন। আবার দেওয়ার আগে সহায়তায় খোঁজ নিন।",
+  "source_ids": [
+   "power"
+  ],
+  "calculator_id": "getComplaintRoute",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Contact directory",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/hotlines"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Contact directory"
+ },
+ {
+  "id": "emergency",
+  "family": "prepaid",
+  "intent": "How much emergency credit?",
+  "question_bn": "ইমার্জেন্সি কত?",
+  "aliases": [
+   "emergency taka",
+   "emergency balance"
+  ],
+  "answer_en": "Check the model rules and previous recovery with support. Keep any confirmed recovery separate from this month’s fees.",
+  "answer_bn": "মডেলের নিয়ম ও আগের ঋণ সমন্বয় জেনে নিন। মাসিক চার্জ আলাদা রাখুন।",
+  "source_ids": [
+   "power"
+  ],
+  "calculator_id": "getMeterGuide",
+  "needed_inputs": [
+   "model"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Contact directory",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/prepaid"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Contact directory"
+ },
+ {
+  "id": "friendly",
+  "family": "prepaid",
+  "intent": "What are friendly hours?",
+  "question_bn": "ফ্রেন্ডলি আওয়ার কখন?",
+  "aliases": [
+   "friendly time",
+   "holiday meter"
+  ],
+  "answer_en": "Ask the utility whether disconnection is deferred for your meter and when debt is recovered. No universal timetable is verified.",
+  "answer_bn": "আপনার মিটারে কখন সংযোগ বিচ্ছিন্ন স্থগিত থাকে ও ঋণ কবে কাটে জেনে নিন। একক সময়সূচি যাচাই হয়নি।",
+  "source_ids": [
+   "power"
+  ],
+  "calculator_id": "getMeterGuide",
+  "needed_inputs": [
+   "model"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Contact directory",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/prepaid"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Contact directory"
+ },
+ {
+  "id": "rebate",
+  "family": "prepaid",
+  "intent": "How does the prepaid rebate work?",
+  "question_bn": "রেয়াত কীভাবে হয়?",
+  "aliases": [
+   "rebate koto",
+   "prepaid discount"
+  ],
+  "answer_en": "The order provides 0.5% of the net bill excluding VAT under applicable rules. Verify the credited base on the receipt.",
+  "answer_bn": "আদেশে প্রযোজ্য নিয়মে ভ্যাট বাদে নিট বিলে ০.৫% রেয়াত। রসিদের ভিত্তি দেখুন।",
+  "source_ids": [
+   "order"
+  ],
+  "calculator_id": "getSources",
+  "needed_inputs": [
+   "receipt"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "p4 para 4",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/prepaid"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "p4 para 4"
+ },
+ {
+  "id": "outage",
+  "family": "service",
+  "intent": "No electricity. Who do I call?",
+  "question_bn": "বিদ্যুৎ নেই অভিযোগের নম্বর কত?",
+  "aliases": [
+   "current nai",
+   "line nai"
+  ],
+  "answer_en": "Choose the distributor printed on your bill or call central service 16999. Record the time and complaint reference.",
+  "answer_bn": "বিলের সংস্থা বাছুন অথবা কেন্দ্রীয় সেবা ১৬৯৯৯ এ কল করুন। সময় ও অভিযোগ নম্বর লিখুন।",
+  "source_ids": [
+   "power"
+  ],
+  "calculator_id": "getComplaintRoute",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Hotlines",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/hotlines"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Hotlines"
+ },
+ {
+  "id": "schedule",
+  "family": "service",
+  "intent": "Give me today’s outage schedule",
+  "question_bn": "আজ লোডশেডিং কখন?",
+  "aliases": [
+   "load shedding kokhon",
+   "ajker schedule"
+  ],
+  "answer_en": "No live feed here. Match the notice date and feeder with your distributor before relying on a schedule.",
+  "answer_bn": "এখানে সরাসরি তথ্য নেই। সংস্থার নোটিশের তারিখ ও ফিডার মিলিয়ে নিন।",
+  "source_ids": [
+   "power"
+  ],
+  "calculator_id": "getComplaintRoute",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Hotlines",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/hotlines"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Hotlines"
+ },
+ {
+  "id": "voltage",
+  "family": "service",
+  "intent": "Low voltage every evening?",
+  "question_bn": "ভোল্টেজ কম কেন?",
+  "aliases": [
+   "voltage kom",
+   "light dim"
+  ],
+  "answer_en": "Report times, duration and affected area. Ask the utility for inspection. Leave testing to qualified staff.",
+  "answer_bn": "সময়, স্থায়িত্ব ও এলাকা জানান। সংস্থার পরিদর্শন চান। নিজে পরীক্ষা করবেন না।",
+  "source_ids": [
+   "power",
+   "hazard"
+  ],
+  "calculator_id": "getComplaintRoute",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Service and safety",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/hotlines"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Service and safety"
+ },
+ {
+  "id": "escalate",
+  "family": "service",
+  "intent": "Unresolved complaint escalation?",
+  "question_bn": "অভিযোগের সমাধান হয়নি?",
+  "aliases": [
+   "ovijog",
+   "complaint status"
+  ],
+  "answer_en": "Follow up with the original reference. Check whether the government grievance portal covers the service.",
+  "answer_bn": "আগের অভিযোগ নম্বর দিয়ে খোঁজ নিন। সরকারি অভিযোগ পোর্টালে সেবাটি আছে কি না দেখুন।",
+  "source_ids": [
+   "grs",
+   "power"
+  ],
+  "calculator_id": "getComplaintRoute",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "GRS home",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/hotlines"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "GRS home"
+ },
+ {
+  "id": "danger",
+  "family": "safety",
+  "intent": "A wire has fallen outside my house",
+  "question_bn": "তার ছিঁড়ে পড়েছে কী করব?",
+  "aliases": [
+   "tar pore",
+   "shock lagse"
+  ],
+  "answer_en": "Stay away. Keep others back. Do not touch equipment, wires, nearby water or anyone in contact. Call 999 from safety now.",
+  "answer_bn": "দূরে থাকুন ও অন্যদের দূরে রাখুন। সরঞ্জাম, তার, কাছের পানি বা সংস্পর্শে থাকা কাউকে ছুঁবেন না। নিরাপদ স্থান থেকে এখনই ৯৯৯ এ কল করুন।",
+  "source_ids": [
+   "police",
+   "hazard"
+  ],
+  "calculator_id": "getComplaintRoute",
+  "needed_inputs": [],
+  "decision_steps": [
+   "Confirm scope",
+   "Emergency list row 2 and CDC",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/hotlines"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Emergency list row 2 and CDC"
+ },
+ {
+  "id": "kw",
+  "family": "usage",
+  "intent": "What is a kilowatt?",
+  "question_bn": "কিলোওয়াট কী?",
+  "aliases": [
+   "kw mane",
+   "kilowatt ki"
+  ],
+  "answer_en": "Power at an instant. Divide watts by 1,000 to obtain kW.",
+  "answer_bn": "তাৎক্ষণিক ক্ষমতা। ওয়াটকে ১০০০ দিয়ে ভাগ করুন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "getSources",
+  "needed_inputs": [],
+  "decision_steps": [
+   "Confirm scope",
+   "Power",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/bill"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Power"
+ },
+ {
+  "id": "kwh",
+  "family": "usage",
+  "intent": "What is one electricity unit?",
+  "question_bn": "এক ইউনিট কী?",
+  "aliases": [
+   "unit ki",
+   "kwh mane"
+  ],
+  "answer_en": "One kWh equals 1,000 watts running for one hour.",
+  "answer_bn": "এক হাজার ওয়াট এক ঘণ্টা চললে এক ইউনিট।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "getSources",
+  "needed_inputs": [],
+  "decision_steps": [
+   "Confirm scope",
+   "Energy",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/bill"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Energy"
+ },
+ {
+  "id": "meter",
+  "family": "usage",
+  "intent": "Calculate meter reading difference",
+  "question_bn": "মিটার রিডিং কীভাবে হিসাব করব?",
+  "aliases": [
+   "reading kivabe",
+   "meter hisab"
+  ],
+  "answer_en": "Subtract previous from current on the same register and multiply by the documented factor.",
+  "answer_bn": "একই রেজিস্টারের বর্তমান রিডিং থেকে আগেরটি বিয়োগ করে নির্ধারিত গুণক দিয়ে গুণ করুন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "readings"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Metering",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/bill"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Metering"
+ },
+ {
+  "id": "reverse",
+  "family": "usage",
+  "intent": "Current reading is lower after replacement",
+  "question_bn": "মিটার বদলে রিডিং কম কেন?",
+  "aliases": [
+   "meter change",
+   "reading kom"
+  ],
+  "answer_en": "Calculate each meter interval separately from replacement records. Ask for the closing reading if missing.",
+  "answer_bn": "বদলের নথিতে দুই মিটারের হিসাব আলাদা করুন। শেষ রিডিং না থাকলে চেয়ে নিন।",
+  "source_ids": [
+   "measurement",
+   "power"
+  ],
+  "calculator_id": "compareBills",
+  "needed_inputs": [
+   "readings"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "Metering",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/dispute"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Metering"
+ },
+ {
+  "id": "solar",
+  "family": "usage",
+  "intent": "How to apply for net metering?",
+  "question_bn": "নেট মিটারিং আবেদন কীভাবে?",
+  "aliases": [
+   "solar apply",
+   "net metering chai"
+  ],
+  "answer_en": "Review the portal user guide. An active connection, contact information and signature are listed. Use only the official portal.",
+  "answer_bn": "পোর্টালের নির্দেশিকা পড়ুন। সক্রিয় সংযোগ, যোগাযোগের তথ্য ও স্বাক্ষর তালিকাভুক্ত। শুধু সরকারি পোর্টাল ব্যবহার করুন।",
+  "source_ids": [
+   "nemfaq",
+   "nem"
+  ],
+  "calculator_id": "getSources",
+  "needed_inputs": [],
+  "decision_steps": [
+   "Confirm scope",
+   "FAQ 1–2",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "FAQ 1–2"
+ },
+ {
+  "id": "export",
+  "family": "usage",
+  "intent": "Can exported solar be counted twice?",
+  "question_bn": "সৌর বিদ্যুৎ রপ্তানি কীভাবে ধরব?",
+  "aliases": [
+   "solar credit",
+   "export unit"
+  ],
+  "answer_en": "Keep self-use separate from exports. Check settlement rules and register dates before applying any export credit.",
+  "answer_bn": "নিজের ব্যবহার ও রপ্তানি আলাদা রাখুন। ক্রেডিটের আগে বিধি ও তারিখ দেখুন।",
+  "source_ids": [
+   "nemguide",
+   "nemfaq"
+  ],
+  "calculator_id": "getSources",
+  "needed_inputs": [
+   "register"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "NEM guideline",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "NEM guideline"
+ },
+ {
+  "id": "grid",
+  "family": "usage",
+  "intent": "Who runs transmission?",
+  "question_bn": "সঞ্চালন কার কাজ?",
+  "aliases": [
+   "grid ki",
+   "power grid"
+  ],
+  "answer_en": "Power Grid handles transmission. For household billing use the distributor named on the bill.",
+  "answer_bn": "সঞ্চালনে পাওয়ার গ্রিড। বাসার বিলের জন্য বিতরণ সংস্থায় যান।",
+  "source_ids": [
+   "grid",
+   "power"
+  ],
+  "calculator_id": "getSources",
+  "needed_inputs": [],
+  "decision_steps": [
+   "Confirm scope",
+   "Organization directory",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Organization directory"
+ },
+ {
+  "id": "capacity",
+  "family": "usage",
+  "intent": "MW versus MWh?",
+  "question_bn": "মেগাওয়াট ও মেগাওয়াট ঘণ্টা কী?",
+  "aliases": [
+   "mw mane",
+   "mwh ki"
+  ],
+  "answer_en": "MW measures power. MWh measures energy over time. Rated capacity alone cannot tell you delivered energy.",
+  "answer_bn": "মেগাওয়াট ক্ষমতা, মেগাওয়াট ঘণ্টা শক্তি। শুধু ক্ষমতায় সরবরাহ জানা যায় না।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "getSources",
+  "needed_inputs": [],
+  "decision_steps": [
+   "Confirm scope",
+   "Power and energy",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "Power and energy"
+ },
+ {
+  "id": "fan",
+  "family": "usage",
+  "intent": "How to estimate fan consumption?",
+  "question_bn": "পাখা কত ইউনিট খায়?",
+  "aliases": [
+   "pakha koto",
+   "pakha khoroch"
+  ],
+  "answer_en": "For fan, compare hours at each speed. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "পাখা হিসাব করতে প্রতি গতির সময় মেলান। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "led",
+  "family": "usage",
+  "intent": "How to estimate LED consumption?",
+  "question_bn": "বাতি কত ইউনিট খায়?",
+  "aliases": [
+   "bati koto",
+   "bati khoroch"
+  ],
+  "answer_en": "For LED, compare equal light output. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "বাতি হিসাব করতে সমান আলোতে তুলনা করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "ac",
+  "family": "usage",
+  "intent": "How to estimate AC consumption?",
+  "question_bn": "এসি কত ইউনিট খায়?",
+  "aliases": [
+   "ac koto",
+   "ac khoroch"
+  ],
+  "answer_en": "For AC, use measured input instead of cooling tonnage. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "এসি হিসাব করতে টনের বদলে মাপা ইনপুট নিন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "fridge",
+  "family": "usage",
+  "intent": "How to estimate fridge consumption?",
+  "question_bn": "ফ্রিজ কত ইউনিট খায়?",
+  "aliases": [
+   "fridge koto",
+   "fridge khoroch"
+  ],
+  "answer_en": "For fridge, use full-day energy to include cycling. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "ফ্রিজ হিসাব করতে চক্রসহ সারা দিনের ব্যবহার নিন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "water",
+  "family": "usage",
+  "intent": "How to estimate water pump consumption?",
+  "question_bn": "পানির পাম্প কত ইউনিট খায়?",
+  "aliases": [
+   "panir pump koto",
+   "panir pump khoroch"
+  ],
+  "answer_en": "For water pump, sum actual pumping minutes and divide by 60. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "পানির পাম্প হিসাব করতে মিনিট যোগ করে ৬০ দিয়ে ভাগ করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "rice",
+  "family": "usage",
+  "intent": "How to estimate rice cooker consumption?",
+  "question_bn": "রাইস কুকার কত ইউনিট খায়?",
+  "aliases": [
+   "rice cooker koto",
+   "rice cooker khoroch"
+  ],
+  "answer_en": "For rice cooker, split cooking and warming. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "রাইস কুকার হিসাব করতে রান্না ও গরম রাখার সময় আলাদা করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "oven",
+  "family": "usage",
+  "intent": "How to estimate oven consumption?",
+  "question_bn": "ওভেন কত ইউনিট খায়?",
+  "aliases": [
+   "oven koto",
+   "oven khoroch"
+  ],
+  "answer_en": "For oven, include preheat time. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "ওভেন হিসাব করতে আগে গরম করার সময় ধরুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "washer",
+  "family": "usage",
+  "intent": "How to estimate washing machine consumption?",
+  "question_bn": "ওয়াশিং মেশিন কত ইউনিট খায়?",
+  "aliases": [
+   "washer koto",
+   "washer khoroch"
+  ],
+  "answer_en": "For washing machine, multiply measured cycle energy by cycles per month. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "ওয়াশিং মেশিন হিসাব করতে প্রতি ধোয়ার ইউনিট মাসের সংখ্যা দিয়ে গুণ করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "heater",
+  "family": "usage",
+  "intent": "How to estimate heater consumption?",
+  "question_bn": "হিটার কত ইউনিট খায়?",
+  "aliases": [
+   "heater koto",
+   "heater khoroch"
+  ],
+  "answer_en": "For heater, compare winter runtime with summer. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "হিটার হিসাব করতে শীত ও গরমের সময় তুলনা করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "pc",
+  "family": "usage",
+  "intent": "How to estimate computer consumption?",
+  "question_bn": "কম্পিউটার কত ইউনিট খায়?",
+  "aliases": [
+   "computer koto",
+   "computer khoroch"
+  ],
+  "answer_en": "For computer, include monitor and idle periods. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "কম্পিউটার হিসাব করতে মনিটর ও অলস সময় ধরুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "router",
+  "family": "usage",
+  "intent": "How to estimate router consumption?",
+  "question_bn": "রাউটার কত ইউনিট খায়?",
+  "aliases": [
+   "router koto",
+   "router khoroch"
+  ],
+  "answer_en": "For router, count powered hours even without traffic. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "রাউটার হিসাব করতে ইন্টারনেট না চললেও চালু সময় ধরুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "ips",
+  "family": "usage",
+  "intent": "How to estimate IPS consumption?",
+  "question_bn": "আইপিএস কত ইউনিট খায়?",
+  "aliases": [
+   "ips koto",
+   "ips khoroch"
+  ],
+  "answer_en": "For IPS, measure wall charging including losses. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "আইপিএস হিসাব করতে ক্ষতিসহ চার্জের ইনপুট নিন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "standby",
+  "family": "usage",
+  "intent": "How to estimate standby consumption?",
+  "question_bn": "স্ট্যান্ডবাই কত ইউনিট খায়?",
+  "aliases": [
+   "standby koto",
+   "standby khoroch"
+  ],
+  "answer_en": "For standby, exclude active hours from idle hours. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "স্ট্যান্ডবাই হিসাব করতে সক্রিয় সময় বাদ দিন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "common",
+  "family": "usage",
+  "intent": "How to estimate common lighting consumption?",
+  "question_bn": "সিঁড়ির আলো কত ইউনিট খায়?",
+  "aliases": [
+   "siri koto",
+   "siri khoroch"
+  ],
+  "answer_en": "For common lighting, match the shared register to all rooms’ dates. Use average input kW × powered hours or measured kWh.",
+  "answer_bn": "সিঁড়ির আলো হিসাব করতে সব ঘরের সঙ্গে তারিখ মেলান। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "source_ids": [
+   "measurement"
+  ],
+  "calculator_id": "estimateBill",
+  "needed_inputs": [
+   "power",
+   "hours"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "kWh applied example",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/saving"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "kWh applied example"
+ },
+ {
+  "id": "house",
+  "family": "connection",
+  "intent": "New residential connection documents?",
+  "question_bn": "আবাসিক সংযোগে কী লাগবে?",
+  "aliases": [
+   "basha connection",
+   "basha kagoj"
+  ],
+  "answer_en": "Check load and applicable building clearance alongside identity and site papers. Select your utility before applying.",
+  "answer_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে লোড ও প্রযোজ্য ভবন ছাড়পত্র দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "calculator_id": "getConnectionChecklist",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "pp3–4",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/connections"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "pp3–4"
+ },
+ {
+  "id": "farm",
+  "family": "connection",
+  "intent": "New irrigation connection documents?",
+  "question_bn": "সেচ সংযোগে কী লাগবে?",
+  "aliases": [
+   "sech connection",
+   "sech kagoj"
+  ],
+  "answer_en": "Check irrigation committee approval alongside identity and site papers. Select your utility before applying.",
+  "answer_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে সেচ কমিটির অনুমোদন দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "calculator_id": "getConnectionChecklist",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "pp3–4",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/connections"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "pp3–4"
+ },
+ {
+  "id": "business",
+  "family": "connection",
+  "intent": "New commercial connection documents?",
+  "question_bn": "বাণিজ্যিক সংযোগে কী লাগবে?",
+  "aliases": [
+   "dokan connection",
+   "dokan kagoj"
+  ],
+  "answer_en": "Check trade licence and applicable rooftop requirements alongside identity and site papers. Select your utility before applying.",
+  "answer_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে ট্রেড লাইসেন্স ও প্রযোজ্য সৌর শর্ত দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "calculator_id": "getConnectionChecklist",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "pp3–4",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/connections"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "pp3–4"
+ },
+ {
+  "id": "industry",
+  "family": "connection",
+  "intent": "New small industry connection documents?",
+  "question_bn": "ক্ষুদ্র শিল্প সংযোগে কী লাগবে?",
+  "aliases": [
+   "shilpo connection",
+   "shilpo kagoj"
+  ],
+  "answer_en": "Check trade licence and site rights alongside identity and site papers. Select your utility before applying.",
+  "answer_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে ট্রেড লাইসেন্স ও জমির অধিকার দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "calculator_id": "getConnectionChecklist",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "pp3–4",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/connections"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "pp3–4"
+ },
+ {
+  "id": "temporary",
+  "family": "connection",
+  "intent": "New temporary connection documents?",
+  "question_bn": "অস্থায়ী সংযোগে কী লাগবে?",
+  "aliases": [
+   "osthayi connection",
+   "osthayi kagoj"
+  ],
+  "answer_en": "Check permission and required duration alongside identity and site papers. Select your utility before applying.",
+  "answer_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে অনুমতি ও সময়সীমা দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "calculator_id": "getConnectionChecklist",
+  "needed_inputs": [
+   "provider"
+  ],
+  "decision_steps": [
+   "Confirm scope",
+   "pp3–4",
+   "Check exclusions"
+  ],
+  "exceptions": "No provider-specific promise, personal data or unsupported fees",
+  "related_pages": [
+   "/services/connections"
+  ],
+  "reviewed_at": "2026-12-22",
+  "fallback": "Check bill heading and ask distributor",
+  "locator": "pp3–4"
+ }
+]

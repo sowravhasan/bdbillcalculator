@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "dhaka",
+  "division": "Dhaka ঢাকা",
+  "district": "Dhaka",
+  "bn": "ঢাকা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "faridpur",
+  "division": "Dhaka ঢাকা",
+  "district": "Faridpur",
+  "bn": "ফরিদপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "gazipur",
+  "division": "Dhaka ঢাকা",
+  "district": "Gazipur",
+  "bn": "গাজীপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "gopalganj",
+  "division": "Dhaka ঢাকা",
+  "district": "Gopalganj",
+  "bn": "গোপালগঞ্জ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "kishoreganj",
+  "division": "Dhaka ঢাকা",
+  "district": "Kishoreganj",
+  "bn": "কিশোরগঞ্জ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "madaripur",
+  "division": "Dhaka ঢাকা",
+  "district": "Madaripur",
+  "bn": "মাদারীপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "manikganj",
+  "division": "Dhaka ঢাকা",
+  "district": "Manikganj",
+  "bn": "মানিকগঞ্জ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "munshiganj",
+  "division": "Dhaka ঢাকা",
+  "district": "Munshiganj",
+  "bn": "মুন্সিগঞ্জ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "narayanganj",
+  "division": "Dhaka ঢাকা",
+  "district": "Narayanganj",
+  "bn": "নারায়ণগঞ্জ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "narsingdi",
+  "division": "Dhaka ঢাকা",
+  "district": "Narsingdi",
+  "bn": "নরসিংদী",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "rajbari",
+  "division": "Dhaka ঢাকা",
+  "district": "Rajbari",
+  "bn": "রাজবাড়ী",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "shariatpur",
+  "division": "Dhaka ঢাকা",
+  "district": "Shariatpur",
+  "bn": "শরীয়তপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "tangail",
+  "division": "Dhaka ঢাকা",
+  "district": "Tangail",
+  "bn": "টাঙ্গাইল",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "bandarban",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Bandarban",
+  "bn": "বান্দরবান",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "brahmanbaria",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Brahmanbaria",
+  "bn": "ব্রাহ্মণবাড়িয়া",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "chandpur",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Chandpur",
+  "bn": "চাঁদপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "chattogram",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Chattogram",
+  "bn": "চট্টগ্রাম",
+  "aliases": [
+   "Chittagong"
+  ],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "cumilla",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Cumilla",
+  "bn": "কুমিল্লা",
+  "aliases": [
+   "Comilla"
+  ],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "cox’s~bazar",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Cox’s Bazar",
+  "bn": "কক্সবাজার",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "feni",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Feni",
+  "bn": "ফেনী",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "khagrachhari",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Khagrachhari",
+  "bn": "খাগড়াছড়ি",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "lakshmipur",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Lakshmipur",
+  "bn": "লক্ষ্মীপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "noakhali",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Noakhali",
+  "bn": "নোয়াখালী",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "rangamati",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Rangamati",
+  "bn": "রাঙ্গামাটি",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "barguna",
+  "division": "Barishal বরিশাল",
+  "district": "Barguna",
+  "bn": "বরগুনা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "barishal",
+  "division": "Barishal বরিশাল",
+  "district": "Barishal",
+  "bn": "বরিশাল",
+  "aliases": [
+   "Barisal"
+  ],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "bhola",
+  "division": "Barishal বরিশাল",
+  "district": "Bhola",
+  "bn": "ভোলা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "jhalakathi",
+  "division": "Barishal বরিশাল",
+  "district": "Jhalakathi",
+  "bn": "ঝালকাঠি",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "patuakhali",
+  "division": "Barishal বরিশাল",
+  "district": "Patuakhali",
+  "bn": "পটুয়াখালী",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "pirojpur",
+  "division": "Barishal বরিশাল",
+  "district": "Pirojpur",
+  "bn": "পিরোজপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "bagerhat",
+  "division": "Khulna খুলনা",
+  "district": "Bagerhat",
+  "bn": "বাগেরহাট",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "chuadanga",
+  "division": "Khulna খুলনা",
+  "district": "Chuadanga",
+  "bn": "চুয়াডাঙ্গা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "jashore",
+  "division": "Khulna খুলনা",
+  "district": "Jashore",
+  "bn": "যশোর",
+  "aliases": [
+   "Jessore"
+  ],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "jhenaidah",
+  "division": "Khulna খুলনা",
+  "district": "Jhenaidah",
+  "bn": "ঝিনাইদহ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "khulna",
+  "division": "Khulna খুলনা",
+  "district": "Khulna",
+  "bn": "খুলনা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "kushtia",
+  "division": "Khulna খুলনা",
+  "district": "Kushtia",
+  "bn": "কুষ্টিয়া",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "magura",
+  "division": "Khulna খুলনা",
+  "district": "Magura",
+  "bn": "মাগুরা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "meherpur",
+  "division": "Khulna খুলনা",
+  "district": "Meherpur",
+  "bn": "মেহেরপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "narail",
+  "division": "Khulna খুলনা",
+  "district": "Narail",
+  "bn": "নড়াইল",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "satkhira",
+  "division": "Khulna খুলনা",
+  "district": "Satkhira",
+  "bn": "সাতক্ষীরা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "bogura",
+  "division": "Rajshahi রাজশাহী",
+  "district": "Bogura",
+  "bn": "বগুড়া",
+  "aliases": [
+   "Bogra"
+  ],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "joypurhat",
+  "division": "Rajshahi রাজশাহী",
+  "district": "Joypurhat",
+  "bn": "জয়পুরহাট",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "naogaon",
+  "division": "Rajshahi রাজশাহী",
+  "district": "Naogaon",
+  "bn": "নওগাঁ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "natore",
+  "division": "Rajshahi রাজশাহী",
+  "district": "Natore",
+  "bn": "নাটোর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "chapainawabganj",
+  "division": "Rajshahi রাজশাহী",
+  "district": "Chapainawabganj",
+  "bn": "চাঁপাইনবাবগঞ্জ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "pabna",
+  "division": "Rajshahi রাজশাহী",
+  "district": "Pabna",
+  "bn": "পাবনা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "rajshahi",
+  "division": "Rajshahi রাজশাহী",
+  "district": "Rajshahi",
+  "bn": "রাজশাহী",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "sirajganj",
+  "division": "Rajshahi রাজশাহী",
+  "district": "Sirajganj",
+  "bn": "সিরাজগঞ্জ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "dinajpur",
+  "division": "Rangpur রংপুর",
+  "district": "Dinajpur",
+  "bn": "দিনাজপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "gaibandha",
+  "division": "Rangpur রংপুর",
+  "district": "Gaibandha",
+  "bn": "গাইবান্ধা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "kurigram",
+  "division": "Rangpur রংপুর",
+  "district": "Kurigram",
+  "bn": "কুড়িগ্রাম",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "lalmonirhat",
+  "division": "Rangpur রংপুর",
+  "district": "Lalmonirhat",
+  "bn": "লালমনিরহাট",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "nilphamari",
+  "division": "Rangpur রংপুর",
+  "district": "Nilphamari",
+  "bn": "নীলফামারী",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "panchagarh",
+  "division": "Rangpur রংপুর",
+  "district": "Panchagarh",
+  "bn": "পঞ্চগড়",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "rangpur",
+  "division": "Rangpur রংপুর",
+  "district": "Rangpur",
+  "bn": "রংপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "thakurgaon",
+  "division": "Rangpur রংপুর",
+  "district": "Thakurgaon",
+  "bn": "ঠাকুরগাঁও",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "jamalpur",
+  "division": "Mymensingh ময়মনসিংহ",
+  "district": "Jamalpur",
+  "bn": "জামালপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "mymensingh",
+  "division": "Mymensingh ময়মনসিংহ",
+  "district": "Mymensingh",
+  "bn": "ময়মনসিংহ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "netrokona",
+  "division": "Mymensingh ময়মনসিংহ",
+  "district": "Netrokona",
+  "bn": "নেত্রকোণা",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "sherpur",
+  "division": "Mymensingh ময়মনসিংহ",
+  "district": "Sherpur",
+  "bn": "শেরপুর",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "habiganj",
+  "division": "Sylhet সিলেট",
+  "district": "Habiganj",
+  "bn": "হবিগঞ্জ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "moulvibazar",
+  "division": "Sylhet সিলেট",
+  "district": "Moulvibazar",
+  "bn": "মৌলভীবাজার",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "sunamganj",
+  "division": "Sylhet সিলেট",
+  "district": "Sunamganj",
+  "bn": "সুনামগঞ্জ",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "sylhet",
+  "division": "Sylhet সিলেট",
+  "district": "Sylhet",
+  "bn": "সিলেট",
+  "aliases": [],
+  "city": null,
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": null,
+  "possible": [],
+  "confidence": "unknown",
+  "source_ids": [
+   "geo"
+  ]
+ },
+ {
+  "id": "homna",
+  "division": "Chattogram চট্টগ্রাম",
+  "district": "Cumilla",
+  "bn": "কুমিল্লা",
+  "aliases": [
+   "Comilla"
+  ],
+  "city": "Homna • হোমনা",
+  "union": null,
+  "ward": null,
+  "locality": null,
+  "zone": null,
+  "subzone": null,
+  "pbs": "Cumilla PBS-3",
+  "possible": [
+   "breb"
+  ],
+  "confidence": "historical",
+  "source_ids": [
+   "homna",
+   "pbs"
+  ]
+ }
+]

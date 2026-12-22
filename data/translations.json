@@ -1,0 +1,787 @@
+[
+ {
+  "id": "LT-A",
+  "en": "LT-A Household rate?",
+  "bn": "LT-A আবাসিক দর কত?"
+ },
+ {
+  "id": "LT-B",
+  "en": "LT-B Irrigation and farm pumps rate?",
+  "bn": "LT-B সেচ ও কৃষি পাম্প দর কত?"
+ },
+ {
+  "id": "LT-C1",
+  "en": "LT-C1 Small industry rate?",
+  "bn": "LT-C1 ক্ষুদ্র শিল্প দর কত?"
+ },
+ {
+  "id": "LT-C2",
+  "en": "LT-C2 Construction rate?",
+  "bn": "LT-C2 নির্মাণ দর কত?"
+ },
+ {
+  "id": "LT-D1",
+  "en": "LT-D1 Education, religious, charitable institutions and hospitals rate?",
+  "bn": "LT-D1 শিক্ষা, ধর্মীয় ও দাতব্য প্রতিষ্ঠান এবং হাসপাতাল দর কত?"
+ },
+ {
+  "id": "LT-D2",
+  "en": "LT-D2 Street lighting and water pumps rate?",
+  "bn": "LT-D2 রাস্তার আলো ও পানির পাম্প দর কত?"
+ },
+ {
+  "id": "LT-D3",
+  "en": "LT-D3 EV and battery charging rate?",
+  "bn": "LT-D3 ইভি ও ব্যাটারি চার্জিং দর কত?"
+ },
+ {
+  "id": "LT-E",
+  "en": "LT-E Commercial and office rate?",
+  "bn": "LT-E বাণিজ্যিক ও অফিস দর কত?"
+ },
+ {
+  "id": "LT-T",
+  "en": "LT-T Temporary supply rate?",
+  "bn": "LT-T অস্থায়ী সংযোগ দর কত?"
+ },
+ {
+  "id": "MT-1",
+  "en": "MT-1 Residential rate?",
+  "bn": "MT-1 আবাসিক দর কত?"
+ },
+ {
+  "id": "MT-2",
+  "en": "MT-2 Shops and offices rate?",
+  "bn": "MT-2 দোকান ও অফিস দর কত?"
+ },
+ {
+  "id": "MT-3",
+  "en": "MT-3 Industry rate?",
+  "bn": "MT-3 শিল্প দর কত?"
+ },
+ {
+  "id": "MT-4",
+  "en": "MT-4 Construction rate?",
+  "bn": "MT-4 নির্মাণ দর কত?"
+ },
+ {
+  "id": "MT-5",
+  "en": "MT-5 General, special campus rules rate?",
+  "bn": "MT-5 সাধারণ, বিশেষ ক্যাম্পাস বিধি দর কত?"
+ },
+ {
+  "id": "MT-6",
+  "en": "MT-6 Temporary rate?",
+  "bn": "MT-6 অস্থায়ী দর কত?"
+ },
+ {
+  "id": "MT-7",
+  "en": "MT-7 EV and battery charging rate?",
+  "bn": "MT-7 ইভি ও ব্যাটারি চার্জিং দর কত?"
+ },
+ {
+  "id": "MT-8",
+  "en": "MT-8 Irrigation rate?",
+  "bn": "MT-8 সেচ দর কত?"
+ },
+ {
+  "id": "HT-1",
+  "en": "HT-1 General rate?",
+  "bn": "HT-1 সাধারণ দর কত?"
+ },
+ {
+  "id": "HT-2",
+  "en": "HT-2 Office rate?",
+  "bn": "HT-2 অফিস দর কত?"
+ },
+ {
+  "id": "HT-3",
+  "en": "HT-3 Industry rate?",
+  "bn": "HT-3 শিল্প দর কত?"
+ },
+ {
+  "id": "HT-4",
+  "en": "HT-4 Construction rate?",
+  "bn": "HT-4 নির্মাণ দর কত?"
+ },
+ {
+  "id": "EHT-1",
+  "en": "EHT-1 General 20–140 MW rate?",
+  "bn": "EHT-1 সাধারণ ২০–১৪০ মেগাওয়াট দর কত?"
+ },
+ {
+  "id": "EHT-2",
+  "en": "EHT-2 General over 140 MW rate?",
+  "bn": "EHT-2 সাধারণ ১৪০ মেগাওয়াটের বেশি দর কত?"
+ },
+ {
+  "id": "pbs-bagerhat-pbs",
+  "en": "Where is the Bagerhat PBS website?",
+  "bn": "Bagerhat PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-kushtia-pbs",
+  "en": "Where is the Kushtia PBS website?",
+  "bn": "Kushtia PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-barisal-pbs-1",
+  "en": "Where is the Barisal PBS-1 website?",
+  "bn": "Barisal PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-laximipur-pbs",
+  "en": "Where is the Laximipur PBS website?",
+  "bn": "Laximipur PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-barisal-pbs-2",
+  "en": "Where is the Barisal PBS-2 website?",
+  "bn": "Barisal PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-madaripur-pbs",
+  "en": "Where is the Madaripur PBS website?",
+  "bn": "Madaripur PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-bhola-pbs",
+  "en": "Where is the Bhola PBS website?",
+  "bn": "Bhola PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-magura-pbs",
+  "en": "Where is the Magura PBS website?",
+  "bn": "Magura PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-bogra-pbs-1",
+  "en": "Where is the Bogra PBS-1 website?",
+  "bn": "Bogra PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-manikgonj-pbs",
+  "en": "Where is the Manikgonj PBS website?",
+  "bn": "Manikgonj PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-bogra-pbs-2",
+  "en": "Where is the Bogra PBS-2 website?",
+  "bn": "Bogra PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-meherpur-pbs",
+  "en": "Where is the Meherpur PBS website?",
+  "bn": "Meherpur PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-brahman-baria-pbs",
+  "en": "Where is the Brahman Baria PBS website?",
+  "bn": "Brahman Baria PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-moulvibazar-pbs",
+  "en": "Where is the Moulvibazar PBS website?",
+  "bn": "Moulvibazar PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-chandpur-pbs-1",
+  "en": "Where is the Chandpur PBS-1 website?",
+  "bn": "Chandpur PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-munshigonj-pbs",
+  "en": "Where is the Munshigonj PBS website?",
+  "bn": "Munshigonj PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-chandpur-pbs-2",
+  "en": "Where is the Chandpur PBS-2 website?",
+  "bn": "Chandpur PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-mymensingh-pbs-1",
+  "en": "Where is the Mymensingh PBS-1 website?",
+  "bn": "Mymensingh PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-chapainawabgonj-pbs",
+  "en": "Where is the ChapaiNawabgonj PBS website?",
+  "bn": "ChapaiNawabgonj PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-mymensingh-pbs-2",
+  "en": "Where is the Mymensingh PBS-2 website?",
+  "bn": "Mymensingh PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-chittagong-pbs-1",
+  "en": "Where is the Chittagong PBS-1 website?",
+  "bn": "Chittagong PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-mymensingh-pbs-3",
+  "en": "Where is the Mymensingh PBS-3 website?",
+  "bn": "Mymensingh PBS-3 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-chittagong-pbs-2",
+  "en": "Where is the Chittagong PBS-2 website?",
+  "bn": "Chittagong PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-naogaon-pbs-1",
+  "en": "Where is the Naogaon PBS-1 website?",
+  "bn": "Naogaon PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-chittagong-pbs-3",
+  "en": "Where is the Chittagong PBS-3 website?",
+  "bn": "Chittagong PBS-3 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-naogaon-pbs-2",
+  "en": "Where is the Naogaon PBS-2 website?",
+  "bn": "Naogaon PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-comilla-pbs-1",
+  "en": "Where is the Comilla PBS-1 website?",
+  "bn": "Comilla PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-narayangonj-pbs-1",
+  "en": "Where is the Narayangonj PBS-1 website?",
+  "bn": "Narayangonj PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-comilla-pbs-2",
+  "en": "Where is the Comilla PBS-2 website?",
+  "bn": "Comilla PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-narayangonj-pbs-2",
+  "en": "Where is the Narayangonj PBS-2 website?",
+  "bn": "Narayangonj PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-comilla-pbs-3",
+  "en": "Where is the Comilla PBS-3 website?",
+  "bn": "Comilla PBS-3 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-narsingdi-pbs-1",
+  "en": "Where is the Narsingdi PBS-1 website?",
+  "bn": "Narsingdi PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-comilla-pbs-4",
+  "en": "Where is the Comilla PBS-4 website?",
+  "bn": "Comilla PBS-4 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-narsingdi-pbs-2",
+  "en": "Where is the Narsingdi PBS-2 website?",
+  "bn": "Narsingdi PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-cox-s-bazar-pbs",
+  "en": "Where is the Cox's Bazar PBS website?",
+  "bn": "Cox's Bazar PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-natore-pbs-1",
+  "en": "Where is the Natore PBS-1 website?",
+  "bn": "Natore PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-dhaka-pbs-1",
+  "en": "Where is the Dhaka PBS-1 website?",
+  "bn": "Dhaka PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-natore-pbs-2",
+  "en": "Where is the Natore PBS-2 website?",
+  "bn": "Natore PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-dhaka-pbs-2",
+  "en": "Where is the Dhaka PBS-2 website?",
+  "bn": "Dhaka PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-netrokona-pbs",
+  "en": "Where is the Netrokona PBS website?",
+  "bn": "Netrokona PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-dhaka-pbs-3",
+  "en": "Where is the Dhaka PBS-3 website?",
+  "bn": "Dhaka PBS-3 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-nilphamari-pbs",
+  "en": "Where is the Nilphamari PBS website?",
+  "bn": "Nilphamari PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-dhaka-pbs-4",
+  "en": "Where is the Dhaka PBS-4 website?",
+  "bn": "Dhaka PBS-4 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-noakhali-pbs",
+  "en": "Where is the Noakhali PBS website?",
+  "bn": "Noakhali PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-dinajpur-pbs-1",
+  "en": "Where is the Dinajpur PBS-1 website?",
+  "bn": "Dinajpur PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-pabna-pbs-1",
+  "en": "Where is the Pabna PBS-1 website?",
+  "bn": "Pabna PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-dinajpur-pbs-2",
+  "en": "Where is the Dinajpur PBS-2 website?",
+  "bn": "Dinajpur PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-pabna-pbs-2",
+  "en": "Where is the Pabna PBS-2 website?",
+  "bn": "Pabna PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-faridpur-pbs",
+  "en": "Where is the Faridpur PBS website?",
+  "bn": "Faridpur PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-patuakhali-pbs",
+  "en": "Where is the Patuakhali PBS website?",
+  "bn": "Patuakhali PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-feni-pbs",
+  "en": "Where is the Feni PBS website?",
+  "bn": "Feni PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-pirojpur-pbs",
+  "en": "Where is the Pirojpur PBS website?",
+  "bn": "Pirojpur PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-gaibandha-pbs",
+  "en": "Where is the Gaibandha PBS website?",
+  "bn": "Gaibandha PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-rajbari-pbs",
+  "en": "Where is the Rajbari PBS website?",
+  "bn": "Rajbari PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-gazipur-pbs-1",
+  "en": "Where is the Gazipur PBS-1 website?",
+  "bn": "Gazipur PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-rajshahi-pbs",
+  "en": "Where is the Rajshahi PBS website?",
+  "bn": "Rajshahi PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-gazipur-pbs-2",
+  "en": "Where is the Gazipur PBS-2 website?",
+  "bn": "Gazipur PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-rangpur-pbs-1",
+  "en": "Where is the Rangpur PBS-1 website?",
+  "bn": "Rangpur PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-gopalgonj-pbs",
+  "en": "Where is the Gopalgonj PBS website?",
+  "bn": "Gopalgonj PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-rangpur-pbs-2",
+  "en": "Where is the Rangpur PBS-2 website?",
+  "bn": "Rangpur PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-hobigonj-pbs",
+  "en": "Where is the Hobigonj PBS website?",
+  "bn": "Hobigonj PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-satkhira-pbs",
+  "en": "Where is the Satkhira PBS website?",
+  "bn": "Satkhira PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-jamalpur-pbs",
+  "en": "Where is the Jamalpur PBS website?",
+  "bn": "Jamalpur PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-shariatpur-pbs",
+  "en": "Where is the Shariatpur PBS website?",
+  "bn": "Shariatpur PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-jessore-pbs-1",
+  "en": "Where is the Jessore PBS-1 website?",
+  "bn": "Jessore PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-sherpur-pbs",
+  "en": "Where is the Sherpur PBS website?",
+  "bn": "Sherpur PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-jessore-pbs-2",
+  "en": "Where is the Jessore PBS-2 website?",
+  "bn": "Jessore PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-sirajgonj-pbs-1",
+  "en": "Where is the Sirajgonj PBS-1 website?",
+  "bn": "Sirajgonj PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-jhalakati-pbs",
+  "en": "Where is the Jhalakati PBS website?",
+  "bn": "Jhalakati PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-sirajgonj-pbs-2",
+  "en": "Where is the Sirajgonj PBS-2 website?",
+  "bn": "Sirajgonj PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-jhenaidah-pbs",
+  "en": "Where is the Jhenaidah PBS website?",
+  "bn": "Jhenaidah PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-sunamgonj-pbs",
+  "en": "Where is the Sunamgonj PBS website?",
+  "bn": "Sunamgonj PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-joypurhat-pbs",
+  "en": "Where is the Joypurhat PBS website?",
+  "bn": "Joypurhat PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-sylhet-pbs-1",
+  "en": "Where is the Sylhet PBS-1 website?",
+  "bn": "Sylhet PBS-1 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-khulna-pbs",
+  "en": "Where is the Khulna PBS website?",
+  "bn": "Khulna PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-sylhet-pbs-2",
+  "en": "Where is the Sylhet PBS-2 website?",
+  "bn": "Sylhet PBS-2 এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-kishoreganj-pbs",
+  "en": "Where is the Kishoreganj PBS website?",
+  "bn": "Kishoreganj PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-tangail-pbs",
+  "en": "Where is the Tangail PBS website?",
+  "bn": "Tangail PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-kur-lalmoni-pbs",
+  "en": "Where is the Kur-Lalmoni PBS website?",
+  "bn": "Kur-Lalmoni PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "pbs-thakurgaon-pbs",
+  "en": "Where is the Thakurgaon PBS website?",
+  "bn": "Thakurgaon PBS এর ওয়েবসাইট কোনটি?"
+ },
+ {
+  "id": "village",
+  "en": "Do rural and city households pay different electricity rates?",
+  "bn": "গ্রাম ও শহরে কি একই দর?"
+ },
+ {
+  "id": "homna150",
+  "en": "Who supplies Homna Cumilla?",
+  "bn": "হোমনা কুমিল্লায় কোন পল্লী বিদ্যুৎ?"
+ },
+ {
+  "id": "jump",
+  "en": "Why the jump from 50 to 51 units?",
+  "bn": "৫০ থেকে ৫১ ইউনিট হলে বিল এত বাড়ল কেন?"
+ },
+ {
+  "id": "second",
+  "en": "What changes at 76 units?",
+  "bn": "৭৬ ইউনিটে কী বদলায়?"
+ },
+ {
+  "id": "shop",
+  "en": "Can a shop use residential rates?",
+  "bn": "দোকানে আবাসিক হিসাব ব্যবহার করা যাবে?"
+ },
+ {
+  "id": "pump",
+  "en": "How do I calculate irrigation pump energy?",
+  "bn": "সেচ পাম্পের বিল কীভাবে হিসাব করব?"
+ },
+ {
+  "id": "tenant",
+  "en": "How to compare my landlord’s flat rate?",
+  "bn": "বাড়িওয়ালার ফ্ল্যাট রেট মিলাব কীভাবে?"
+ },
+ {
+  "id": "demand",
+  "en": "What is demand charge?",
+  "bn": "ডিমান্ড চার্জ কী?"
+ },
+ {
+  "id": "vat",
+  "en": "What is my VAT base?",
+  "bn": "ভ্যাট কিসের ওপর?"
+ },
+ {
+  "id": "high",
+  "en": "Why is my bill too high?",
+  "bn": "বিল বেশি কেন?"
+ },
+ {
+  "id": "zero",
+  "en": "Do zero units mean zero cost?",
+  "bn": "শূন্য ইউনিটে কি বিল নেই?"
+ },
+ {
+  "id": "peak",
+  "en": "When is peak time?",
+  "bn": "পিক সময় কখন?"
+ },
+ {
+  "id": "less",
+  "en": "Why does my recharge show less money?",
+  "bn": "রিচার্জ করেছি মিটারে কম টাকা কেন?"
+ },
+ {
+  "id": "twice",
+  "en": "Does a second recharge repeat demand?",
+  "bn": "এক মাসে দুইবার রিচার্জ করলে কি দুইবার ডিমান্ড কাটবে?"
+ },
+ {
+  "id": "code",
+  "en": "What is the prepaid meter balance code?",
+  "bn": "ব্যালেন্স কোড কী?"
+ },
+ {
+  "id": "lost",
+  "en": "Lost token or receipt?",
+  "bn": "টোকেন হারিয়েছি কী করব?"
+ },
+ {
+  "id": "invalid",
+  "en": "Why was my token rejected?",
+  "bn": "টোকেন নিচ্ছে না কেন?"
+ },
+ {
+  "id": "refund",
+  "en": "I paid the wrong account. Refund?",
+  "bn": "ভুল নম্বরে টাকা দিয়েছি কী করব?"
+ },
+ {
+  "id": "delay",
+  "en": "Recharge delayed after payment?",
+  "bn": "টাকা কেটেছে রিচার্জ হয়নি?"
+ },
+ {
+  "id": "emergency",
+  "en": "How much emergency credit?",
+  "bn": "ইমার্জেন্সি কত?"
+ },
+ {
+  "id": "friendly",
+  "en": "What are friendly hours?",
+  "bn": "ফ্রেন্ডলি আওয়ার কখন?"
+ },
+ {
+  "id": "rebate",
+  "en": "How does the prepaid rebate work?",
+  "bn": "রেয়াত কীভাবে হয়?"
+ },
+ {
+  "id": "outage",
+  "en": "No electricity. Who do I call?",
+  "bn": "বিদ্যুৎ নেই অভিযোগের নম্বর কত?"
+ },
+ {
+  "id": "schedule",
+  "en": "Give me today’s outage schedule",
+  "bn": "আজ লোডশেডিং কখন?"
+ },
+ {
+  "id": "voltage",
+  "en": "Low voltage every evening?",
+  "bn": "ভোল্টেজ কম কেন?"
+ },
+ {
+  "id": "escalate",
+  "en": "Unresolved complaint escalation?",
+  "bn": "অভিযোগের সমাধান হয়নি?"
+ },
+ {
+  "id": "danger",
+  "en": "A wire has fallen outside my house",
+  "bn": "তার ছিঁড়ে পড়েছে কী করব?"
+ },
+ {
+  "id": "kw",
+  "en": "What is a kilowatt?",
+  "bn": "কিলোওয়াট কী?"
+ },
+ {
+  "id": "kwh",
+  "en": "What is one electricity unit?",
+  "bn": "এক ইউনিট কী?"
+ },
+ {
+  "id": "meter",
+  "en": "Calculate meter reading difference",
+  "bn": "মিটার রিডিং কীভাবে হিসাব করব?"
+ },
+ {
+  "id": "reverse",
+  "en": "Current reading is lower after replacement",
+  "bn": "মিটার বদলে রিডিং কম কেন?"
+ },
+ {
+  "id": "solar",
+  "en": "How to apply for net metering?",
+  "bn": "নেট মিটারিং আবেদন কীভাবে?"
+ },
+ {
+  "id": "export",
+  "en": "Can exported solar be counted twice?",
+  "bn": "সৌর বিদ্যুৎ রপ্তানি কীভাবে ধরব?"
+ },
+ {
+  "id": "grid",
+  "en": "Who runs transmission?",
+  "bn": "সঞ্চালন কার কাজ?"
+ },
+ {
+  "id": "capacity",
+  "en": "MW versus MWh?",
+  "bn": "মেগাওয়াট ও মেগাওয়াট ঘণ্টা কী?"
+ },
+ {
+  "id": "fan",
+  "en": "How to estimate fan consumption?",
+  "bn": "পাখা কত ইউনিট খায়?"
+ },
+ {
+  "id": "led",
+  "en": "How to estimate LED consumption?",
+  "bn": "বাতি কত ইউনিট খায়?"
+ },
+ {
+  "id": "ac",
+  "en": "How to estimate AC consumption?",
+  "bn": "এসি কত ইউনিট খায়?"
+ },
+ {
+  "id": "fridge",
+  "en": "How to estimate fridge consumption?",
+  "bn": "ফ্রিজ কত ইউনিট খায়?"
+ },
+ {
+  "id": "water",
+  "en": "How to estimate water pump consumption?",
+  "bn": "পানির পাম্প কত ইউনিট খায়?"
+ },
+ {
+  "id": "rice",
+  "en": "How to estimate rice cooker consumption?",
+  "bn": "রাইস কুকার কত ইউনিট খায়?"
+ },
+ {
+  "id": "oven",
+  "en": "How to estimate oven consumption?",
+  "bn": "ওভেন কত ইউনিট খায়?"
+ },
+ {
+  "id": "washer",
+  "en": "How to estimate washing machine consumption?",
+  "bn": "ওয়াশিং মেশিন কত ইউনিট খায়?"
+ },
+ {
+  "id": "heater",
+  "en": "How to estimate heater consumption?",
+  "bn": "হিটার কত ইউনিট খায়?"
+ },
+ {
+  "id": "pc",
+  "en": "How to estimate computer consumption?",
+  "bn": "কম্পিউটার কত ইউনিট খায়?"
+ },
+ {
+  "id": "router",
+  "en": "How to estimate router consumption?",
+  "bn": "রাউটার কত ইউনিট খায়?"
+ },
+ {
+  "id": "ips",
+  "en": "How to estimate IPS consumption?",
+  "bn": "আইপিএস কত ইউনিট খায়?"
+ },
+ {
+  "id": "standby",
+  "en": "How to estimate standby consumption?",
+  "bn": "স্ট্যান্ডবাই কত ইউনিট খায়?"
+ },
+ {
+  "id": "common",
+  "en": "How to estimate common lighting consumption?",
+  "bn": "সিঁড়ির আলো কত ইউনিট খায়?"
+ },
+ {
+  "id": "house",
+  "en": "New residential connection documents?",
+  "bn": "আবাসিক সংযোগে কী লাগবে?"
+ },
+ {
+  "id": "farm",
+  "en": "New irrigation connection documents?",
+  "bn": "সেচ সংযোগে কী লাগবে?"
+ },
+ {
+  "id": "business",
+  "en": "New commercial connection documents?",
+  "bn": "বাণিজ্যিক সংযোগে কী লাগবে?"
+ },
+ {
+  "id": "industry",
+  "en": "New small industry connection documents?",
+  "bn": "ক্ষুদ্র শিল্প সংযোগে কী লাগবে?"
+ },
+ {
+  "id": "temporary",
+  "en": "New temporary connection documents?",
+  "bn": "অস্থায়ী সংযোগে কী লাগবে?"
+ }
+]

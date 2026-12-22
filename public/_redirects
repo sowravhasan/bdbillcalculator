@@ -1,0 +1,11 @@
+/bpdb-calculator /?provider=BPDB 301
+/desco-calculator /?provider=DESCO 301
+/dpdc-calculator /?provider=DPDC 301
+/wzpdcl-calculator /?provider=WZPDCL 301
+/bangladesh-electricity-rates-2025 /bangladesh-electricity-rates-2026 301
+/appliance-power-consumption-bangladesh /?mode=appliances 301
+/energy-saving-tips-bangladesh /energy-tips 301
+/privacy-policy /privacy 301
+/terms-of-service /terms 301
+/articles/* /blog/:splat 301
+/posts/* /blog/:splat 301

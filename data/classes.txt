@@ -1,0 +1,23 @@
+﻿LT-A|Household|আবাসিক|42
+LT-B|Irrigation and farm pumps|সেচ ও কৃষি পাম্প|42 604
+LT-C1|Small industry|ক্ষুদ্র শিল্প|48 1273 1145 1527
+LT-C2|Construction|নির্মাণ|120 1809
+LT-D1|Education, religious, charitable institutions and hospitals|শিক্ষা, ধর্মীয় ও দাতব্য প্রতিষ্ঠান এবং হাসপাতাল|60 905
+LT-D2|Street lighting and water pumps|রাস্তার আলো ও পানির পাম্প|90 1146
+LT-D3|EV and battery charging|ইভি ও ব্যাটারি চার্জিং|90 1136 1022 909 1420
+LT-E|Commercial and office|বাণিজ্যিক ও অফিস|90 1536 1382 1843
+LT-T|Temporary supply|অস্থায়ী সংযোগ|120 2381
+MT-1|Residential|আবাসিক|90 1250 1125 1562
+MT-2|Shops and offices|দোকান ও অফিস|90 1393 1254 1741
+MT-3|Industry|শিল্প|90 1285 1156 1606
+MT-4|Construction|নির্মাণ|120 1716 1544 2145
+MT-5|General, special campus rules|সাধারণ, বিশেষ ক্যাম্পাস বিধি|90 1258 1132 1572
+MT-6|Temporary|অস্থায়ী|120 2256
+MT-7|EV and battery charging|ইভি ও ব্যাটারি চার্জিং|90 1131 1018 905 1414
+MT-8|Irrigation|সেচ|90 738 664 923
+HT-1|General|সাধারণ|90 1254 1128 1567
+HT-2|Office|অফিস|90 1364 1228 1705
+HT-3|Industry|শিল্প|90 1275 1147 1593
+HT-4|Construction|নির্মাণ|90 1596 1436 1995
+EHT-1|General 20–140 MW|সাধারণ ২০–১৪০ মেগাওয়াট|90 1266 1139 1582
+EHT-2|General over 140 MW|সাধারণ ১৪০ মেগাওয়াটের বেশি|90 1261 1135 1576

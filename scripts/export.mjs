@@ -1,0 +1,86 @@
+import sharp from "sharp";
+import fs from "node:fs";
+import { parseHTML } from "linkedom";
+const d = "out/",
+  base = "https://bdbillcalculator.netlify.app";
+const files = fs
+  .readdirSync(d, { recursive: true })
+  .filter(
+    (p) =>
+      p.endsWith(".html") && !/^(404|google.*|_not-found|500)\.html$/.test(p),
+  );
+fs.mkdirSync("out/share/services", { recursive: true });
+let urls = "",
+  items = "",
+  rules = fs
+    .readFileSync("public/_redirects", "utf8")
+    .replace("/?mode=appliances", "/appliance-calculator");
+for (const file of files) {
+  const { document } = parseHTML(fs.readFileSync(d + file, "utf8")),
+    url = document.querySelector("link[rel=canonical]").href;
+  if (!url?.startsWith(base)) throw Error(file);
+  const path = url.slice(base.length);
+  if (path !== "/" && !path.startsWith("/blog/")) {
+    const words = document.querySelector("h1").textContent.split(" "),
+      lines = [""];
+    for (const word of words) {
+      if (lines.at(-1).length + word.length > 25) lines.push("");
+      lines[lines.length - 1] += " " + word;
+    }
+    const text = lines
+      .map(
+        (line, i) =>
+          '<text x="72" y="' +
+          (285 + 90 * i) +
+          '" fill="white" font-size="66" font-family="Arial, Nirmala UI" font-weight="bold">' +
+          line.replaceAll("&", "&amp;") +
+          "</text>",
+      )
+      .join("");
+    const svg =
+      '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#102b50"/><circle cx="1140" cy="600" r="290" fill="#164490"/><text x="90" y="122" font-size="42" font-family="Arial" font-weight="bold" fill="#a6ffbc">BD Bill Calculator</text>' +
+      text +
+      "</svg>";
+    await sharp(Buffer.from(svg))
+      .jpeg()
+      .toFile("out/share" + path + ".jpg");
+  }
+
+  urls += "<url><loc>" + url + "</loc></url>\n";
+  rules += "\n" + (path === "/" ? "/index" : path) + ".html " + path + " 301!";
+  if (path.startsWith("/blog/"))
+    items +=
+      "<item><title><![CDATA[" +
+      document.querySelector("h1").textContent +
+      "]]></title><link>" +
+      url +
+      "</link><guid>" +
+      url +
+      "</guid><description><![CDATA[" +
+      document.querySelector("meta[name=description]").content +
+      "]]></description></item>";
+}
+fs.writeFileSync(
+  d + "sitemap.xml",
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+    urls +
+    "</urlset>",
+);
+fs.writeFileSync(
+  d + "feed.xml",
+  '<rss version="2.0"><channel><title>BD Bill Calculator</title><link>' +
+    base +
+    "/blog</link><description>Household electricity in Bangladesh</description>" +
+    items +
+    "</channel></rss>",
+);
+const variants = rules
+  .split(/\r?\n/)
+  .filter((l) => l.endsWith(" 301") && !l.includes("*"))
+  .map((l) => l.replace(" ", ".html "))
+  .join("\n");
+fs.writeFileSync(
+  d + "_redirects",
+  variants + "\n" + rules + "\n/index / 301!\n/Ads.txt /ads.txt 301\n",
+);
+console.log(files.length, "canonical pages");

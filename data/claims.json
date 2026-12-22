@@ -1,0 +1,2902 @@
+[
+ {
+  "id": "LT-A",
+  "topic": "classes",
+  "text_en": "Household. Apply lifeline or regular bands, never both. · ৳42/kW/month. Check special terms.",
+  "text_bn": "আবাসিক। লাইফলাইন অথবা সাধারণ ধাপ। · ৳42/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p1 LT-A, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "LT-B",
+  "topic": "classes",
+  "text_en": "Irrigation and farm pumps. Flat, then off, optional super-off and peak where listed. ৳6.04 · ৳42/kW/month. Check special terms.",
+  "text_bn": "সেচ ও কৃষি পাম্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳6.04 · ৳42/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p1 LT-B, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "LT-C1",
+  "topic": "classes",
+  "text_en": "Small industry. Flat, then off, optional super-off and peak where listed. ৳12.73 / ৳11.45 / ৳15.27 · ৳48/kW/month. Check special terms.",
+  "text_bn": "ক্ষুদ্র শিল্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.73 / ৳11.45 / ৳15.27 · ৳48/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p1 LT-C1, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "LT-C2",
+  "topic": "classes",
+  "text_en": "Construction. Flat, then off, optional super-off and peak where listed. ৳18.09 · ৳120/kW/month. Check special terms.",
+  "text_bn": "নির্মাণ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳18.09 · ৳120/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p1 LT-C2, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "LT-D1",
+  "topic": "classes",
+  "text_en": "Education, religious, charitable institutions and hospitals. Flat, then off, optional super-off and peak where listed. ৳9.05 · ৳60/kW/month. Check special terms.",
+  "text_bn": "শিক্ষা, ধর্মীয় ও দাতব্য প্রতিষ্ঠান এবং হাসপাতাল। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳9.05 · ৳60/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p1 LT-D1, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "LT-D2",
+  "topic": "classes",
+  "text_en": "Street lighting and water pumps. Flat, then off, optional super-off and peak where listed. ৳11.46 · ৳90/kW/month. Check special terms.",
+  "text_bn": "রাস্তার আলো ও পানির পাম্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳11.46 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p1 LT-D2, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "LT-D3",
+  "topic": "classes",
+  "text_en": "EV and battery charging. Flat, then off, optional super-off and peak where listed. ৳11.36 / ৳10.22 / ৳9.09 / ৳14.20 · ৳90/kW/month. Check special terms.",
+  "text_bn": "ইভি ও ব্যাটারি চার্জিং। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳11.36 / ৳10.22 / ৳9.09 / ৳14.20 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p1 LT-D3, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "LT-E",
+  "topic": "classes",
+  "text_en": "Commercial and office. Flat, then off, optional super-off and peak where listed. ৳15.36 / ৳13.82 / ৳18.43 · ৳90/kW/month. Check special terms.",
+  "text_bn": "বাণিজ্যিক ও অফিস। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳15.36 / ৳13.82 / ৳18.43 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p2 LT-E, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "LT-T",
+  "topic": "classes",
+  "text_en": "Temporary supply. Flat, then off, optional super-off and peak where listed. ৳23.81 · ৳120/kW/month. Check special terms.",
+  "text_bn": "অস্থায়ী সংযোগ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳23.81 · ৳120/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p2 LT-T, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "MT-1",
+  "topic": "classes",
+  "text_en": "Residential. Flat, then off, optional super-off and peak where listed. ৳12.50 / ৳11.25 / ৳15.62 · ৳90/kW/month. Check special terms.",
+  "text_bn": "আবাসিক। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.50 / ৳11.25 / ৳15.62 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p2 MT-1, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "MT-2",
+  "topic": "classes",
+  "text_en": "Shops and offices. Flat, then off, optional super-off and peak where listed. ৳13.93 / ৳12.54 / ৳17.41 · ৳90/kW/month. Check special terms.",
+  "text_bn": "দোকান ও অফিস। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳13.93 / ৳12.54 / ৳17.41 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p2 MT-2, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "MT-3",
+  "topic": "classes",
+  "text_en": "Industry. Flat, then off, optional super-off and peak where listed. ৳12.85 / ৳11.56 / ৳16.06 · ৳90/kW/month. Check special terms.",
+  "text_bn": "শিল্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.85 / ৳11.56 / ৳16.06 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p2 MT-3, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "MT-4",
+  "topic": "classes",
+  "text_en": "Construction. Flat, then off, optional super-off and peak where listed. ৳17.16 / ৳15.44 / ৳21.45 · ৳120/kW/month. Check special terms.",
+  "text_bn": "নির্মাণ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳17.16 / ৳15.44 / ৳21.45 · ৳120/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p2 MT-4, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "MT-5",
+  "topic": "classes",
+  "text_en": "General, special campus rules. Flat, then off, optional super-off and peak where listed. ৳12.58 / ৳11.32 / ৳15.72 · ৳90/kW/month. Check special terms.",
+  "text_bn": "সাধারণ, বিশেষ ক্যাম্পাস বিধি। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.58 / ৳11.32 / ৳15.72 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p2 MT-5, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "MT-6",
+  "topic": "classes",
+  "text_en": "Temporary. Flat, then off, optional super-off and peak where listed. ৳22.56 · ৳120/kW/month. Check special terms.",
+  "text_bn": "অস্থায়ী। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳22.56 · ৳120/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p2 MT-6, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "MT-7",
+  "topic": "classes",
+  "text_en": "EV and battery charging. Flat, then off, optional super-off and peak where listed. ৳11.31 / ৳10.18 / ৳9.05 / ৳14.14 · ৳90/kW/month. Check special terms.",
+  "text_bn": "ইভি ও ব্যাটারি চার্জিং। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳11.31 / ৳10.18 / ৳9.05 / ৳14.14 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p3 MT-7, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "MT-8",
+  "topic": "classes",
+  "text_en": "Irrigation. Flat, then off, optional super-off and peak where listed. ৳7.38 / ৳6.64 / ৳9.23 · ৳90/kW/month. Check special terms.",
+  "text_bn": "সেচ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳7.38 / ৳6.64 / ৳9.23 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p3 MT-8, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "HT-1",
+  "topic": "classes",
+  "text_en": "General. Flat, then off, optional super-off and peak where listed. ৳12.54 / ৳11.28 / ৳15.67 · ৳90/kW/month. Check special terms.",
+  "text_bn": "সাধারণ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.54 / ৳11.28 / ৳15.67 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p3 HT-1, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "HT-2",
+  "topic": "classes",
+  "text_en": "Office. Flat, then off, optional super-off and peak where listed. ৳13.64 / ৳12.28 / ৳17.05 · ৳90/kW/month. Check special terms.",
+  "text_bn": "অফিস। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳13.64 / ৳12.28 / ৳17.05 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p3 HT-2, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "HT-3",
+  "topic": "classes",
+  "text_en": "Industry. Flat, then off, optional super-off and peak where listed. ৳12.75 / ৳11.47 / ৳15.93 · ৳90/kW/month. Check special terms.",
+  "text_bn": "শিল্প। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.75 / ৳11.47 / ৳15.93 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p3 HT-3, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "HT-4",
+  "topic": "classes",
+  "text_en": "Construction. Flat, then off, optional super-off and peak where listed. ৳15.96 / ৳14.36 / ৳19.95 · ৳90/kW/month. Check special terms.",
+  "text_bn": "নির্মাণ। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳15.96 / ৳14.36 / ৳19.95 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p3 HT-4, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "EHT-1",
+  "topic": "classes",
+  "text_en": "General 20–140 MW. Flat, then off, optional super-off and peak where listed. ৳12.66 / ৳11.39 / ৳15.82 · ৳90/kW/month. Check special terms.",
+  "text_bn": "সাধারণ ২০–১৪০ মেগাওয়াট। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.66 / ৳11.39 / ৳15.82 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p3 EHT-1, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "EHT-2",
+  "topic": "classes",
+  "text_en": "General over 140 MW. Flat, then off, optional super-off and peak where listed. ৳12.61 / ৳11.35 / ৳15.76 · ৳90/kW/month. Check special terms.",
+  "text_bn": "সাধারণ ১৪০ মেগাওয়াটের বেশি। ফ্ল্যাট, এরপর প্রযোজ্য অফ, সুপার অফ ও পিক। ৳12.61 / ৳11.35 / ৳15.76 · ৳90/কিলোওয়াট/মাস। বিশেষ শর্ত দেখুন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p3 EHT-2, p4 notes 2–7 and correction",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-bagerhat-pbs",
+  "topic": "local",
+  "text_en": "Use the Bagerhat PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Bagerhat PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Bagerhat PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-kushtia-pbs",
+  "topic": "local",
+  "text_en": "Use the Kushtia PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Kushtia PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Kushtia PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-barisal-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Barisal PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Barisal PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Barisal PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-laximipur-pbs",
+  "topic": "local",
+  "text_en": "Use the Laximipur PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Laximipur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Laximipur PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-barisal-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Barisal PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Barisal PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Barisal PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-madaripur-pbs",
+  "topic": "local",
+  "text_en": "Use the Madaripur PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Madaripur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Madaripur PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-bhola-pbs",
+  "topic": "local",
+  "text_en": "Use the Bhola PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Bhola PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Bhola PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-magura-pbs",
+  "topic": "local",
+  "text_en": "Use the Magura PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Magura PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Magura PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-bogra-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Bogra PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Bogra PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Bogra PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-manikgonj-pbs",
+  "topic": "local",
+  "text_en": "Use the Manikgonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Manikgonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Manikgonj PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-bogra-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Bogra PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Bogra PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Bogra PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-meherpur-pbs",
+  "topic": "local",
+  "text_en": "Use the Meherpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Meherpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Meherpur PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-brahman-baria-pbs",
+  "topic": "local",
+  "text_en": "Use the Brahman Baria PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Brahman Baria PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Brahman Baria PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-moulvibazar-pbs",
+  "topic": "local",
+  "text_en": "Use the Moulvibazar PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Moulvibazar PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Moulvibazar PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-chandpur-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Chandpur PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Chandpur PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Chandpur PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-munshigonj-pbs",
+  "topic": "local",
+  "text_en": "Use the Munshigonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Munshigonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Munshigonj PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-chandpur-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Chandpur PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Chandpur PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Chandpur PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-mymensingh-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Mymensingh PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Mymensingh PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Mymensingh PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-chapainawabgonj-pbs",
+  "topic": "local",
+  "text_en": "Use the ChapaiNawabgonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় ChapaiNawabgonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "ChapaiNawabgonj PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-mymensingh-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Mymensingh PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Mymensingh PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Mymensingh PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-chittagong-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Chittagong PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Chittagong PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Chittagong PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-mymensingh-pbs-3",
+  "topic": "local",
+  "text_en": "Use the Mymensingh PBS-3 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Mymensingh PBS-3 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Mymensingh PBS-3",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-chittagong-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Chittagong PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Chittagong PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Chittagong PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-naogaon-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Naogaon PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Naogaon PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Naogaon PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-chittagong-pbs-3",
+  "topic": "local",
+  "text_en": "Use the Chittagong PBS-3 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Chittagong PBS-3 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Chittagong PBS-3",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-naogaon-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Naogaon PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Naogaon PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Naogaon PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-comilla-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Comilla PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Comilla PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Comilla PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-narayangonj-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Narayangonj PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Narayangonj PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Narayangonj PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-comilla-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Comilla PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Comilla PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Comilla PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-narayangonj-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Narayangonj PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Narayangonj PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Narayangonj PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-comilla-pbs-3",
+  "topic": "local",
+  "text_en": "Use the Comilla PBS-3 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Comilla PBS-3 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Comilla PBS-3",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-narsingdi-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Narsingdi PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Narsingdi PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Narsingdi PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-comilla-pbs-4",
+  "topic": "local",
+  "text_en": "Use the Comilla PBS-4 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Comilla PBS-4 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Comilla PBS-4",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-narsingdi-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Narsingdi PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Narsingdi PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Narsingdi PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-cox-s-bazar-pbs",
+  "topic": "local",
+  "text_en": "Use the Cox's Bazar PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Cox's Bazar PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Cox's Bazar PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-natore-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Natore PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Natore PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Natore PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-dhaka-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Dhaka PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Dhaka PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Dhaka PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-natore-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Natore PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Natore PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Natore PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-dhaka-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Dhaka PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Dhaka PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Dhaka PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-netrokona-pbs",
+  "topic": "local",
+  "text_en": "Use the Netrokona PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Netrokona PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Netrokona PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-dhaka-pbs-3",
+  "topic": "local",
+  "text_en": "Use the Dhaka PBS-3 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Dhaka PBS-3 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Dhaka PBS-3",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-nilphamari-pbs",
+  "topic": "local",
+  "text_en": "Use the Nilphamari PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Nilphamari PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Nilphamari PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-dhaka-pbs-4",
+  "topic": "local",
+  "text_en": "Use the Dhaka PBS-4 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Dhaka PBS-4 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Dhaka PBS-4",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-noakhali-pbs",
+  "topic": "local",
+  "text_en": "Use the Noakhali PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Noakhali PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Noakhali PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-dinajpur-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Dinajpur PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Dinajpur PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Dinajpur PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-pabna-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Pabna PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Pabna PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Pabna PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-dinajpur-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Dinajpur PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Dinajpur PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Dinajpur PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-pabna-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Pabna PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Pabna PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Pabna PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-faridpur-pbs",
+  "topic": "local",
+  "text_en": "Use the Faridpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Faridpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Faridpur PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-patuakhali-pbs",
+  "topic": "local",
+  "text_en": "Use the Patuakhali PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Patuakhali PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Patuakhali PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-feni-pbs",
+  "topic": "local",
+  "text_en": "Use the Feni PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Feni PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Feni PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-pirojpur-pbs",
+  "topic": "local",
+  "text_en": "Use the Pirojpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Pirojpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Pirojpur PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-gaibandha-pbs",
+  "topic": "local",
+  "text_en": "Use the Gaibandha PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Gaibandha PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Gaibandha PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-rajbari-pbs",
+  "topic": "local",
+  "text_en": "Use the Rajbari PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Rajbari PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Rajbari PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-gazipur-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Gazipur PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Gazipur PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Gazipur PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-rajshahi-pbs",
+  "topic": "local",
+  "text_en": "Use the Rajshahi PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Rajshahi PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Rajshahi PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-gazipur-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Gazipur PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Gazipur PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Gazipur PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-rangpur-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Rangpur PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Rangpur PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Rangpur PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-gopalgonj-pbs",
+  "topic": "local",
+  "text_en": "Use the Gopalgonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Gopalgonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Gopalgonj PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-rangpur-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Rangpur PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Rangpur PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Rangpur PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-hobigonj-pbs",
+  "topic": "local",
+  "text_en": "Use the Hobigonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Hobigonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Hobigonj PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-satkhira-pbs",
+  "topic": "local",
+  "text_en": "Use the Satkhira PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Satkhira PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Satkhira PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-jamalpur-pbs",
+  "topic": "local",
+  "text_en": "Use the Jamalpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Jamalpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Jamalpur PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-shariatpur-pbs",
+  "topic": "local",
+  "text_en": "Use the Shariatpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Shariatpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Shariatpur PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-jessore-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Jessore PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Jessore PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Jessore PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-sherpur-pbs",
+  "topic": "local",
+  "text_en": "Use the Sherpur PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Sherpur PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Sherpur PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-jessore-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Jessore PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Jessore PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Jessore PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-sirajgonj-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Sirajgonj PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Sirajgonj PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Sirajgonj PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-jhalakati-pbs",
+  "topic": "local",
+  "text_en": "Use the Jhalakati PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Jhalakati PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Jhalakati PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-sirajgonj-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Sirajgonj PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Sirajgonj PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Sirajgonj PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-jhenaidah-pbs",
+  "topic": "local",
+  "text_en": "Use the Jhenaidah PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Jhenaidah PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Jhenaidah PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-sunamgonj-pbs",
+  "topic": "local",
+  "text_en": "Use the Sunamgonj PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Sunamgonj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Sunamgonj PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-joypurhat-pbs",
+  "topic": "local",
+  "text_en": "Use the Joypurhat PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Joypurhat PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Joypurhat PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-sylhet-pbs-1",
+  "topic": "local",
+  "text_en": "Use the Sylhet PBS-1 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Sylhet PBS-1 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Sylhet PBS-1",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-khulna-pbs",
+  "topic": "local",
+  "text_en": "Use the Khulna PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Khulna PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Khulna PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-sylhet-pbs-2",
+  "topic": "local",
+  "text_en": "Use the Sylhet PBS-2 entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Sylhet PBS-2 দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Sylhet PBS-2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-kishoreganj-pbs",
+  "topic": "local",
+  "text_en": "Use the Kishoreganj PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Kishoreganj PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Kishoreganj PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-tangail-pbs",
+  "topic": "local",
+  "text_en": "Use the Tangail PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Tangail PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Tangail PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-kur-lalmoni-pbs",
+  "topic": "local",
+  "text_en": "Use the Kur-Lalmoni PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Kur-Lalmoni PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Kur-Lalmoni PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pbs-thakurgaon-pbs",
+  "topic": "local",
+  "text_en": "Use the Thakurgaon PBS entry in the BREB directory. Confirm the full branch number.",
+  "text_bn": "বিআরইবি তালিকায় Thakurgaon PBS দেখুন। সমিতির নম্বর মিলিয়ে নিন।",
+  "scope": [
+   "PBS"
+  ],
+  "source_ids": [
+   "pbs"
+  ],
+  "evidence_locator": "Thakurgaon PBS",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "village",
+  "topic": "billing",
+  "text_en": "With identical LT-A terms the six distributors use the same energy bands. Check class, eligibility, month, rent and load separately.",
+  "text_bn": "একই এলটি-এ শর্তে ছয় সংস্থার ইউনিটের দর একই। মাস, শ্রেণি, ভাড়া ও লোড মিলিয়ে নিন।",
+  "scope": [
+   "class",
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p1 LT-A",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "homna150",
+  "topic": "billing",
+  "text_en": "Cumilla PBS-3 is a historical possibility. Confirm the statement heading before choosing an office.",
+  "text_bn": "পুরোনো তালিকায় কুমিল্লা পবিস-৩ সম্ভাব্য। বিলের শিরোনাম দেখে নিশ্চিত হন।",
+  "scope": [
+   "heading"
+  ],
+  "source_ids": [
+   "homna",
+   "pbs"
+  ],
+  "evidence_locator": "Regional list p102",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "qualified",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "jump",
+  "topic": "billing",
+  "text_en": "At 51 the regular rate replaces lifeline on the whole month. Demand is a separate line.",
+  "text_bn": "৫১ হলে পুরো মাসে সাধারণ প্রথম ধাপ প্রযোজ্য। ডিমান্ড আলাদা।",
+  "scope": [
+   "month",
+   "class"
+  ],
+  "source_ids": [
+   "amend",
+   "order"
+  ],
+  "evidence_locator": "Correction 3–4",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "second",
+  "topic": "billing",
+  "text_en": "Only the portion above 75 enters the next band. Keep the first 75 intact.",
+  "text_bn": "৭৫ এর বেশি অংশ পরের ধাপে যায়। প্রথম ৭৫ আগের দরেই থাকে।",
+  "scope": [
+   "month"
+  ],
+  "source_ids": [
+   "order",
+   "amend"
+  ],
+  "evidence_locator": "p1 LT-A",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "shop",
+  "topic": "billing",
+  "text_en": "Read the contract code. For LT-E use the commercial register prices. Check flat versus timed first.",
+  "text_bn": "চুক্তির কোড দেখুন। এলটি-ই হলে বাণিজ্যিক দর নিন। ফ্ল্যাট না সময়ভিত্তিক মিলিয়ে নিন।",
+  "scope": [
+   "class",
+   "register"
+  ],
+  "source_ids": [
+   "order"
+  ],
+  "evidence_locator": "p2 LT-E",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pump",
+  "topic": "billing",
+  "text_en": "Check LT-B versus MT-8 before multiplying the metered units. Separate demand from energy.",
+  "text_bn": "মিটারের ইউনিটের আগে এলটি-বি না এমটি-৮ দেখুন। ডিমান্ড আলাদা রাখুন।",
+  "scope": [
+   "class"
+  ],
+  "source_ids": [
+   "order"
+  ],
+  "evidence_locator": "pp1,3",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "tenant",
+  "topic": "billing",
+  "text_en": "Align dates, multiply submeter units by the agreed rate, then reconcile all rooms and common use to the main bill. Ask for the allocation in writing.",
+  "text_bn": "একই তারিখে সাবমিটারের ইউনিট চুক্তির দরে গুণ করুন। সব ঘর ও যৌথ ব্যবহার মূল বিলের সঙ্গে মেলান। লিখিত ভাগ চান।",
+  "scope": [
+   "dates",
+   "rate"
+  ],
+  "source_ids": [
+   "order",
+   "measurement"
+  ],
+  "evidence_locator": "p1 LT-A comparison only",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "demand",
+  "topic": "billing",
+  "text_en": "For LT multiply sanctioned kW by the class demand rate per month. Reducing runtime alone leaves that input unchanged.",
+  "text_bn": "এলটিতে অনুমোদিত কিলোওয়াটকে মাসিক ডিমান্ড দর দিয়ে গুণ করুন। সময় কমালে লোড বদলায় না।",
+  "scope": [
+   "load",
+   "class"
+  ],
+  "source_ids": [
+   "order"
+  ],
+  "evidence_locator": "p4 note 2",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "vat",
+  "topic": "billing",
+  "text_en": "Use the printed VAT and rate to check the implied taxable subtotal. The 5% example cannot establish your tax treatment.",
+  "text_bn": "বিলের ভ্যাটকে দশমিক হারে ভাগ করে ভিত্তি দেখুন। ৫% শুধু উদাহরণ।",
+  "scope": [
+   "receipt"
+  ],
+  "source_ids": [
+   "prepaid"
+  ],
+  "evidence_locator": "15 October example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "qualified",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "high",
+  "topic": "billing",
+  "text_en": "Divide units by billing days first. Check actual versus estimated readings, multiplier and old dues before requesting inspection.",
+  "text_bn": "আগে দিনের সংখ্যা দিয়ে ইউনিট ভাগ করুন। রিডিং, গুণক ও বকেয়া দেখে পরিদর্শন চান।",
+  "scope": [
+   "days",
+   "units"
+  ],
+  "source_ids": [
+   "measurement",
+   "power"
+  ],
+  "evidence_locator": "kWh and contact directory",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "zero",
+  "topic": "billing",
+  "text_en": "Zero energy leaves possible monthly demand and rent. A seasonal worker should check fixed lines for every absent month.",
+  "text_bn": "ব্যবহার না হলেও ডিমান্ড ও ভাড়া থাকতে পারে। অনুপস্থিত মাসের লাইন দেখুন।",
+  "scope": [
+   "load"
+  ],
+  "source_ids": [
+   "order",
+   "prepaid"
+  ],
+  "evidence_locator": "p4 note 2",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "qualified",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "peak",
+  "topic": "billing",
+  "text_en": "For applicable timed tariffs peak is 17–23. EV classes split out 05–09 as super off-peak. Flat readings cannot recover the split.",
+  "text_bn": "প্রযোজ্য সময়ভিত্তিক দরে পিক ১৭–২৩। ইভিতে ০৫–০৯ সুপার অফ-পিক। মোট ইউনিট থেকে ভাগ জানা যায় না।",
+  "scope": [
+   "class"
+  ],
+  "source_ids": [
+   "order"
+  ],
+  "evidence_locator": "p4 notes 4–6",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "less",
+  "topic": "prepaid",
+  "text_en": "Compare receipt VAT, first monthly demand and rent, prior debt and rebate. Check the balance before and after separately.",
+  "text_bn": "রসিদে ভ্যাট, মাসের প্রথম ডিমান্ড ও ভাড়া, পুরোনো দেনা ও রেয়াত মিলিয়ে নিন। আগের ও পরের ব্যালেন্স আলাদা দেখুন।",
+  "scope": [
+   "receipt"
+  ],
+  "source_ids": [
+   "prepaid",
+   "order"
+  ],
+  "evidence_locator": "BSS first deposit",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "qualified",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "twice",
+  "topic": "prepaid",
+  "text_en": "The published example takes monthly charges on the first recharge. Check both receipts for earlier unpaid months before reporting a duplicate.",
+  "text_bn": "প্রকাশিত উদাহরণে প্রথম রিচার্জে মাসিক চার্জ কাটে। দুই রসিদে আগের মাসের পাওনা আছে কি না দেখুন।",
+  "scope": [
+   "receipts"
+  ],
+  "source_ids": [
+   "prepaid"
+  ],
+  "evidence_locator": "October example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "qualified",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "code",
+  "topic": "prepaid",
+  "text_en": "Which manufacturer and model are printed outside? No verified matching manual is loaded. Ask your distributor before entering a code.",
+  "text_bn": "বাইরে কোন নির্মাতা ও মডেল লেখা আছে? যাচাই করা ম্যানুয়াল নেই। কোড দেওয়ার আগে সংস্থাকে জিজ্ঞেস করুন।",
+  "scope": [
+   "model"
+  ],
+  "source_ids": [
+   "power"
+  ],
+  "evidence_locator": "Contact directory only",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "lost",
+  "topic": "prepaid",
+  "text_en": "Check the payment history privately and ask the biller to retrieve the transaction. Keep the token secret.",
+  "text_bn": "নিরাপদে লেনদেনের ইতিহাস দেখুন। সেবাদাতাকে রসিদ খুঁজতে বলুন। টোকেন গোপন রাখুন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "power"
+  ],
+  "evidence_locator": "Contact directory",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "invalid",
+  "topic": "prepaid",
+  "text_en": "Confirm the biller, device type and displayed message with support before paying again.",
+  "text_bn": "আবার দেওয়ার আগে সংস্থা, মিটারের ধরন ও বার্তা সহায়তা কেন্দ্রে মিলিয়ে নিন।",
+  "scope": [
+   "model"
+  ],
+  "source_ids": [
+   "power"
+  ],
+  "evidence_locator": "Contact directory",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "refund",
+  "topic": "prepaid",
+  "text_en": "Contact the payment channel and distributor promptly with the receipt via official support. Ask for a case reference. Reversal is unconfirmed.",
+  "text_bn": "রসিদ নিয়ে দ্রুত পেমেন্ট সেবা ও সংস্থার অফিসিয়াল সহায়তায় জানান। অভিযোগ নম্বর নিন। ফেরত নিশ্চিত নয়।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "power"
+  ],
+  "evidence_locator": "Contact directory",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "delay",
+  "topic": "prepaid",
+  "text_en": "Check pending versus completed status and recorded time. Ask support to trace the payment before repeating it.",
+  "text_bn": "সময় ও লেনদেন সম্পন্ন কি না দেখুন। আবার দেওয়ার আগে সহায়তায় খোঁজ নিন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "power"
+  ],
+  "evidence_locator": "Contact directory",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "emergency",
+  "topic": "prepaid",
+  "text_en": "Check the model rules and previous recovery with support. Keep any confirmed recovery separate from this month’s fees.",
+  "text_bn": "মডেলের নিয়ম ও আগের ঋণ সমন্বয় জেনে নিন। মাসিক চার্জ আলাদা রাখুন।",
+  "scope": [
+   "model"
+  ],
+  "source_ids": [
+   "power"
+  ],
+  "evidence_locator": "Contact directory",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "friendly",
+  "topic": "prepaid",
+  "text_en": "Ask the utility whether disconnection is deferred for your meter and when debt is recovered. No universal timetable is verified.",
+  "text_bn": "আপনার মিটারে কখন সংযোগ বিচ্ছিন্ন স্থগিত থাকে ও ঋণ কবে কাটে জেনে নিন। একক সময়সূচি যাচাই হয়নি।",
+  "scope": [
+   "model"
+  ],
+  "source_ids": [
+   "power"
+  ],
+  "evidence_locator": "Contact directory",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "rebate",
+  "topic": "prepaid",
+  "text_en": "The order provides 0.5% of the net bill excluding VAT under applicable rules. Verify the credited base on the receipt.",
+  "text_bn": "আদেশে প্রযোজ্য নিয়মে ভ্যাট বাদে নিট বিলে ০.৫% রেয়াত। রসিদের ভিত্তি দেখুন।",
+  "scope": [
+   "receipt"
+  ],
+  "source_ids": [
+   "order"
+  ],
+  "evidence_locator": "p4 para 4",
+  "valid_from": "2026-06",
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "outage",
+  "topic": "service",
+  "text_en": "Choose the distributor printed on your bill or call central service 16999. Record the time and complaint reference.",
+  "text_bn": "বিলের সংস্থা বাছুন অথবা কেন্দ্রীয় সেবা ১৬৯৯৯ এ কল করুন। সময় ও অভিযোগ নম্বর লিখুন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "power"
+  ],
+  "evidence_locator": "Hotlines",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "schedule",
+  "topic": "service",
+  "text_en": "No live feed here. Match the notice date and feeder with your distributor before relying on a schedule.",
+  "text_bn": "এখানে সরাসরি তথ্য নেই। সংস্থার নোটিশের তারিখ ও ফিডার মিলিয়ে নিন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "power"
+  ],
+  "evidence_locator": "Hotlines",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "voltage",
+  "topic": "service",
+  "text_en": "Report times, duration and affected area. Ask the utility for inspection. Leave testing to qualified staff.",
+  "text_bn": "সময়, স্থায়িত্ব ও এলাকা জানান। সংস্থার পরিদর্শন চান। নিজে পরীক্ষা করবেন না।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "power",
+   "hazard"
+  ],
+  "evidence_locator": "Service and safety",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "escalate",
+  "topic": "service",
+  "text_en": "Follow up with the original reference. Check whether the government grievance portal covers the service.",
+  "text_bn": "আগের অভিযোগ নম্বর দিয়ে খোঁজ নিন। সরকারি অভিযোগ পোর্টালে সেবাটি আছে কি না দেখুন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "grs",
+   "power"
+  ],
+  "evidence_locator": "GRS home",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "danger",
+  "topic": "safety",
+  "text_en": "Stay away. Keep others back. Do not touch equipment, wires, nearby water or anyone in contact. Call 999 from safety now.",
+  "text_bn": "দূরে থাকুন ও অন্যদের দূরে রাখুন। সরঞ্জাম, তার, কাছের পানি বা সংস্পর্শে থাকা কাউকে ছুঁবেন না। নিরাপদ স্থান থেকে এখনই ৯৯৯ এ কল করুন।",
+  "scope": [],
+  "source_ids": [
+   "police",
+   "hazard"
+  ],
+  "evidence_locator": "Emergency list row 2 and CDC",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "kw",
+  "topic": "usage",
+  "text_en": "Power at an instant. Divide watts by 1,000 to obtain kW.",
+  "text_bn": "তাৎক্ষণিক ক্ষমতা। ওয়াটকে ১০০০ দিয়ে ভাগ করুন।",
+  "scope": [],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "Power",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "kwh",
+  "topic": "usage",
+  "text_en": "One kWh equals 1,000 watts running for one hour.",
+  "text_bn": "এক হাজার ওয়াট এক ঘণ্টা চললে এক ইউনিট।",
+  "scope": [],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "Energy",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "meter",
+  "topic": "usage",
+  "text_en": "Subtract previous from current on the same register and multiply by the documented factor.",
+  "text_bn": "একই রেজিস্টারের বর্তমান রিডিং থেকে আগেরটি বিয়োগ করে নির্ধারিত গুণক দিয়ে গুণ করুন।",
+  "scope": [
+   "readings"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "Metering",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "reverse",
+  "topic": "usage",
+  "text_en": "Calculate each meter interval separately from replacement records. Ask for the closing reading if missing.",
+  "text_bn": "বদলের নথিতে দুই মিটারের হিসাব আলাদা করুন। শেষ রিডিং না থাকলে চেয়ে নিন।",
+  "scope": [
+   "readings"
+  ],
+  "source_ids": [
+   "measurement",
+   "power"
+  ],
+  "evidence_locator": "Metering",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "solar",
+  "topic": "usage",
+  "text_en": "Review the portal user guide. An active connection, contact information and signature are listed. Use only the official portal.",
+  "text_bn": "পোর্টালের নির্দেশিকা পড়ুন। সক্রিয় সংযোগ, যোগাযোগের তথ্য ও স্বাক্ষর তালিকাভুক্ত। শুধু সরকারি পোর্টাল ব্যবহার করুন।",
+  "scope": [],
+  "source_ids": [
+   "nemfaq",
+   "nem"
+  ],
+  "evidence_locator": "FAQ 1–2",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "export",
+  "topic": "usage",
+  "text_en": "Keep self-use separate from exports. Check settlement rules and register dates before applying any export credit.",
+  "text_bn": "নিজের ব্যবহার ও রপ্তানি আলাদা রাখুন। ক্রেডিটের আগে বিধি ও তারিখ দেখুন।",
+  "scope": [
+   "register"
+  ],
+  "source_ids": [
+   "nemguide",
+   "nemfaq"
+  ],
+  "evidence_locator": "NEM guideline",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "grid",
+  "topic": "usage",
+  "text_en": "Power Grid handles transmission. For household billing use the distributor named on the bill.",
+  "text_bn": "সঞ্চালনে পাওয়ার গ্রিড। বাসার বিলের জন্য বিতরণ সংস্থায় যান।",
+  "scope": [],
+  "source_ids": [
+   "grid",
+   "power"
+  ],
+  "evidence_locator": "Organization directory",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "capacity",
+  "topic": "usage",
+  "text_en": "MW measures power. MWh measures energy over time. Rated capacity alone cannot tell you delivered energy.",
+  "text_bn": "মেগাওয়াট ক্ষমতা, মেগাওয়াট ঘণ্টা শক্তি। শুধু ক্ষমতায় সরবরাহ জানা যায় না।",
+  "scope": [],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "Power and energy",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "fan",
+  "topic": "usage",
+  "text_en": "For fan, compare hours at each speed. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "পাখা হিসাব করতে প্রতি গতির সময় মেলান। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "led",
+  "topic": "usage",
+  "text_en": "For LED, compare equal light output. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "বাতি হিসাব করতে সমান আলোতে তুলনা করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "ac",
+  "topic": "usage",
+  "text_en": "For AC, use measured input instead of cooling tonnage. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "এসি হিসাব করতে টনের বদলে মাপা ইনপুট নিন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "fridge",
+  "topic": "usage",
+  "text_en": "For fridge, use full-day energy to include cycling. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "ফ্রিজ হিসাব করতে চক্রসহ সারা দিনের ব্যবহার নিন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "water",
+  "topic": "usage",
+  "text_en": "For water pump, sum actual pumping minutes and divide by 60. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "পানির পাম্প হিসাব করতে মিনিট যোগ করে ৬০ দিয়ে ভাগ করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "rice",
+  "topic": "usage",
+  "text_en": "For rice cooker, split cooking and warming. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "রাইস কুকার হিসাব করতে রান্না ও গরম রাখার সময় আলাদা করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "oven",
+  "topic": "usage",
+  "text_en": "For oven, include preheat time. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "ওভেন হিসাব করতে আগে গরম করার সময় ধরুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "washer",
+  "topic": "usage",
+  "text_en": "For washing machine, multiply measured cycle energy by cycles per month. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "ওয়াশিং মেশিন হিসাব করতে প্রতি ধোয়ার ইউনিট মাসের সংখ্যা দিয়ে গুণ করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "heater",
+  "topic": "usage",
+  "text_en": "For heater, compare winter runtime with summer. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "হিটার হিসাব করতে শীত ও গরমের সময় তুলনা করুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "pc",
+  "topic": "usage",
+  "text_en": "For computer, include monitor and idle periods. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "কম্পিউটার হিসাব করতে মনিটর ও অলস সময় ধরুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "router",
+  "topic": "usage",
+  "text_en": "For router, count powered hours even without traffic. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "রাউটার হিসাব করতে ইন্টারনেট না চললেও চালু সময় ধরুন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "ips",
+  "topic": "usage",
+  "text_en": "For IPS, measure wall charging including losses. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "আইপিএস হিসাব করতে ক্ষতিসহ চার্জের ইনপুট নিন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "standby",
+  "topic": "usage",
+  "text_en": "For standby, exclude active hours from idle hours. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "স্ট্যান্ডবাই হিসাব করতে সক্রিয় সময় বাদ দিন। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "common",
+  "topic": "usage",
+  "text_en": "For common lighting, match the shared register to all rooms’ dates. Use average input kW × powered hours or measured kWh.",
+  "text_bn": "সিঁড়ির আলো হিসাব করতে সব ঘরের সঙ্গে তারিখ মেলান। গড় কিলোওয়াট × ঘণ্টা বা মাপা ইউনিট নিন।",
+  "scope": [
+   "power",
+   "hours"
+  ],
+  "source_ids": [
+   "measurement"
+  ],
+  "evidence_locator": "kWh applied example",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "house",
+  "topic": "connection",
+  "text_en": "Check load and applicable building clearance alongside identity and site papers. Select your utility before applying.",
+  "text_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে লোড ও প্রযোজ্য ভবন ছাড়পত্র দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "evidence_locator": "pp3–4",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "farm",
+  "topic": "connection",
+  "text_en": "Check irrigation committee approval alongside identity and site papers. Select your utility before applying.",
+  "text_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে সেচ কমিটির অনুমোদন দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "evidence_locator": "pp3–4",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "business",
+  "topic": "connection",
+  "text_en": "Check trade licence and applicable rooftop requirements alongside identity and site papers. Select your utility before applying.",
+  "text_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে ট্রেড লাইসেন্স ও প্রযোজ্য সৌর শর্ত দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "evidence_locator": "pp3–4",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "industry",
+  "topic": "connection",
+  "text_en": "Check trade licence and site rights alongside identity and site papers. Select your utility before applying.",
+  "text_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে ট্রেড লাইসেন্স ও জমির অধিকার দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "evidence_locator": "pp3–4",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ },
+ {
+  "id": "temporary",
+  "topic": "connection",
+  "text_en": "Check permission and required duration alongside identity and site papers. Select your utility before applying.",
+  "text_bn": "পরিচয় ও স্থানের কাগজের সঙ্গে অনুমতি ও সময়সীমা দেখুন। আবেদনের আগে সংস্থা বাছুন।",
+  "scope": [
+   "provider"
+  ],
+  "source_ids": [
+   "docs",
+   "applications"
+  ],
+  "evidence_locator": "pp3–4",
+  "valid_from": null,
+  "valid_to": null,
+  "confidence": "reference",
+  "review_status": "editorial",
+  "next_review_date": "2026-12-29"
+ }
+]

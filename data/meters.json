@@ -1,0 +1,92 @@
+[
+ {
+  "id": "bpdb",
+  "manufacturer": null,
+  "model": null,
+  "firmware": null,
+  "technology": "prepaid",
+  "actions": [],
+  "labels": [],
+  "codes": [],
+  "manual": null,
+  "warning": "Verify exact model with provider before entering codes.",
+  "source_ids": [
+   "power"
+  ]
+ },
+ {
+  "id": "breb",
+  "manufacturer": null,
+  "model": null,
+  "firmware": null,
+  "technology": "prepaid",
+  "actions": [],
+  "labels": [],
+  "codes": [],
+  "manual": null,
+  "warning": "Verify exact model with provider before entering codes.",
+  "source_ids": [
+   "power"
+  ]
+ },
+ {
+  "id": "dpdc",
+  "manufacturer": null,
+  "model": null,
+  "firmware": null,
+  "technology": "prepaid",
+  "actions": [],
+  "labels": [],
+  "codes": [],
+  "manual": null,
+  "warning": "Verify exact model with provider before entering codes.",
+  "source_ids": [
+   "power"
+  ]
+ },
+ {
+  "id": "desco",
+  "manufacturer": null,
+  "model": null,
+  "firmware": null,
+  "technology": "prepaid",
+  "actions": [],
+  "labels": [],
+  "codes": [],
+  "manual": null,
+  "warning": "Verify exact model with provider before entering codes.",
+  "source_ids": [
+   "power"
+  ]
+ },
+ {
+  "id": "wzpdcl",
+  "manufacturer": null,
+  "model": null,
+  "firmware": null,
+  "technology": "prepaid",
+  "actions": [],
+  "labels": [],
+  "codes": [],
+  "manual": null,
+  "warning": "Verify exact model with provider before entering codes.",
+  "source_ids": [
+   "power"
+  ]
+ },
+ {
+  "id": "nesco",
+  "manufacturer": null,
+  "model": null,
+  "firmware": null,
+  "technology": "prepaid",
+  "actions": [],
+  "labels": [],
+  "codes": [],
+  "manual": null,
+  "warning": "Verify exact model with provider before entering codes.",
+  "source_ids": [
+   "power"
+  ]
+ }
+]
