@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { currentYear } from "./calendar";
+import { currentYear } from "../lib/calendar";
 export default function CalendarText({
   text,
   initial,

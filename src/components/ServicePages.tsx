@@ -1,5 +1,5 @@
-import { tasks } from "./services";
-import { serviceGuides, type Guide } from "./content";
+import { tasks } from "../lib/services";
+import { serviceGuides, type Guide } from "../lib/content";
 export function GuideBlock({ guide }: { guide: Guide }) {
   return (
     <section>
@@ -34,8 +34,8 @@ import {
   Parity,
   Savings,
 } from "./Lazy";
-import history from "./data/update_history.json";
-import kb from "./data/knowledge.json";
+import history from "../../data/update_history.json";
+import kb from "../../data/knowledge.json";
 import {
   ReceiptText,
   WalletCards,

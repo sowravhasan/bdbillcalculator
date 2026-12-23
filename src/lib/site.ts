@@ -1,14 +1,14 @@
 import { currentYear } from "./calendar";
 import { servicePages } from "./services";
-import old from "./original.json";
-import expansionsData from "./expansions.json";
+import old from "../../data/original.json";
+import expansionsData from "../../data/expansions.json";
 export const expansions: Record<string, [string, string][]> =
   expansionsData as unknown as Record<string, [string, string][]>;
 import fs from "node:fs";
-import bnArticles from "./data/bn/articles.json";
-import bnPages from "./data/bn/pages.json";
-import bnUi from "./data/bn/ui.json";
-import bnGenerated from "./data/bn/generated.json";
+import bnArticles from "../../data/bn/articles.json";
+import bnPages from "../../data/bn/pages.json";
+import bnUi from "../../data/bn/ui.json";
+import bnGenerated from "../../data/bn/generated.json";
 export const bnDict: Record<string, string> = {
   ...(bnGenerated as Record<string, string>),
   ...(bnUi as Record<string, string>),
@@ -31,7 +31,7 @@ export const email = "sowravhasan101@gmail.com";
 export const previous: Record<string, { date: string; body: string[][] }> = old;
 const notes = Object.fromEntries(
   fs
-    .readFileSync("notes.txt", "utf8")
+    .readFileSync("data/notes.txt", "utf8")
     .trim()
     .split(/\r?\n/)
     .map((line) => {
@@ -40,7 +40,7 @@ const notes = Object.fromEntries(
     }),
 );
 export const posts = fs
-  .readFileSync("cases.txt", "utf8")
+  .readFileSync("data/cases.txt", "utf8")
   .trim()
   .split(/\r?\n/)
   .map((line) => {

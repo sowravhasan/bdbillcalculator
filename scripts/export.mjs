@@ -14,12 +14,12 @@ fs.mkdirSync("out/share/bn/blog", { recursive: true });
 fs.mkdirSync("out/share/blog/page", { recursive: true });
 const lastmod = JSON.parse(fs.readFileSync("scripts/lastmod.json", "utf8"));
 const articleMeta = Object.fromEntries(
-  fs.readFileSync("cases.txt", "utf8").trim().split(/\r?\n/).map((line) => {
+  fs.readFileSync("data/cases.txt", "utf8").trim().split(/\r?\n/).map((line) => {
     const [slug, category] = line.split("|");
     return [slug, category];
   }),
 );
-const published = JSON.parse(fs.readFileSync("original.json", "utf8"));
+const published = JSON.parse(fs.readFileSync("data/original.json", "utf8"));
 let urls = "",
   items = [],
   rules = fs.readFileSync("public/_redirects", "utf8");

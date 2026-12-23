@@ -88,11 +88,11 @@ export function applyBangla() {
 export async function enableBangla() {
   if (!dict) {
     const [ui, pages, articles, generated, pats] = await Promise.all([
-      import("./data/bn/ui.json"),
-      import("./data/bn/pages.json"),
-      import("./data/bn/articles.json"),
-      import("./data/bn/generated.json"),
-      import("./data/bn/patterns.json"),
+      import("../../data/bn/ui.json"),
+      import("../../data/bn/pages.json"),
+      import("../../data/bn/articles.json"),
+      import("../../data/bn/generated.json"),
+      import("../../data/bn/patterns.json"),
     ]);
     dict = {
       ...(generated.default as Dict),

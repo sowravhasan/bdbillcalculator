@@ -1,10 +1,10 @@
 import { bill, num, recharge, version, providers } from "./engine.ts";
-import contacts from "./data/client/contacts.json" with { type: "json" };
-import sources from "./data/client/sources.json" with { type: "json" };
-import procedures from "./data/client/procedures.json" with { type: "json" };
-import pbs from "./data/client/pbs.json" with { type: "json" };
-import meters from "./data/client/meters.json" with { type: "json" };
-import kb from "./data/client/knowledge.json" with { type: "json" };
+import contacts from "../../data/client/contacts.json" with { type: "json" };
+import sources from "../../data/client/sources.json" with { type: "json" };
+import procedures from "../../data/client/procedures.json" with { type: "json" };
+import pbs from "../../data/client/pbs.json" with { type: "json" };
+import meters from "../../data/client/meters.json" with { type: "json" };
+import kb from "../../data/client/knowledge.json" with { type: "json" };
 export const normalize = (s: string) =>
   s
     .toLowerCase()

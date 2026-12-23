@@ -1,4 +1,4 @@
-import Footer from "../Footer";
+import Footer from "../src/components/Footer";
 import "./style.css";
 export default function Missing() {
   return (

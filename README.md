@@ -40,3 +40,7 @@ Security headers live only in `public/_headers`, see [docs/security-headers.md](
 ## Credit
 
 Designed and built by **Sowrav Hasan**, [portfolio](https://sowravhasan.pages.dev/).
+
+## Project structure
+
+- `app/` routes, `src/components/` UI, `src/lib/` logic, `data/` content data, `public/` static files, `scripts/` checks, `docs/` notes and changelogs.

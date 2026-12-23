@@ -10,7 +10,7 @@ import {
   Sun,
   SearchCheck,
 } from "lucide-react";
-import { bill, tariff } from "./engine";
+import { bill, tariff } from "../lib/engine";
 const format = (p: number) => "৳" + (p / 100).toFixed(2);
 const base = { load: 2, vat: tariff.vat };
 export const toolIcons = [

@@ -49,7 +49,7 @@ save('meters',[dict(id=x['id'],manufacturer=None,model=None,firmware=None,techno
 save('examples',[dict(id=str(n),units=n) for n in map(int,'0 1 10 20 30 40 49 50 51 60 74 75 76 80 90 100 120 150 175 199 200 201 225 250 275 299 300 301 350 399 400 401 450 500 550 599 600 601 650 700 750 800 900 1000 1500 2000 5000'.split())])
 save('test_fixtures',[dict(id=str(n),kwh=n,paisa=p) for n,p in zip([50,51,60,75,76,100,200,300,400,500,600,700],[23150,26826,31560,39450,40300,60700,145700,236700,332900,483000,633100,806600])])
 save('update_history',[dict(id='2026-06-03',change='June schedule. Original first two LT-A entries 532 and 618 paisa superseded before use.'),dict(id='2026-06-04',change='Correction replaces lifeline and first regular rate.'),dict(id=day,change='Removed unsupported automatic lifeline demand waiver. Reviewed directory and connection list.')])
-articles=[dict(id=l.split('|')[0],title=l.split('|')[3],category=l.split('|')[1]) for l in read('cases.txt')]
+articles=[dict(id=l.split('|')[0],title=l.split('|')[3],category=l.split('|')[1]) for l in read('data/cases.txt')]
 save('articles',articles)
 knowledge=[]
 def add(family,id,en,bn,alias,a,b,refs,tool,page,context,loc):

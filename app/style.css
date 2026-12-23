@@ -1063,16 +1063,29 @@ header a[aria-current="page"] {
   gap: 12px;
 }
 .toolLinks a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
   padding: 15px 16px;
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 12px;
   font-size: 15px;
-  gap: 13px;
+  gap: 6px 13px;
+}
+.toolLinks a svg {
+  grid-row: 1 / span 2;
+  margin-top: 2px;
 }
 .toolLinks a span {
   color: var(--ink);
-  flex: 1;
+  font-weight: 650;
+  min-width: 0;
+}
+.toolLinks a small {
+  grid-column: 2;
+  min-width: 0;
+  line-height: 1.55;
 }
 .toolLinks a:hover,
 .cards a:hover {

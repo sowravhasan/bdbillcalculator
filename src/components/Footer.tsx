@@ -7,7 +7,7 @@ import {
   Info,
 } from "lucide-react";
 import { Clear } from "./Controls";
-import { currentYear } from "./calendar";
+import { currentYear } from "../lib/calendar";
 import CalendarText from "./CalendarText";
 const columns = [
   {

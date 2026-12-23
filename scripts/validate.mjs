@@ -1,8 +1,8 @@
 import fs from "node:fs";
 import { z } from "zod";
 import assert from "node:assert/strict";
-import { ask, getSources } from "../guide.ts";
-import { bill } from "../engine.ts";
+import { ask, getSources } from "../src/lib/guide.ts";
+import { bill } from "../src/lib/engine.ts";
 import { clientFields, project } from "./client-data.mjs";
 import { buildGenerated } from "./bn-generated.mjs";
 const read = (k) =>

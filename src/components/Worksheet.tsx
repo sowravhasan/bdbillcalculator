@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { version, bill, num, recharge, tariff } from "./engine";
+import { version, bill, num, recharge, tariff } from "../lib/engine";
 type Values = number[];
 type Exercise = [string, string, Values, (x: Values) => string];
 const k = (x: number) => Number(x.toFixed(3)) + " kWh";

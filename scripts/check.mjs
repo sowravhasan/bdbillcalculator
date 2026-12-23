@@ -10,7 +10,7 @@ const read = (p) => fs.readFileSync("out/" + p, "utf8");
 const paths = [...read("sitemap.xml").matchAll(/<loc>([^<]*)<\/loc>/g)].map(
   (m) => m[1].slice(site.length),
 );
-const legacy = JSON.parse(fs.readFileSync("preservation.json", "utf8"));
+const legacy = JSON.parse(fs.readFileSync("data/preservation.json", "utf8"));
 const inventory = {},
   images = new Set(),
   external = new Set();
@@ -129,7 +129,7 @@ try {
     assert.equal((await get(target)).status, 200, target);
     assert.ok(paths.includes(target.split("?")[0]), target);
   }
-  for (const f of ["app/[[...slug]]/page.tsx", "Calculator.tsx", "Desk.tsx", "ServicePages.tsx", "BelowFold.tsx", "content.ts", "site.ts", "cases.txt", "notes.txt"])
+  for (const f of ["app/[[...slug]]/page.tsx", "src/components/Calculator.tsx", "src/components/Desk.tsx", "src/components/ServicePages.tsx", "src/components/BelowFold.tsx", "src/lib/content.ts", "src/lib/site.ts", "data/cases.txt", "data/notes.txt"])
     assert.ok(!read("../" + f).includes("\u2014"), "em dash in " + f);
   const feed = read("feed.xml");
   const pubDates = [...feed.matchAll(/<pubDate>([^<]+)<\/pubDate>/g)].map((m) => Date.parse(m[1]));

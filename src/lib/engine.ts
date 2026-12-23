@@ -1,4 +1,4 @@
-import versions from "./data/tariff_versions.json" with { type: "json" };
+import versions from "../../data/tariff_versions.json" with { type: "json" };
 export const version = versions[0];
 export const tariff = {
   version: "LT-A · June 2026",

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { num, units, bill, recharge, budgetUnits } from "../engine.ts";
+import { num, units, bill, recharge, budgetUnits } from "../src/lib/engine.ts";
 for (const u of [
   0, 1, 10, 49, 50, 51, 74, 75, 76, 99, 100, 150, 199, 200, 201, 250, 299, 300,
   301, 350, 399, 400, 401, 450, 500, 599, 600, 601, 700, 1000, 5000, 60, 0.5,
@@ -68,7 +68,7 @@ import {
   getConnectionChecklist,
   findDistributor,
   ask,
-} from "../guide.ts";
+} from "../src/lib/guide.ts";
 test("service boundaries", () => {
   const base = {
     provider: "BPDB",
@@ -110,7 +110,7 @@ test("recharge stays within the model at discontinuities", () => {
   assert.equal(recharge(10, 0, 0, 0, 50, true).kwh, 0);
   assert.throws(() => recharge(50, 5, 0, 0, 0, true, 0, 55));
 });
-import { search } from "../guide.ts";
+import { search } from "../src/lib/guide.ts";
 test("explicit fixtures: Bangla digits, 200/100 units, DESCO alias", () => {
   // Bangla-digit input parses to the same number as Latin digits.
   assert.equal(num("২০০"), 200);

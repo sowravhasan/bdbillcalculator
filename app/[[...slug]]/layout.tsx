@@ -1,9 +1,9 @@
 import "../style.css";
 import "@fontsource-variable/inter/index.css";
 import "@fontsource/noto-sans-bengali/bengali-400.css";
-import { Header } from "../../Controls";
-import Footer from "../../Footer";
-import { tools, pages } from "../../site";
+import { Header } from "../../src/components/Controls";
+import Footer from "../../src/components/Footer";
+import { tools, pages } from "../../src/lib/site";
 export default async function Layout({
   children,
   params,

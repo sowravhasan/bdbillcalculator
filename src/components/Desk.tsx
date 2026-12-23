@@ -11,13 +11,13 @@ import {
   estimateBill,
   getTariff,
   normalize,
-} from "./guide";
-import { bill, num, units, version, providers } from "./engine";
-import contacts from "./data/client/contacts.json";
-import districts from "./data/client/geography.json";
-import groups from "./data/client/distributors.json";
-import pbs from "./data/client/pbs.json";
-import examples from "./data/client/examples.json";
+} from "../lib/guide";
+import { bill, num, units, version, providers } from "../lib/engine";
+import contacts from "../../data/client/contacts.json";
+import districts from "../../data/client/geography.json";
+import groups from "../../data/client/distributors.json";
+import pbs from "../../data/client/pbs.json";
+import examples from "../../data/client/examples.json";
 import type { ReactNode } from "react";
 const cash = (n: number) => "৳" + (n / 100).toFixed(2);
 const math = (u: number, life = true) =>
@@ -676,7 +676,7 @@ export function Dispute() {
           <input type="checkbox" /> {x}
         </label>
       ))}
-      <h3>Complaint draft · for your own use</h3>
+      <h2>Complaint draft · for your own use</h2>
       <p>
         To [office], please review [month]. My readings were [start] and [end]
         over [days] days. The statement shows [units]. Please explain the

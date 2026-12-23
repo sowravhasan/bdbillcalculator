@@ -1,10 +1,10 @@
-import { Tasks, ServicePage, GuideBlock } from "../../ServicePages";
-import { toolGuides, energyGuide } from "../../content";
-import { Finder, Parity, Savings, Assistant, Worksheet, Cards, Reading, Planner } from "../../Lazy";
-import keywords from "../../keywords.json";
-import { BillGuide, BudgetGuide, toolIcons } from "../../BillGuide";
-import CalendarText from "../../CalendarText";
-import { currentYear } from "../../calendar";
+import { Tasks, ServicePage, GuideBlock } from "../../src/components/ServicePages";
+import { toolGuides, energyGuide } from "../../src/lib/content";
+import { Finder, Parity, Savings, Assistant, Worksheet, Cards, Reading, Planner } from "../../src/components/Lazy";
+import keywords from "../../data/keywords.json";
+import { BillGuide, BudgetGuide, toolIcons } from "../../src/components/BillGuide";
+import CalendarText from "../../src/components/CalendarText";
+import { currentYear } from "../../src/lib/calendar";
 function datedTitle(path: string, title: string) {
   return path === "bn" || path === "bangladesh-electricity-rates-2026" ? (
     <CalendarText
@@ -29,9 +29,9 @@ import {
   tr,
   expansions,
   bnToolNames,
-} from "../../site";
-import { tariff as t, bill, providers } from "../../engine";
-import Calculator from "../../Calculator";
+} from "../../src/lib/site";
+import { tariff as t, bill, providers } from "../../src/lib/engine";
+import Calculator from "../../src/components/Calculator";
 type Props = { params: Promise<{ slug?: string[] }> };
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -980,6 +980,25 @@ export default async function Page({ params }: Props) {
             for EEA and UK traffic is unverified.
           </p>
         </></>
+      )}
+      {path === "disclaimer" && (
+        <>
+          <h2>What the estimate covers</h2>
+          <p>
+            Estimates use the residential LT-A schedule from June 2026 and
+            the inputs you enter. Demand charge, meter rent, VAT, rebates
+            and adjustments are shown as separate lines so you can compare
+            each line with your printed bill or recharge receipt.
+          </p>
+          <h2>What can differ on a real bill</h2>
+          <p>
+            Minimum charges, special connections, time-of-use pricing,
+            export settlement, arrears, credits and provider rounding can
+            change the payable amount. Your distributor determines the
+            amount due, and a difference on one line is best checked with
+            the office named on your statement.
+          </p>
+        </>
       )}
       {path === "author" && (
         <>

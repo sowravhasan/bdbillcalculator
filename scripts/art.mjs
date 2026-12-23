@@ -92,7 +92,7 @@ const icons = {
   Heater: "Heater",
 };
 const lines = fs
-  .readFileSync("cases.txt", "utf8")
+  .readFileSync("data/cases.txt", "utf8")
   .trim()
   .split(/\r?\n/)
   .map((l) => l.split("|"));

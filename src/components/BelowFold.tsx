@@ -2,7 +2,7 @@
 // Below-the-fold client widgets split out of Controls.tsx (v10) so Header
 // pages do not ship Cards/Reading/Planner in the initial chunk.
 import { useState, useEffect } from "react";
-import { num, bill } from "./engine";
+import { num, bill } from "../lib/engine";
 export function Reading() {
   const [v, V] = useState(0);
   useEffect(() => {

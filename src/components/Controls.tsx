@@ -1,8 +1,8 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
 import { Menu, Moon, Sun, X, ChevronDown } from "lucide-react";
-import { num, bill } from "./engine";
-import { enableBangla, disableBangla } from "./bn-mode";
+import { num, bill } from "../lib/engine";
+import { enableBangla, disableBangla } from "../lib/bn-mode";
 const nav = [
   "/",
   "/bangladesh-electricity-rates-2026",
