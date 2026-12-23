@@ -372,7 +372,7 @@ export default async function Page({ params }: Props) {
   const toolKey = bnToolNames[bnTool] ? bnTool : path;
   const old = previous[path];
   return (
-    <div className={!home && !tool && !blogPage && path !== "bn/blog" ? "reading" : ""}>
+    <div className={!home && !tool && !blogPage && path !== "bn/blog" && path !== "calculators" ? "reading" : ""}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -388,7 +388,7 @@ export default async function Page({ params }: Props) {
               __html:
                 "(function(){var load=function(){var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
                 pub +
-                "';document.head.appendChild(s)};if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:4000})}else{window.addEventListener('load',function(){setTimeout(load,1)})}})()",
+                "';document.head.appendChild(s)};if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:6000})}else{window.addEventListener('load',function(){setTimeout(load,3000)})}})()",
             }}
           />
         </>
