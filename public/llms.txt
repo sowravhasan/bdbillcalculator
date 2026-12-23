@@ -1,0 +1,13 @@
+# BD Bill Calculator
+
+> Free bilingual (English/Bangla) Bangladesh electricity bill calculator and guide. Estimate residential/commercial bills by units, readings or appliances; check tariff slabs, VAT, demand charge, prepaid/postpaid meters, distributor (BPDB, DESCO, DPDC, WZPDCL, BREB/Palli Bidyut) help, and energy-saving guides. Built by Sowrav Hasan (https://sowravhasan.pages.dev/).
+
+## Main pages
+- [Calculator / Home](https://bdbillcalculator.netlify.app/): estimate monthly bill from units
+- [Bangla](https://bdbillcalculator.netlify.app/bn): বাংলা সংস্করণ
+- [Blog](https://bdbillcalculator.netlify.app/blog): 40 guides on bills, meters, tariffs, solar
+- [Sitemap](https://bdbillcalculator.netlify.app/sitemap.xml): all 75 pages
+
+## Notes
+- Calculations run in the browser; no sign-up or account number needed.
+- Tariff figures are estimates based on published June 2026 schedules; verify with your distributor bill.

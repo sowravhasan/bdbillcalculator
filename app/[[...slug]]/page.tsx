@@ -361,14 +361,18 @@ export default async function Page({ params }: Props) {
         }}
       />
       {(home || post) && (
-        <script
-          async
-          crossOrigin="anonymous"
-          src={
-            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
-            pub
-          }
-        />
+        <>
+          <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
+          <link rel="dns-prefetch" href="https://googleads.g.doubleclick.net" />
+          <script
+            dangerouslySetInnerHTML={{
+              __html:
+                "(function(){var load=function(){var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
+                pub +
+                "';document.head.appendChild(s)};if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:4000})}else{window.addEventListener('load',function(){setTimeout(load,1)})}})()",
+            }}
+          />
+        </>
       )}
       {!home && (
         <div className="crumb">

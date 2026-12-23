@@ -1486,3 +1486,8 @@ body {
   margin: 1rem 0;
   opacity: 0.5;
 }
+
+/* AdSense CLS guard: reserve space so Auto Ads injection does not shift layout */
+ins.adsbygoogle{display:block;min-height:280px}
+.google-auto-placed{min-height:280px;contain:layout style}
+iframe[id^="aswift_"],iframe[name^="aswift_"]{max-width:100%}
