@@ -50,3 +50,16 @@ export const Worksheet = dynamic(() => import("./Worksheet"), {
   ssr: true,
   loading: ph(380),
 });
+
+export const Cards = dynamic(
+  () => import("./BelowFold").then((m) => m.Cards),
+  { ssr: true, loading: ph(420) },
+);
+export const Reading = dynamic(
+  () => import("./BelowFold").then((m) => m.Reading),
+  { ssr: true, loading: ph(48) },
+);
+export const Planner = dynamic(
+  () => import("./BelowFold").then((m) => m.Planner),
+  { ssr: true, loading: ph(380) },
+);

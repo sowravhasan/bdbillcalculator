@@ -13,8 +13,25 @@ fs.mkdirSync("out/share/services", { recursive: true });
 let urls = "",
   items = "",
   rules = fs.readFileSync("public/_redirects", "utf8");
+// v10: inline the small @font-face stylesheet (font CSS only, ~2.3 KiB) to
+// remove one render-blocking request (PSI 2026-12-23: 170ms). The main
+// stylesheet stays external/cacheable. Only files whose entire content is
+// @font-face rules are inlined; anything else is left untouched.
+const fontCss = new Map();
+for (const css of fs.readdirSync(d + "_next/static/css")) {
+  const text = fs.readFileSync(d + "_next/static/css/" + css, "utf8");
+  if (text.length < 6000 && /^(@font-face\{[^}]*\})+$/.test(text.trim()))
+    fontCss.set("/_next/static/css/" + css, text);
+}
 for (const file of files) {
-  const { document } = parseHTML(fs.readFileSync(d + file, "utf8")),
+  let html = fs.readFileSync(d + file, "utf8");
+  for (const [href, text] of fontCss)
+    html = html.replace(
+      '<link rel="stylesheet" href="' + href + '" data-precedence="next"/>',
+      "<style>" + text + "</style>",
+    );
+  fs.writeFileSync(d + file, html);
+  const { document } = parseHTML(html),
     url = document.querySelector("link[rel=canonical]").href;
   if (!url?.startsWith(base)) throw Error(file);
   const path = url.slice(base.length);

@@ -1,5 +1,5 @@
 import { Tasks, ServicePage } from "../../ServicePages";
-import { Finder, Parity, Savings, Assistant, Worksheet } from "../../Lazy";
+import { Finder, Parity, Savings, Assistant, Worksheet, Cards, Reading, Planner } from "../../Lazy";
 import keywords from "../../keywords.json";
 import { BillGuide, BudgetGuide, toolIcons } from "../../BillGuide";
 import CalendarText from "../../CalendarText";
@@ -28,7 +28,6 @@ import {
 } from "../../site";
 import { tariff as t, bill, providers } from "../../engine";
 import Calculator from "../../Calculator";
-import { Cards, Reading, Planner } from "../../Controls";
 type Props = { params: Promise<{ slug?: string[] }> };
 export const dynamicParams = false;
 export function generateStaticParams() {
