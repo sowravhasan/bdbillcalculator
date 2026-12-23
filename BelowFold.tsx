@@ -38,14 +38,22 @@ export type Card = {
 export function Cards({
   posts,
   search = false,
+  pageIndex = 0,
+  paginateLinks = false,
 }: {
   posts: Card[];
   search?: boolean;
+  pageIndex?: number;
+  paginateLinks?: boolean;
 }) {
   const [q, Q] = useState(""),
     [cat, C] = useState(""),
-    [page, P] = useState(0),
+    [page, P] = useState(pageIndex),
     [sort, S] = useState(false);
+  useEffect(() => {
+    const initial = new URLSearchParams(location.search).get("q");
+    if (initial) Q(initial);
+  }, []);
   const rows = posts
     .filter(
       (p) =>
@@ -110,7 +118,7 @@ export function Cards({
               width="600"
               height="315"
               src={"/art/" + p.path.replace("/", "-") + ".avif"}
-              alt=""
+              alt={p.title + " (" + p.category + " guide illustration)"}
             />
             <div>
               <small>
@@ -125,24 +133,52 @@ export function Cards({
       {!rows.length && (
         <p>No matches. Try a shorter phrase or choose All topics.</p>
       )}
-      {rows.length > 9 && (
-        <div className="line">
-          <button disabled={!page} onClick={() => P(page - 1)}>
-            Previous
-          </button>
-          {page + 1} / {Math.ceil(rows.length / 9)}
-          <button
-            disabled={page * 9 + 9 >= rows.length}
-            onClick={() => P(page + 1)}
-          >
-            Next
-          </button>
-        </div>
-      )}
+      {rows.length > 9 &&
+        (paginateLinks && !q && !cat && !sort ? (
+          <nav className="line" aria-label="Blog pages">
+            {pageIndex > 0 ? (
+              <a href={pageIndex === 1 ? "/blog" : "/blog/page/" + pageIndex}>
+                Previous
+              </a>
+            ) : (
+              <span aria-disabled="true">Previous</span>
+            )}
+            <span>
+              {pageIndex + 1} / {Math.ceil(rows.length / 9)}
+            </span>
+            {[1, 2, 3, 4, 5].map((n) => (
+              <a
+                key={n}
+                href={n === 1 ? "/blog" : "/blog/page/" + n}
+                aria-current={n === pageIndex + 1 ? "page" : undefined}
+              >
+                {n}
+              </a>
+            ))}
+            {pageIndex < 4 ? (
+              <a href={"/blog/page/" + (pageIndex + 2)}>Next</a>
+            ) : (
+              <span aria-disabled="true">Next</span>
+            )}
+          </nav>
+        ) : (
+          <div className="line">
+            <button disabled={!page} onClick={() => P(page - 1)}>
+              Previous
+            </button>
+            {page + 1} / {Math.ceil(rows.length / 9)}
+            <button
+              disabled={page * 9 + 9 >= rows.length}
+              onClick={() => P(page + 1)}
+            >
+              Next
+            </button>
+          </div>
+        ))}
     </>
   );
 }
-export function Planner({ solar }: { solar: boolean }) {
+export function Planner({ solar, bn = false }: { solar: boolean; bn?: boolean }) {
   const [v, V] = useState(
     solar
       ? ["2", "4", "75", "50", "300", "150000", "0"]
@@ -179,22 +215,26 @@ export function Planner({ solar }: { solar: boolean }) {
     <section className="panel pad">
       <div className="fields">
         {(solar
-          ? [
-              "Array kW",
-              "Peak sun hours/day",
-              "Performance %",
-              "Self-use %",
-              "Home kWh/month",
-              "Installed cost ৳",
-              "Upkeep ৳/month",
-            ]
-          : [
-              "Battery V",
-              "Capacity Ah",
-              "Usable %",
-              "Efficiency %",
-              "Total watts",
-            ]
+          ? bn
+            ? ["প্যানেল kW", "প্রতিদিনের রোদ ঘণ্টা", "কার্যকারিতা %", "নিজের ব্যবহার %", "বাড়ির মাসিক kWh", "স্থাপন খরচ ৳", "রক্ষণাবেক্ষণ ৳/মাস"]
+            : [
+                "Array kW",
+                "Peak sun hours/day",
+                "Performance %",
+                "Self-use %",
+                "Home kWh/month",
+                "Installed cost ৳",
+                "Upkeep ৳/month",
+              ]
+          : bn
+            ? ["ব্যাটারি V", "ক্ষমতা Ah", "ব্যবহারযোগ্য %", "কার্যকারিতা %", "মোট ওয়াট"]
+            : [
+                "Battery V",
+                "Capacity Ah",
+                "Usable %",
+                "Efficiency %",
+                "Total watts",
+              ]
         ).map((l, i) => (
           <label key={l}>
             {l}
@@ -209,9 +249,13 @@ export function Planner({ solar }: { solar: boolean }) {
       </div>
       <h2 aria-live="polite">{output}</h2>
       <p>
-        {solar
-          ? "30 equal days. Residential energy only with lifeline enabled. Excludes financing, exports, degradation and replacement."
-          : "Constant load illustration. Battery age, standby consumption and cutoff settings can shorten runtime."}
+        {bn
+          ? solar
+            ? "৩০ সমান দিন ধরা হয়েছে। শুধু আবাসিক বিদ্যুৎ মূল্য, লাইফলাইনসহ। ঋণের খরচ, রপ্তানি, ক্ষয় ও বদলি বাদ।"
+            : "স্থির লোডের উদাহরণ। ব্যাটারির বয়স, স্ট্যান্ডবাই খরচ ও কাটঅফ সেটিং সময় কমাতে পারে।"
+          : solar
+            ? "30 equal days. Residential energy only with lifeline enabled. Excludes financing, exports, degradation and replacement."
+            : "Constant load illustration. Battery age, standby consumption and cutoff settings can shorten runtime."}
       </p>
     </section>
   );

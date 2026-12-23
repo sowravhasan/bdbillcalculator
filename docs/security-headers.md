@@ -14,14 +14,14 @@ Do not re-add `[[headers]]` to `netlify.toml` or `headers()` to
 conflicting headers, a weakened CSP, duplicate/broken redirects, or drift in
 `ads.txt`, the Google verification file, or the publisher ID. It runs at the
 start and end of `npm run check:all` (source first, built `out/` second).
-It is a **local configuration check only** — it does not verify what the CDN
+It is a **local configuration check only**, it does not verify what the CDN
 actually serves. Production responses remain **unverified** until checked
 after deploy (checklist below).
 
 History: the v6 ZIP defined the identical policy twice (`public/_headers`
 and `netlify.toml [[headers]]`, byte-identical values, both BOM-free in the
 ZIP). The improvement prompt describes a BOM and a different CSP in the
-owner's separate Windows workspace — that copy is not in this repo and was
+owner's separate Windows workspace, that copy is not in this repo and was
 not verified here; do not assume the BOM caused any earlier issue. The
 duplicate is removed so the two can never drift apart.
 
@@ -33,7 +33,7 @@ duplicate is removed so the two can never drift apart.
 `Referrer-Policy: strict-origin-when-cross-origin`,
 `Permissions-Policy: geolocation=(), camera=(), microphone=()`,
 HSTS `max-age=31536000; includeSubDomains` (Netlify serves HTTPS; HSTS has no
-`preload` — adding it is a separate, hard-to-reverse decision), and immutable
+`preload`, adding it is a separate, hard-to-reverse decision), and immutable
 1-year caching for `/_next/static/*`.
 
 Remaining risks, documented not hidden:
@@ -41,7 +41,7 @@ Remaining risks, documented not hidden:
 - `script-src 'unsafe-inline'` (and `style-src 'unsafe-inline'`) remain
   because the Next.js static-export inline bootstrap needs them. A
   hash-based policy was **not** tested in isolation in this pass, so it was
-  not tightened — removing it without a working replacement would break
+  not tightened, removing it without a working replacement would break
   hydration. `'unsafe-eval'` is not allowed and the checker enforces that.
 - CSP is defence-in-depth, not a guarantee. No claim of complete security.
 
@@ -94,7 +94,7 @@ Also fixed: `/appliance-power-consumption-bangladesh` now points directly to
 `/appliance-calculator` in `public/_redirects` (matching
 `preservation.json`); previously the source said `/?mode=appliances` and
 `scripts/export.mjs` silently rewrote it during build. The rewrite is
-removed — source and built output now agree.
+removed, source and built output now agree.
 
 ## Post-deploy verification checklist (production, not done here)
 

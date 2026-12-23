@@ -10,8 +10,18 @@ const files = fs
       p.endsWith(".html") && !/^(404|google.*|_not-found|500)\.html$/.test(p),
   );
 fs.mkdirSync("out/share/services", { recursive: true });
+fs.mkdirSync("out/share/bn/blog", { recursive: true });
+fs.mkdirSync("out/share/blog/page", { recursive: true });
+const lastmod = JSON.parse(fs.readFileSync("scripts/lastmod.json", "utf8"));
+const articleMeta = Object.fromEntries(
+  fs.readFileSync("cases.txt", "utf8").trim().split(/\r?\n/).map((line) => {
+    const [slug, category] = line.split("|");
+    return [slug, category];
+  }),
+);
+const published = JSON.parse(fs.readFileSync("original.json", "utf8"));
 let urls = "",
-  items = "",
+  items = [],
   rules = fs.readFileSync("public/_redirects", "utf8");
 // v10: inline the small @font-face stylesheet (font CSS only, ~2.3 KiB) to
 // remove one render-blocking request (PSI 2026-12-23: 170ms). The main
@@ -35,7 +45,7 @@ for (const file of files) {
     url = document.querySelector("link[rel=canonical]").href;
   if (!url?.startsWith(base)) throw Error(file);
   const path = url.slice(base.length);
-  if (path !== "/" && !path.startsWith("/blog/")) {
+  if (path !== "/" && !path.startsWith("/blog/") && !path.startsWith("/bn/blog/")) {
     const words = document.querySelector("h1").textContent.split(" "),
       lines = [""];
     for (const word of words) {
@@ -61,19 +71,32 @@ for (const file of files) {
       .toFile("out/share" + path + ".jpg");
   }
 
-  urls += "<url><loc>" + url + "</loc></url>\n";
+  if (!path.startsWith("/blog/page/"))
+    urls +=
+      "<url><loc>" + url + "</loc><lastmod>" + (lastmod[path] || "2026-12-23") + "</lastmod></url>\n";
   rules += "\n" + (path === "/" ? "/index" : path) + ".html " + path + " 301!";
-  if (path.startsWith("/blog/"))
-    items +=
-      "<item><title><![CDATA[" +
-      document.querySelector("h1").textContent +
-      "]]></title><link>" +
-      url +
-      "</link><guid>" +
-      url +
-      "</guid><description><![CDATA[" +
-      document.querySelector("meta[name=description]").content +
-      "]]></description></item>";
+  if (path.startsWith("/blog/") && !path.startsWith("/blog/page/")) {
+    const slug = path.slice(6),
+      date = published[path.slice(1)]?.date || "2026-12-23",
+      pubDate = new Date(date + "T00:00:00+06:00").toUTCString();
+    items.push({
+      date,
+      xml:
+        "<item><title><![CDATA[" +
+        document.querySelector("h1").textContent +
+        "]]></title><link>" +
+        url +
+        "</link><guid>" +
+        url +
+        "</guid><description><![CDATA[" +
+        document.querySelector("meta[name=description]").content +
+        "]]></description><pubDate>" +
+        pubDate +
+        "</pubDate><author>Sowrav Hasan</author><category>" +
+        (articleMeta[slug] || "Electricity guides") +
+        "</category></item>",
+    });
+  }
 }
 fs.writeFileSync(
   d + "sitemap.xml",
@@ -86,7 +109,7 @@ fs.writeFileSync(
   '<rss version="2.0"><channel><title>BD Bill Calculator</title><link>' +
     base +
     "/blog</link><description>Household electricity in Bangladesh</description>" +
-    items +
+    items.sort((a, b) => b.date.localeCompare(a.date)).map((x) => x.xml).join("") +
     "</channel></rss>",
 );
 const variants = rules

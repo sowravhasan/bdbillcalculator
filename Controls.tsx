@@ -13,7 +13,7 @@ const nav = [
   "/contact",
 ];
 export function Header({ path, tools }: { path: string; tools: string[][] }) {
-  const bn = path === "bn",
+  const bn = (path === "bn" || path.startsWith("bn/")),
     [open, O] = useState(false),
     [night, D] = useState(false),
     [bangla, setBangla] = useState(bn),
@@ -96,7 +96,7 @@ export function Header({ path, tools }: { path: string; tools: string[][] }) {
                   </summary>
                   <div>
                     {tools.map(([u, name], j) => (
-                      <a key={u} href={"/" + u}>
+                      <a key={u} href={(bn ? "/bn/" : "/") + u}>
                         {bn
                           ? [
                               "রিডিং",
@@ -106,7 +106,7 @@ export function Header({ path, tools }: { path: string; tools: string[][] }) {
                               "আইপিএস",
                               "সৌরবিদ্যুৎ",
                               "টাকা থেকে ইউনিট",
-                            ][j] + " (EN)"
+                            ][j]
                           : name}
                       </a>
                     ))}
@@ -115,7 +115,7 @@ export function Header({ path, tools }: { path: string; tools: string[][] }) {
               )}
               <a
                 aria-current={url === "/" + path ? "page" : undefined}
-                href={bn && !i ? "/bn" : url}
+                href={bn && !i ? "/bn" : bn && url === "/blog" ? "/bn/blog" : url}
               >
                 {
                   (bn
@@ -146,7 +146,7 @@ export function Header({ path, tools }: { path: string; tools: string[][] }) {
           {bn ? (
             <a
               className="lang"
-              href="/"
+              href={path === "bn" ? "/" : "/" + path.slice(3)}
               onClick={() => {
                 try {
                   localStorage.bdLang = "en";

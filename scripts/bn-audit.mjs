@@ -26,7 +26,7 @@ const proper = new Set([
 const exempt = (s) =>
   !/[A-Za-z]{2,}/.test(s) ||
   proper.has(s) ||
-  /^[\d\s.,:%×÷+\-−–—/()·৳=<>≤]+$/.test(s) ||
+  /^[\d\s.,:%×÷+\-−–\/()·৳=<>≤]+$/.test(s) ||
   /^[\d.,]+\s*(kWh|kW|kV|MW|Wh|Ah|W|V|%|min|×.*)?$/.test(s) ||
   /^(LT|MT|HT|EHT)-[A-Z0-9]+$/.test(s) ||
   /^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(s) ||
@@ -38,7 +38,7 @@ const exempt = (s) =>
   (/[\u0980-\u09FF]/.test(s) &&
     !/[A-Za-z]{4,}/.test(s.replace(/\b(LT|MT|HT|EHT|BREB|PBS|Palli Bidyut)\b/g, ""))) ||
   // Pure arithmetic lines (slab breakdowns): digits, units and operators.
-  /^[\d\s.,:%×÷+\-−–—/()·৳=kWh]+$/.test(s);
+  /^[\d\s.,:%×÷+\-−–\/()·৳=kWh]+$/.test(s);
 const covered = (s) => dict[s] !== undefined || patterns.some((re) => re.test(s));
 const files = fs
   .readdirSync("out", { recursive: true })

@@ -1,4 +1,5 @@
-import { Tasks, ServicePage } from "../../ServicePages";
+import { Tasks, ServicePage, GuideBlock } from "../../ServicePages";
+import { toolGuides, energyGuide } from "../../content";
 import { Finder, Parity, Savings, Assistant, Worksheet, Cards, Reading, Planner } from "../../Lazy";
 import keywords from "../../keywords.json";
 import { BillGuide, BudgetGuide, toolIcons } from "../../BillGuide";
@@ -25,6 +26,9 @@ import {
   email,
   cover,
   previous,
+  tr,
+  expansions,
+  bnToolNames,
 } from "../../site";
 import { tariff as t, bill, providers } from "../../engine";
 import Calculator from "../../Calculator";
@@ -53,12 +57,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     url = origin + "/" + path,
     images = [
       origin +
-        (path.startsWith("blog/")
+        (path.startsWith("blog/") && !path.startsWith("blog/page/")
           ? cover(path)
-          : path
-            ? "/share/" + path + ".jpg"
-            : "/assets/images/bdbillcalculator.jpg"),
-    ];
+          : path.startsWith("bn/blog/")
+            ? cover(path.slice(3))
+            : path
+              ? "/share/" + path + ".jpg"
+              : "/assets/images/bdbillcalculator.jpg"),
+    ],
+    enPath = path.startsWith("bn/") ? path.slice(3) : path,
+    bnPair =
+      !path || path === "bn"
+        ? ["", "bn"]
+        : enPath === "blog" ||
+            enPath.startsWith("blog/") && !enPath.startsWith("blog/page/") ||
+            bnToolNames[enPath]
+          ? [enPath, "bn/" + enPath]
+          : null;
   return {
     title,
     description,
@@ -68,22 +83,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     authors: [{ name: "Sowrav Hasan", url: origin + "/author" }],
     alternates: {
       canonical: url,
-      languages:
-        !path || path === "bn"
-          ? {
-              "en-BD": origin + "/",
-              "bn-BD": origin + "/bn",
-              "x-default": origin + "/",
-            }
-          : undefined,
+      languages: bnPair
+        ? {
+            "en-BD": origin + "/" + bnPair[0],
+            "bn-BD": origin + "/" + bnPair[1],
+            "x-default": origin + "/" + bnPair[0],
+          }
+        : undefined,
     },
     openGraph: {
       title,
       description,
       url,
       images,
-      type: path.startsWith("blog/") ? "article" : "website",
-      locale: path === "bn" ? "bn_BD" : "en_BD",
+      type: (path.startsWith("blog/") && !path.startsWith("blog/page/")) || path.startsWith("bn/blog/") ? "article" : "website",
+      locale: path === "bn" || path.startsWith("bn/") ? "bn_BD" : "en_BD",
     },
     twitter: { card: "summary_large_image", title, description, images },
     manifest: "/manifest.webmanifest",
@@ -233,12 +247,12 @@ function Tools() {
         · <a href="/services/saving">Appliances · AC, fans, pumps and more</a>
       </p>
       <div className="toolLinks">
-        {Object.entries(tools).map(([k, [name]], i) => {
+        {Object.entries(tools).map(([k, [name, desc]], i) => {
           const Icon = toolIcons[i];
           return (
             <a key={k} href={"/" + k}>
               <Icon aria-hidden />
-              <span>{name}</span> →
+              <span>{name}</span><small>{desc}</small> →
             </a>
           );
         })}
@@ -282,32 +296,37 @@ const links = [
 ];
 export default async function Page({ params }: Props) {
   const path = (await params).slug?.join("/") || "",
-    bn = path === "bn",
-    home = !path || bn,
-    tool = tools[path],
-    idx = Object.keys(tools).indexOf(path),
-    post = posts.find((p) => p.path === path),
+    bn = path === "bn" || path.startsWith("bn/"),
+    home = !path || path === "bn",
+    blogPage = path === "blog" ? 1 : path.startsWith("blog/page/") ? +path.slice(10) : 0,
+    bnTool = path.startsWith("bn/") ? path.slice(3) : "",
+    tool = tools[path] || (bnToolNames[bnTool] ? tools[bnTool] : undefined),
+    idx = Object.keys(tools).indexOf(bnToolNames[bnTool] ? bnTool : path),
+    post = posts.find(
+      (p) => p.path === path || p.path === path.slice(3),
+    ),
+    bnPost = path.startsWith("bn/blog/") ? post : undefined,
     [title, intro] = pages[path],
     url = origin + "/" + path;
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": post
+        "@type": post && (path.startsWith("blog/") || bnPost)
           ? "BlogPosting"
           : home || tool
             ? "WebApplication"
-            : path === "blog"
+            : blogPage || path === "bn/blog"
               ? "CollectionPage"
               : "WebPage",
         name: title,
         url,
         description: intro,
         inLanguage: bn ? "bn" : "en",
-        ...(post
+        ...(post && (path.startsWith("blog/") || bnPost)
           ? {
               headline: title,
-              image: origin + cover(path),
+              image: origin + cover(post.path),
               datePublished: post.date || undefined,
               dateModified: post.date ? t.checked : undefined,
               author: {
@@ -337,7 +356,7 @@ export default async function Page({ params }: Props) {
               "@type": "BreadcrumbList",
               itemListElement: [
                 ["Home", ""],
-                ...(post ? [["Blog", "blog"]] : []),
+                ...(post && path.startsWith("blog/") ? [["Blog", "blog"]] : bnPost ? [["ব্লগ", "bn/blog"]] : blogPage > 1 ? [["Blog", "blog"]] : []),
                 [title, path],
               ].map(([name, p], i) => ({
                 "@type": "ListItem",
@@ -350,16 +369,17 @@ export default async function Page({ params }: Props) {
     ],
   };
   const related = posts.find((p) => p.path === "blog/" + tool?.[2]);
+  const toolKey = bnToolNames[bnTool] ? bnTool : path;
   const old = previous[path];
   return (
-    <div className={!home && !tool && path !== "blog" ? "reading" : ""}>
+    <div className={!home && !tool && !blogPage && path !== "bn/blog" ? "reading" : ""}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(schema).replaceAll("<", "\\u003c"),
         }}
       />
-      {(home || post) && (
+      {(home || (post && path.startsWith("blog/"))) && (
         <>
           <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
           <link rel="dns-prefetch" href="https://googleads.g.doubleclick.net" />
@@ -376,7 +396,17 @@ export default async function Page({ params }: Props) {
       {!home && (
         <div className="crumb">
           <a href="/">Home</a> /{" "}
-          {post && (
+          {post && path.startsWith("blog/") && (
+            <>
+              <a href="/blog">Blog</a> /{" "}
+            </>
+          )}
+          {bnPost && (
+            <>
+              <a href="/bn/blog">ব্লগ</a> /{" "}
+            </>
+          )}
+          {blogPage > 1 && (
             <>
               <a href="/blog">Blog</a> /{" "}
             </>
@@ -397,6 +427,7 @@ export default async function Page({ params }: Props) {
         <ServicePage path={path} />
       )}
       {path === "blog" && <Tasks />}
+      {path === "calculators" && <Tools />}
       {home && (
         <>
           <div className="jumpLinks">
@@ -495,33 +526,52 @@ export default async function Page({ params }: Props) {
       {tool && (
         <>
           {idx < 4 || idx === 6 ? (
-            <Calculator mode={idx === 6 ? 5 : idx + 1} />
+            <Calculator mode={idx === 6 ? 5 : idx + 1} bn={bn} />
           ) : (
-            <Planner solar={idx === 5} />
+            <Planner solar={idx === 5} bn={bn} />
           )}{" "}
-          {idx === 6 && <BudgetGuide />}
-          {related && (
+          {idx === 6 && !bn && <BudgetGuide />}
+          {bn && related && (
+            <section>
+              <h2>{tr(related.q)}</h2>
+              <p>{tr(related.answer)}</p>
+              <a href={"/bn/" + related.path}>{tr(related.title)} →</a>
+            </section>
+          )}
+          {!bn && related && (
             <section>
               <h2>{related.q}</h2>
               <p>{related.answer}</p>
               <a href={"/" + related.path}>{related.title} →</a>
             </section>
           )}
-          <Sources />
-          <Tools />
+          {!bn && toolGuides[toolKey] && (
+            <GuideBlock guide={toolGuides[toolKey]} />
+          )}
+          <Sources bn={bn} />
+          {!bn && <Tools />}
+          {bn && (
+            <p>
+              <a href="/bn/blog">বাংলায় সব সহায়িকা →</a> ·{" "}
+              <a href={"/" + toolKey}>English guide</a>
+            </p>
+          )}
         </>
       )}
-      {path === "blog" && (
+      {blogPage > 0 && (
         <>
+          <span id="faq" />
+          {blogPage === 1 && (
           <a className="feature" href={"/" + posts[10].path}>
-            <img width="600" height="315" fetchPriority="high" src={cover(posts[10].path)} alt="" />
+            <img width="600" height="315" fetchPriority="high" src={cover(posts[10].path)} alt={posts[10].title + " (featured guide illustration)"} />
             <div>
               <small>FEATURED · RATES</small>
               <h2>{posts[10].title}</h2>
               <p>{posts[10].intro}</p>
             </div>
           </a>
-          <h2>All articles</h2>
+          )}
+          <h2>{blogPage === 1 ? "All articles" : "Articles, page " + blogPage + " of 5"}</h2>
           <Cards
             posts={posts.map(({ title, path, date, minutes, category }) => ({
               title,
@@ -531,7 +581,10 @@ export default async function Page({ params }: Props) {
               category,
             }))}
             search
+            pageIndex={blogPage - 1}
+            paginateLinks
           />
+          {blogPage === 1 && (
           <section className="topicArchive">
             <h2>Browse the original Bangladesh electricity guides</h2>
             {[
@@ -580,16 +633,62 @@ export default async function Page({ params }: Props) {
               </section>
             ))}
           </section>
+          )}
           <a href={"/" + rates}>Residential tariff table →</a>
           <Tools />
         </>
       )}
-      {post && (
+            {path === "bn/blog" && (
+        <>
+          <h2>সব সহায়িকা</h2>
+          <div className="cards">
+            {posts.map((p) => (
+              <a key={p.path} href={"/bn/" + p.path}>
+                <img loading="lazy" width="600" height="315" src={"/art/" + p.path.replace("/", "-") + ".avif"} alt={tr(p.title)} />
+                <div>
+                  <small>{tr(p.category)} · {p.minutes} মিনিট</small>
+                  <h3>{tr(p.title)}</h3>
+                  <p>{tr(p.intro)}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+          <p><a href="/blog">English guides →</a></p>
+        </>
+      )}
+      {bnPost && (
+        <article>
+          <p>Sowrav Hasan · {bnPost.minutes} মিনিট</p>
+          <img className="hero" fetchPriority="high" src={cover(bnPost.path)} alt={tr(bnPost.title)} width="1200" height="630" />
+          <h2>হিসাবের উদাহরণ</h2>
+          <p>{tr(bnPost.body)}</p>
+          {bnPost.note && bnPost.note.every((x) => tr(x) !== x) && (
+            <>
+              <h2>{tr(bnPost.note[0])}</h2>
+              {bnPost.note.slice(1).map((para) => (
+                <p key={para}>{tr(para)}</p>
+              ))}
+            </>
+          )}
+          <h2>আবাসিক খরচ যাচাই</h2>
+          <p>জুন ২০২৬ এলটি-এ অনুযায়ী শুধু বিদ্যুৎ মূল্য, লাইফলাইনসহ। ডিমান্ড, ভাড়া ও ভ্যাট বাদ।</p>
+          <Points values={[bnPost.a, bnPost.b]} />
+          <h2>{tr(bnPost.q)}</h2>
+          <p>{tr(bnPost.answer)}</p>
+          <Sources bn />
+          <div className="links">
+            <a href={"/" + bnPost.path}>Full English guide</a>
+            <a href="/bn/blog">বাংলায় সব সহায়িকা</a>
+            <a href="/bn">বাংলা ক্যালকুলেটর</a>
+          </div>
+        </article>
+      )}
+      {post && path.startsWith("blog/") && (
         <article>
           <p>
             <a href="/author">Sowrav Hasan</a> ·{" "}
             {post.date ? "Published " + post.date + " · Updated" : "Prepared"}{" "}
-            22 Dec 2026 · {post.minutes} min
+            23 Dec 2026 · {post.minutes} min
           </p>
           <Reading />
           <img
@@ -654,6 +753,12 @@ export default async function Page({ params }: Props) {
               ))}
             </>
           )}
+          {(expansions[path.slice(5)] || []).map(([h, para]) => (
+            <div key={h}>
+              <h2>{h}</h2>
+              <p>{para}</p>
+            </div>
+          ))}
           <div id="worksheet">
             <Worksheet slug={path.slice(5)} />
           </div>
@@ -764,13 +869,31 @@ export default async function Page({ params }: Props) {
       {!post &&
         path !== "privacy" &&
         old?.body
-          .slice(0, path === "energy-tips" ? 3 : undefined)
+          
           .map(([h, p]) => (
             <div key={h}>
               <h2>{h}</h2>
               <p>{p}</p>
             </div>
           ))}
+      {path === "energy-tips" && (
+        <>
+          {energyGuide.map(([h, para]) => (
+            <div key={h}>
+              <h2>{h}</h2>
+              <p>{para}</p>
+            </div>
+          ))}
+          <h2>What a ten unit saving is worth</h2>
+          <Points values={[50, 60, 100, 200, 300]} />
+          <div className="links">
+            <a href="/appliance-calculator">Rank appliances by monthly units</a>
+            <a href="/bill-comparison">Compare two full months</a>
+            <a href="/services/saving">Cut your bill checklist</a>
+            <a href="/blog">Appliance guides on the blog</a>
+          </div>
+        </>
+      )}
       {path === rates && (
         <>
           <Rates />
@@ -808,7 +931,7 @@ export default async function Page({ params }: Props) {
           <a href={"/" + rates}>Check the rates</a>
         </>
       )}
-      {path === "privacy" && (
+      {path === "privacy" && (<><p>Last updated: 23 December 2026. For EEA and UK visitors, Google AdSense consent is handled through Google Funding Choices, a Google-certified consent management platform, where it is presented.</p>
         <>
           <h2>Services and choices</h2>
           <p>
@@ -842,7 +965,21 @@ export default async function Page({ params }: Props) {
             </a>{" "}
             · <a href="/ads.txt">ads.txt</a>
           </p>
-        </>
+          <h2>Consent for EEA and UK visitors</h2>
+          <p>
+            The Google-certified consent message is configured in the
+            AdSense account, not by a generic banner on this site. Site
+            owner verification: in AdSense open Privacy and messaging, then
+            European regulations, confirm a GDPR message is published for
+            this site with Google Funding Choices as the consent management
+            platform, and preview it with an EEA or UK location. The
+            AdSense script already loaded on the home and article pages
+            presents that message where required, and the site content
+            security policy allows fundingchoicesmessages.google.com for
+            it. Until that dashboard check is done, consent presentation
+            for EEA and UK traffic is unverified.
+          </p>
+        </></>
       )}
       {path === "author" && (
         <>
@@ -852,7 +989,7 @@ export default async function Page({ params }: Props) {
             and a BSc Computer Science and Engineering student at the
             Canadian University of Bangladesh. He built BD Bill Calculator as
             an independent tool so households can reproduce the arithmetic
-            behind a bill — units, slabs, demand, rent and VAT — instead of
+            behind a bill, units, slabs, demand, rent and VAT, instead of
             trusting a single total. He also created{" "}
             <a href="https://pixira.pages.dev/">Pixira</a>, a browser-based
             image and document tool, and publishes other work at{" "}
@@ -876,10 +1013,56 @@ export default async function Page({ params }: Props) {
             automatically before each release. Meter codes and exact
             service-area boundaries remain unverified and are labelled as
             such. This site cannot set tariffs, change an account or take
-            payment — your distributor&apos;s bill and current orders
+            payment, your distributor&apos;s bill and current orders
             determine what you owe.
           </p>
         </>
+      )}
+      {["about", "author", "editorial-policy", "corrections", "methodology", "tariff-sources", "tariff-history", "contact"].includes(path) && (
+        <p>Last updated: 23 December 2026.</p>
+      )}
+      {path === "author" && (
+        <p aria-label="Author initials avatar">
+          <span className="avatarInitials" aria-hidden="true">SH</span> Sowrav
+          Hasan, web developer. No stock or AI generated face is used on this
+          page.
+        </p>
+      )}
+      {path === "contact" && (
+        <section>
+          <h2>Send a message</h2>
+          <p>
+            Use this form for a calculation difference or a suggestion. Do not
+            send account numbers, meter IDs, tokens or payment codes. For
+            outages and payments, contact the distributor on your statement.
+            Email fallback: <a href={"mailto:" + email}>{email}</a>
+          </p>
+          <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/contact">
+            <input type="hidden" name="form-name" value="contact" />
+            <p hidden>
+              <label>Do not fill this in: <input name="bot-field" /></label>
+            </p>
+            <div className="fields">
+              <label>Your name<input name="name" required autoComplete="name" /></label>
+              <label>Your email<input name="email" type="email" required autoComplete="email" /></label>
+              <label>Topic
+                <select name="topic" required>
+                  <option value="calculation">Calculation difference</option>
+                  <option value="tariff">Tariff source</option>
+                  <option value="suggestion">Suggestion</option>
+                  <option value="other">Other</option>
+                </select>
+              </label>
+            </div>
+            <label>Message<textarea name="message" required rows={6} /></label>
+            <button type="submit">Send message</button>
+          </form>
+          <p>
+            After sending, Netlify shows its confirmation page. Site owner:
+            enable email notifications in Netlify under Forms, then Form
+            notifications, for the contact form.
+          </p>
+        </section>
       )}
       {[
         "editorial-policy",
@@ -902,13 +1085,28 @@ export default async function Page({ params }: Props) {
       )}
       {path === "faq" && <FAQ />}
       {path === "sitemap" && (
-        <ul>
-          {Object.entries(pages).map(([k, [name]]) => (
-            <li key={k}>
-              <a href={"/" + k}>{datedTitle(k, name)}</a>
-            </li>
+        <>
+          {(
+            [
+              ["Calculators", ["", "bn", "calculators", ...Object.keys(tools), ...Object.keys(bnToolNames).map((k) => "bn/" + k)]],
+              ["Services", Object.keys(pages).filter((k) => k.startsWith("services"))],
+              ["Guides and blog", ["blog", "blog/page/2", "blog/page/3", "blog/page/4", "blog/page/5", "bn/blog", "energy-tips", "bangladesh-electricity-rates-2026", "faq", ...posts.map((x) => x.path), ...posts.map((x) => "bn/" + x.path)]],
+              ["Company", ["about", "author", "contact", "editorial-policy", "corrections", "methodology", "tariff-sources", "tariff-history"]],
+              ["Legal", ["privacy", "terms", "disclaimer", "sitemap"]],
+            ] as [string, string[]][]
+          ).map(([group, keys]) => (
+            <section key={group}>
+              <h2>{group}</h2>
+              <ul>
+                {keys.map((k) => (
+                  <li key={k}>
+                    <a href={"/" + k}>{datedTitle(k, pages[k][0])}</a>
+                  </li>
+                ))}
+              </ul>
+            </section>
           ))}
-        </ul>
+        </>
       )}
       {!home && !post && (
         <p>

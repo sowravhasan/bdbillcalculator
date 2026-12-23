@@ -1,0 +1,722 @@
+{
+ "business-energy-audit-bangladesh": [
+  [
+   "Separate trading hours from overnight shop use",
+   "Start the audit at the meter, not at the appliance shelf. Photograph the reading when you lock the shutter and again before you open the next morning, noting the exact times in a notebook or phone note. In the worked example the meter moves from 5160 to 5163, so the shop used three units while closed. If similar nights repeat across 26 trading nights, that overnight pattern adds up to 78 units in a month before a single customer walks in. Keep Fridays, public holidays and Eid closures in a separate column, because a longer closed interval is not comparable with an ordinary night. Repeat the pair of readings for at least a week so one unusual night, such as a delivery van charging a battery or a freezer defrosting, does not set the whole plan."
+  ],
+  [
+   "List what stays on after the shutter comes down",
+   "Walk the premises after closing and write down everything still drawing power: display lighting, signboard, refrigerator or deep freezer, CCTV recorder, router, point of sale terminal, ceiling fans left turning, and any water pump on a shared line. Mark each item as essential overnight, needed only during trading, or not needed at all. A freezer holding stock is essential, while decorative lighting inside a closed shop usually is not. Then check the daytime list separately, because fans, lights and refrigeration behave differently when doors open often and customers come and go. This simple split tells you whether savings should come from timers and switching habits, from repairing a fridge door seal, or from replacing equipment that runs badly all day."
+  ],
+  [
+   "Price shop savings from the invoice, not a home tariff",
+   "Before valuing any saving, read the tariff class printed on your electricity invoice and confirm it matches how the premises are actually used. A small shop, workshop or office is commonly billed under a commercial category rather than the residential LT-A class, so pricing shop units at a household rate can misstate every decision. If your bill includes separate lines such as demand related charges or different prices at different times, keep those lines in their own ledger instead of blending them into one average price. A single flat custom rate in a calculator is only a rough shortcut when the invoice truly has one price. When the class on the bill looks wrong for the business, query it with your distribution company using the account details rather than quietly recalculating around it."
+  ],
+  [
+   "Turn audit notes into a closing routine staff can follow",
+   "An audit only saves units when it becomes a routine that survives busy evenings. Turn the findings into a short closing checklist taped near the switchboard: signboard off, display lights off, fans off, freezer door checked shut, router and CCTV left on if security needs them. Give one named person responsibility each night and keep the morning and evening meter photos for the first month so you can see whether overnight use actually falls. Watch the limits of the method too. A shared meter, a landlord submeter, or a pump serving several shops can hide who used what, and seasonal trade around festivals changes refrigeration and lighting hours. Re-run the overnight test when stock, opening hours or equipment change, instead of treating one quiet week as permanent."
+  ]
+ ],
+ "electricity-bill-analysis-guide": [
+  [
+   "Match the meter, dates and units before checking money",
+   "Begin with identity and time, because many bill arguments are really reading problems. Privately confirm that the meter serial number on the invoice matches the meter at your premises, then compare the previous and present reading dates with the number of days billed. In a simple example, a meter moving from 100 to 125 means 25 units were recorded for that period. Check whether the present reading is marked as actual or estimated, and whether last month ended with an estimate that this month corrected. A long billing period, a missed reading, or a meter replaced mid cycle can make one bill look alarming while the daily average is ordinary. Photograph your meter on the same date each month so you have your own record when a reading looks wrong."
+  ],
+  [
+   "Rebuild the bill line by line on a check sheet",
+   "Copy the invoice onto a plain check sheet in the same order the distributor presents it. Enter the units first, then work through the tariff bands that apply to your customer class, because early units and later units may not carry the same price. Add the demand charge using the sanctioned load shown in your contract or bill, and give meter rent or similar fixed lines their own row before tax is applied. Only after that subtotal should VAT and any other percentage based line be added. Keep arrears, late payment amounts and adjustments below the current month subtotal, clearly separated. This order matters: mixing an old balance into the current month makes a normal month look like a sudden price rise and sends you hunting for an appliance fault that may not exist."
+  ],
+  [
+   "Use the first differing line to locate the problem",
+   "When your rebuild disagrees with the printed total, do not start from the final amount and guess. Compare line by line and find the first place where your figure and the bill part company. A mismatch before tax usually points to units, tariff band allocation, sanctioned load or a fixed charge. A difference that appears only at the end more often belongs to VAT treatment, an adjustment, a security deposit entry or a balance carried forward. Write down the exact line, the bill value and your value before contacting DESCO, DPDC, BPDB or your local distributor, and keep the account number and meter photo ready. A precise question about one line gets resolved faster than a general complaint that the bill feels high."
+  ],
+  [
+   "Know what bill analysis cannot prove on its own",
+   "A careful rebuild can show whether the arithmetic follows the readings, but it cannot prove the meter itself is accurate or that every unit was used inside your home. Shared wiring, a faulty appliance cycling at night, a water pump serving neighbours, or an incorrect sanctioned load in the contract can all sit behind a mathematically correct bill. If readings jump while occupancy and appliance use stay steady, record daily meter photos at the same hour and switch off circuits one by one to see whether the meter still moves. Keep copies of corrected bills and complaint references, since an adjustment may appear one or two cycles later. Treat any online calculator as a checking aid, and treat the distributor invoice and contract as the documents that decide a dispute."
+  ]
+ ],
+ "energy-efficient-appliances-bangladesh": [
+  [
+   "Compare annual energy labels on equal sized refrigerators",
+   "When two refrigerators offer similar usable space, the annual energy figure on the label gives a cleaner comparison than the wattage printed on a motor plate. Suppose one model lists 240 kWh a year and another lists 180 kWh a year. Spread evenly, that is about 20 units a month against 15 units a month, a difference of five units every month. Confirm the label belongs to the exact model and capacity on the shop floor, not a smaller sibling in the same brochure, and check whether the figure assumes a particular compartment mix. In Bangladesh showrooms, models with similar outside dimensions can differ inside, so measure shelf space for the pots, bottles and frozen items your family actually stores before trusting the label comparison."
+  ],
+  [
+   "Add each fridge to the same household baseline",
+   "Five units saved does not always carry the same value, because the price of those units depends on where your household total sits in the tariff bands. Add the first refrigerator monthly figure to your existing baseline consumption, then add the second model figure to that same baseline, keeping every other appliance unchanged. The difference between the two complete estimates is the monthly saving you should use, rather than pricing five units at the cheapest band by habit. This matters in homes already running fans, lights, a television and perhaps an air conditioner through a Dhaka summer, where the refrigerator units sit on top of a large total. Use a recent normal month as the baseline, not a festival month with guests or a month when the family travelled."
+  ],
+  [
+   "Work out payback from the price premium you actually face",
+   "Once the monthly difference is known, divide the extra purchase price of the efficient model by that monthly saving to estimate how many months the premium takes to recover. Use the full delivered price difference, including any delivery, stabiliser or installation cost that only one option needs, and subtract any genuine trade in value for the old appliance. If the payback stretches beyond the period you expect to keep the refrigerator, the cheaper model may be the sensible buy even though it uses more units. Also weigh service support in your district, spare part availability and warranty terms, because a repair trip or a failed compressor can erase years of small monthly savings. Efficiency is one part of value, not the whole purchase."
+  ],
+  [
+   "Watch capacity traps and real kitchen conditions",
+   "The comparison breaks down when the efficient model is too small for the household. If buying it means keeping the old refrigerator running in another room for overflow, total consumption can rise instead of fall. Real kitchens also differ from label test conditions: frequent door opening during cooking, hot food placed straight inside, a worn door gasket, dust on condenser coils and a fridge pushed tight against a warm wall all add running time. Voltage fluctuation and long load shedding periods, followed by recovery cooling when power returns, can move actual use away from the label. After purchase, compare meter readings across similar weeks and keep the door seal clean and intact. Treat the label as a fair ranking tool between models, not a promise of an exact monthly figure."
+  ]
+ ],
+ "kitchen-energy-efficiency-tips": [
+  [
+   "Count cooking and keep warm time as separate loads",
+   "A rice cooker has two very different appetites, and lumping them together hides the easiest saving. In the example, a 700 W cooking phase running for one hour a day uses 21 units over 30 days. Keeping the rice warm for four further hours at an average of 60 W adds another 7.2 units, taking the monthly total to 28.2 units. The warm phase looks small beside the cooking element, yet long holding hours quietly add about a third again. Note when cooking finishes and when the family actually eats, because rice ready at noon but served in the evening carries hours of holding that a later start would avoid. A plug in energy meter, if available, shows whether your model cycles its heater or draws steadily."
+  ],
+  [
+   "Match batch size and timing to the meal",
+   "Cook the amount the household will eat at that meal where practical, since heating a large pot of water and rice for a small serving wastes both cooking and holding energy. Measure rice and water consistently so the cooker finishes cleanly instead of running extra minutes to drive off excess water. If family members eat at different times, compare one full batch held warm against a smaller second batch cooked fresh, counting complete cycles rather than guessing from the switch position. Two short batches can share similar cooking minutes yet have very different holding periods, so the diary matters more than the recipe. Keep the lid closed while cooking, wipe spills from the heating plate, and avoid using the warm setting as all day storage for food safety as well as cost."
+  ],
+  [
+   "Use lids, soaking and the right vessel elsewhere too",
+   "The same thinking applies across a Bangladeshi kitchen. Lids on pots, matching pan size to the burner or induction zone, and bringing only the water you need to the boil all cut wasted heat. Soaking lentils and some grains before cooking can shorten stove time, while a pressure cooker suits dishes that would otherwise simmer for long periods, provided seals and valves are maintained. Reheating a single portion in a microwave or small pan usually beats heating a large oven or a full pot, and an electric kettle should be filled for the cups being made, not to the brim out of habit. Where gas supply is weak or LPG is used, compare fuels honestly per meal instead of assuming electric cooking is always dearer or always cheaper."
+  ],
+  [
+   "Measure your own cooker before trusting nameplate maths",
+   "Nameplate wattage describes the heating element at full power, not necessarily the average draw across a whole cycle. Thermostats cycle, voltage varies, rice quantity changes cooking time, and the warm setting on one model may behave nothing like another. That is why the 60 W warm figure in the example is stated as an average to measure, not a universal value. Log a normal week of cooking and holding hours, including Friday meals and guest days separately, then recalculate with your own times. If you cannot measure watts directly, meter readings taken before and after a cooking session, with other large loads off, give a rough check. Small kitchen savings are real but modest, so judge them beside bigger loads like air conditioning and refrigeration before buying new gadgets."
+  ]
+ ],
+ "load-shedding-management-guide": [
+  [
+   "Separate energy delivered from energy drawn from the wall",
+   "An IPS system does not create free electricity, and honest planning starts by separating what appliances receive from what the wall socket supplies. Suppose your backup setup delivers 400 Wh to lights, fans and a router each day. Across a month that is 12 kWh of useful energy during outages. At an assumed round trip efficiency of 80 percent, recharging draws about 15 units from the grid, so roughly three units are lost in charging, battery storage and inversion. If those same devices would have run on grid power anyway, the extra cost of backup is mainly that loss, not the full 15 units. Keep this distinction in mind when a bill rises after a month of frequent cuts, because part of the increase is shifted consumption rather than new consumption."
+  ],
+  [
+   "Choose priority loads before the next outage",
+   "Decide in daylight which circuits truly need backup: usually a few lights, ceiling fans, the router, phone charging and perhaps a television for news. Heavy loads such as air conditioners, water heaters, irons and large pumps drain a household battery quickly and may overload a small inverter, so they belong off the backup line unless the system was sized for them. Label the backup switchboard clearly so family members do not plug a kettle into an IPS socket during a cut. Stagger fan speeds and switch off empty rooms to stretch runtime, and keep a torch handy so lights are not left burning in unused corners. A written priority list also helps an electrician wire the backup circuit safely instead of relying on extension leads across the flat."
+  ],
+  [
+   "Keep an outage diary that makes comparisons fair",
+   "Record each outage with its start and finish time, which loads ran, and whether the battery fully recharged before the next cut. Note the battery indicator level at the start and end of the day, because a day that begins with a full battery and ends nearly empty is not comparable with a day that starts and ends at the same level. This diary shows whether short evening cuts or long afternoon outages drive your charging units, and whether runtime is shrinking over months as the battery ages. In many Bangladeshi homes the pattern changes with season and local feeder conditions, so a single bad week should not trigger a bigger battery purchase. Review a month of notes first, then decide whether the problem is capacity, load choice or charging time."
+  ],
+  [
+   "Respect battery ageing, ventilation and wiring limits",
+   "Usable capacity falls as batteries age, and deep discharge shortens life further, so nameplate storage overstates what an older system will deliver. Lead acid batteries need ventilation, secure terminals and periodic checks by someone competent, while lithium systems need their matched charger and protection settings left alone. Never back feed a household circuit through a plug, and have changeover wiring checked by a qualified electrician, especially in rented flats where earlier tenants may have modified the board. Efficiency also varies with load size and temperature, so the 80 percent figure here is a planning assumption, not a guarantee. If runtime collapses suddenly, test the battery and charger before blaming the electricity bill or buying a larger inverter."
+  ]
+ ],
+ "reduce-electricity-bill-bangladesh-40-percent": [
+  [
+   "Turn a percentage target into units you must remove",
+   "A 40 percent cut sounds simple until it is translated into units. Dropping from 250 units to 150 units means removing 100 units every month, not finding a few casual savings. Test each idea against that gap with honest arithmetic. Five lamps each saving 40 W for five hours a day remove only about 30 units in a month, leaving 70 units still to find from another measured change. That single check prevents a common disappointment: replacing bulbs, feeling virtuous, and then seeing a bill that barely moved. List your largest loads first, usually cooling, refrigeration, water heating, pumping and long fan hours, and estimate how many units each can realistically give up without harming health, food storage or work."
+  ],
+  [
+   "Remember fixed charges and tariff bands bend the result",
+   "Even if units fall by exactly 40 percent, the money bill may not. Fixed lines such as demand charge and meter rent can stay the same, and VAT applies to a smaller subtotal rather than disappearing. Tariff bands add another twist: the units you remove are usually the most expensive ones at the top of your consumption, which can help the cash saving, while fixed charges pull the percentage back down. The only fair test is to estimate the complete bill at the old usage and the complete bill at the new usage, using the same tariff class and sanctioned load. Set your household target in both units and money after that comparison, so nobody promises a cash figure the bill structure cannot deliver."
+  ],
+  [
+   "Hunt the remaining units in hours, not just wattage",
+   "Most large savings come from hours of use rather than nameplate watts alone. A fan running in an empty room, an air conditioner cooling through the afternoon for nobody, a geyser heating long before bathing time, or a pump filling an already full tank all burn units quietly. Walk through a normal weekday and a Friday separately, noting when each big appliance starts and stops, and who actually benefits from it. Timers, door closing habits, thermostat settings and repairing a leaking tank float valve often remove more units than buying a new gadget. Involve the whole family, including anyone who works or studies at home, because a plan that depends on one person policing every switch usually collapses within a fortnight."
+  ],
+  [
+   "Check comfort, rebound and one off months before claiming success",
+   "Judge the result across comparable months, not one lucky bill. Guests leaving, cooler weather, a shorter reading period or a family trip can fake a 40 percent success, while a heatwave or Ramadan schedule can hide genuine progress. Watch for rebound too: money saved on lighting sometimes gets spent on longer air conditioner hours, which may be a fair comfort choice but should be counted honestly. Protect essentials while cutting, especially refrigeration for food and medicine, ventilation during extreme heat, and lighting for safe movement at night. If the measured gap cannot reach 100 units without real hardship, set a smaller target you can hold, such as a steady reduction in daily average, and revisit bigger equipment changes when appliances genuinely need replacement."
+  ]
+ ],
+ "seasonal-energy-management-bangladesh": [
+  [
+   "Compare daily averages before comparing monthly bills",
+   "Monthly totals mislead when reading periods differ, so convert every bill to units per day before drawing seasonal conclusions. A 28 day period using 280 units and a 31 day period using 310 units both average ten units daily, even though the second bill looks larger. Note the reading dates from each invoice rather than assuming calendar months, and mark estimated readings so they do not distort the pattern. Keep the actual monthly units for billing checks, but use the daily average for behaviour comparisons. This one habit stops a family from blaming a new appliance for what is really three extra days, and it also reveals genuine summer growth that a short reading period might hide."
+  ],
+  [
+   "Track occupancy and cooling hours beside the weather",
+   "Bangladesh seasons change more than temperature. Summer brings longer fan and air conditioner hours, monsoon humidity keeps fans running and slows clothes drying, and winter may add a geyser or room heater while cooling disappears. School holidays, guests, Eid travel and work from home days change how many people are in the flat and which rooms are used. Add two simple columns to your bill notebook: roughly how many people were home most days, and how many hours cooling ran on a typical day. After normalising for days, compare those columns before concluding that an appliance is faulty. A spare room occupied by relatives for a month is a real load, not a meter error."
+  ],
+  [
+   "Plan each season with its own checklist",
+   "Before summer, clean air conditioner filters, check door seals, service fans that wobble or hum, and shade sun facing windows where curtains or external shading are practical. During monsoon, watch for damp related problems, keep electrical fittings dry, and avoid running a dryer or extra fan for hours when clothes can finish under a ceiling fan already serving the room. In winter, set geyser timing around bathing instead of heating water all day, and check that unused air conditioners are not left in standby across several rooms. Seasonal planning works best as a short review at each change of weather, using last year daily averages as a starting point and adjusting for new appliances or changed occupancy."
+  ],
+  [
+   "Forecast next season as a range, not a promise",
+   "To estimate next summer, start from the daily average of a similarly occupied hot week or month, then show a range for milder and hotter spells instead of one exact figure. A winter average will miss most cooling use, and a single extreme heatwave week will overstate a normal month. Tariff changes, a new baby, a home office, or an added freezer can all move the baseline between years, so state those assumptions beside the forecast. If actual use lands outside the range, check reading dates and occupancy first, then appliance health. Seasonal management is about fewer surprises and earlier maintenance, not about predicting the weather or guaranteeing a particular bill."
+  ]
+ ],
+ "smart-ac-usage-bangladesh-summer": [
+  [
+   "Measure a hot night instead of trusting the tonnage label",
+   "Air conditioner cost depends on how hard the machine works through the night, not only on its size rating. At a measured average of 900 W for eight hours each night, a 30 night month uses 216 units for that one room. That average already reflects the compressor speeding up, slowing down or cycling as the room reaches the set temperature, which is why inverter models need measured averages rather than a single nameplate figure. Read the meter before bed and again in the morning, noting what else ran overnight such as fans, lights or a refrigerator, and repeat across several similar nights. One unusually humid night after a day of load shedding will not represent the whole summer."
+  ],
+  [
+   "Trim the easiest cooling hours first",
+   "The cheapest cooling hour is the one nobody needs. If two of those eight hours could run at an average of 300 W instead, through a higher set temperature, fan only mode after the room is cool, or a timer that stops cooling before dawn, the month saves about 36 units and falls to 180 units for the room. Try raising the set point by one degree and using a ceiling fan to move air, since moving air often feels comfortable at a warmer setting. Close doors to unused rooms, draw curtains against afternoon sun, and avoid cooking heat drifting into the bedroom before bedtime. Small changes repeated nightly beat a heroic single night of discomfort that nobody will repeat."
+  ],
+  [
+   "Compare occupied rooms and similar outdoor conditions",
+   "Whole home comparisons go wrong when occupancy changes. A guest room that stayed empty all month makes total use look efficient, while relatives visiting during a heatwave make the same habits look wasteful. Record nights used for each air conditioner alongside the temperature setting, and compare nights with similar outdoor conditions where you can. Note load shedding too, because a room that reheats during a cut needs extra work when power returns, and a pre cooled room may coast through a short outage with the fan running. In top floor flats, roof heat can keep ceilings warm long after sunset, so two identical machines in one building may honestly use different amounts."
+  ],
+  [
+   "Maintain the machine and respect its limits",
+   "Clean or wash filters as the manufacturer directs, keep the outdoor unit free of dust and blocked airflow, and check that condensate drains instead of leaking into the wall. A machine that ices up, trips repeatedly, or cannot reach the set temperature needs a technician rather than longer hours at a colder setting. Sealing gaps around doors and windows helps, but do not block ventilation the room needs, and be cautious with stabiliser or wiring changes unless a qualified electrician checks the load. Smart features and apps can schedule and report usage, yet their estimates still need checking against meter readings. Comfort and sleep quality count in the decision, especially for elderly family members and infants during extreme heat."
+  ]
+ ],
+ "smart-home-technology-bangladesh": [
+  [
+   "Subtract the controller appetite from the standby saving",
+   "A smart plug only saves energy if the load it removes is bigger than the electronics it adds. Avoiding a 10 W standby load for 12 hours a day saves 3.6 units a month. A controller drawing 1 W around the clock uses 0.72 units in the same month, leaving a net reduction of 2.88 units before any hub consumption is counted. That is still a saving, but far smaller than the headline standby figure suggests. Measure the standby load where possible, because many modern televisions and chargers draw far less than older equipment, while set top boxes, game consoles and some audio gear can draw more. If the avoided load is tiny, a plain switched extension board may do the same job with no controller appetite at all."
+  ],
+  [
+   "Count shared hubs once and decide what question you are asking",
+   "Hub accounting changes the answer, so be clear about the decision. If a hub already runs for other reasons and you are adding one plug, an incremental decision should include only the new plug consumption. If you are reviewing the whole smart home system, count the shared hub once across all the devices it serves, not once per plug. The same logic applies to a router that must stay on for work, study or security cameras: do not charge its full consumption to a single smart bulb. Write the boundary down before comparing options, because moving the boundary after seeing the result is how small savings get exaggerated. Honest accounting often favours automating a few genuinely wasteful loads over wiring every socket in the flat."
+  ],
+  [
+   "Automate schedules that people actually forget",
+   "The best candidates are loads with a predictable pattern and a history of being left on: a water pump that should stop when the tank is full, a geyser needed only before morning baths, decorative lighting, or a television corner that idles after everyone sleeps. Compare the automated schedule against realistic manual switching, not against a perfect family that never forgets. If someone already switches the board off every night, automation adds convenience but little energy saving. Set schedules with load shedding in mind, so devices do not all restart at once when power returns, and check what state each plug returns to after an outage. Test the routine for a week while someone is home before trusting it during travel."
+  ],
+  [
+   "Keep safety, security and low load measurement in view",
+   "Never put a refrigerator, medical device, security recorder or other essential load on a schedule that can cut it unexpectedly, and check the plug rating before connecting pumps, heaters or air conditioners. Cheap energy monitors can be inaccurate at very low standby loads, so treat a reading near the bottom of the range as approximate and repeat it across days. Account security matters too: use strong passwords for control apps, update firmware, and think about who else in the household can switch devices remotely. In rented homes, confirm that wiring changes are allowed and reversible. Smart technology earns its place when it removes measured waste reliably, not when it adds dashboards to a bill problem caused by cooling hours."
+  ]
+ ],
+ "solar-panel-guide-bangladesh-homes": [
+  [
+   "Split solar generation into self use and export",
+   "Rooftop solar economics depend on when your home uses electricity, not only on how much the panels generate. Assume a system produces 150 units in a month and the household directly uses 90 of them during daylight. A home that imported 300 units before installation might then import about 210 units, while the remaining 60 generated units need separate export or storage accounting. Those exported units are not automatically worth the same as units you avoid buying, because credit terms depend on your net metering arrangement with the distribution company. Ask any installer to show generation, direct use and export as three separate lines, and compare those hours with your own daytime meter readings before believing a single savings figure."
+  ],
+  [
+   "Check the roof, shade and daytime load before sizing",
+   "Walk the roof at different times of day and note shade from neighbouring buildings, water tanks, lift rooms and trees, since a shadow across part of an array can cut output more than families expect. Confirm the structure can carry the mounting, that waterproofing will not be damaged, and that you have the legal right to install if the home is rented or part of a shared building. Then look at daytime demand: washing machines, water pumps, refrigerators, fans and home office equipment can absorb solar power directly, while a home empty all day exports more and self uses less. Shifting flexible loads into sunny hours often improves value without buying a bigger array or a battery."
+  ],
+  [
+   "Get net metering and warranty terms in writing",
+   "Before signing, confirm the approval and metering process with your distribution company and obtain written terms for how exported units are credited, how long credits carry forward, and what happens to excess at settlement. Ask the installer for a monthly generation profile with explicit shading and weather assumptions, rather than one annual promise, because monsoon cloud and winter sun change output across the year. The quotation should separate panels, inverter, mounting, wiring, earthing, metering costs and any battery, with warranty periods for each part and who honours them locally. A battery is a separate decision about backup during load shedding; it does not automatically improve the return on exported solar units."
+  ],
+  [
+   "Plan cleaning, monitoring and honest payback limits",
+   "Dust, bird droppings and monsoon grime reduce output, so agree how panels will be cleaned safely and how often, without anyone climbing a wet roof or scratching the glass. Use the inverter monitoring to compare monthly generation with the installer profile, and investigate sudden drops that may signal shading changes, a tripped breaker or a failing connector. Payback estimates move with tariffs, export credit rules, household daytime occupancy and equipment life, so treat any exact year promised in a sales visit with caution. Solar can cut daytime imports substantially for a suitable roof, but it does not remove fixed bill lines, night time demand or the need for safe wiring. Judge it as a long lived home system, not a gadget purchase."
+  ]
+ ],
+ "demand-charge-vat": [
+  [
+   "When the demand line stays still, check the papers first",
+   "A demand amount that stays the same in a month when usage falls is not automatically a meter fault. For many residential connections, that line follows the sanctioned load agreed for the connection, not the number of units consumed. A family that travelled for two weeks may use far fewer units and still see a similar demand line. Before asking for a meter test, find the sanctioned load on the bill and compare it with the connection papers or the load stated by your distributor, whether that is DESCO, DPDC, NESCO, WZPDCL, BREB, or another supplier. If the printed load is higher than the load you believe was approved, that document mismatch is the first thing to raise, with copies kept safely."
+  ],
+  [
+   "Rebuild the total in the order the bill presents it",
+   "Use the calculator with your own figures and keep each line separate. In the reference example, two sanctioned kilowatts give a demand amount equal to twice the listed demand rate. Add meter rent and the energy subtotal, then apply the stated tax percentage to the taxable base. Comparing a 100 unit month with a 200 unit month under the same sanctioned load shows which lines move with consumption and which do not. The energy line should change because more units are priced, and tax should move if its base includes that energy. The demand line should not move merely because the month was busier, unless the sanctioned load or the applicable rate changed. Writing the lines in a column makes an unexpected jump easier to locate than staring at the final payable amount."
+  ],
+  [
+   "Work backwards from the printed VAT amount",
+   "If the VAT amount looks wrong, divide the printed VAT by its rate expressed as a fraction. For a 5 percent rate, that means dividing by 0.05, which gives the base the bill appears to have used. Compare that implied base with the sum of the lines you expected to be taxable. If the implied base is smaller, look for rent, credits, exempt items, or an adjustment that was kept outside the tax calculation. If it is larger, look for an older balance or another charge that may have been included. Keep each adjustment separate until the distributor confirms which lines are taxable for your account. Do not force the figures to match by quietly changing the energy subtotal, because that hides the real question and makes the next bill harder to check."
+  ],
+  [
+   "What this check cannot prove",
+   "Rebuilding a bill can show that the arithmetic is consistent, but it cannot prove that the sanctioned load is correct for your home, that the meter recorded accurately, or that an adjustment was justified. A small flat with a large sanctioned load may be paying for capacity it never uses, while a home that added air conditioning, a pump, and other heavy loads may need the load reviewed through the proper process rather than by informal wiring changes. Keep identifying information, such as account and meter numbers, in official private channels when you contact the distributor. Send a clear line by line comparison, the reading dates, and the specific line you are questioning. That gives the office something testable to answer, instead of a general complaint that the total feels high."
+  ]
+ ],
+ "hundred-unit-budget": [
+  [
+   "Why a fixed allowance per hundred units breaks down",
+   "Many households budget electricity as if every block of 100 units costs roughly the same. That shortcut fails once cooling, extra fans, a water pump, or longer fridge running time pushes a Bangladeshi home into higher bands. The first 100 units sit in lower priced slices, while units between 400 and 500 sit in a much higher slice. The money needed for the fifth hundred is therefore not a repeat of the money needed for the first hundred. A cash ladder, built from checkpoints at 100, 200, 300, 400, and 500 units, shows this clearly. Each row is an energy subtotal for that quantity, and the gap between two rows is the cost of that next block of units."
+  ],
+  [
+   "Build the ladder for one account, not for a generic home",
+   "Choose the sanctioned load and meter rent that match your own connection, then keep both unchanged while you move from 100 units to 500 units in the calculator. Holding those lines constant isolates the effect of consumption, which is what a budget ladder is meant to show. Read the result as a set of landing places rather than as a prediction. If a normal month without air conditioning lands near one checkpoint and a hot month lands near the next, you can see how much extra cash to keep ready before the bill arrives or before a prepaid balance runs low. Tenants who share a building meter should agree in advance how the ladder will be split, because the slab effect belongs to the whole meter, not neatly to each room."
+  ],
+  [
+   "Turn the ladder into a monthly buffer",
+   "Start from actual readings rather than from last year memory. Take a normal week, note the meter at the start and end, and work out units per day. Then estimate a high use week, such as a week with guests, extra laundry, a pump running more often, or an air conditioner used through the night. Add only the excess of that high use week above a normal week to your expected monthly consumption, then price the adjusted total on the ladder. This keeps the buffer tied to your own home instead of to a guessed percentage. For prepaid supply, the same buffer tells you whether one recharge will comfortably cover the month or whether a second smaller recharge should be planned before the balance gets low during a holiday or a period of load shedding recovery."
+  ],
+  [
+   "Limits to keep in mind before relying on the ladder",
+   "A ladder is a planning tool, not a promise from the distributor. Reading periods can be longer or shorter than a calendar month, a corrected bill can move units between periods, and arrears or adjustments can make the amount payable differ from the energy subtotal you budgeted for. Demand charge can also change if the sanctioned load changes, and meter rent depends on the arrangement for your connection. Weather in Bangladesh varies sharply between the cooler months and the hot, humid season, so a ladder built from winter readings will not describe a summer month unless you add a realistic high use allowance. Rebuild the ladder when your tariff category, sanctioned load, or household size changes, and compare it with two or three real bills before treating any row as your normal month."
+  ]
+ ],
+ "lifeline-threshold": [
+  [
+   "Start with eligibility, not with an average price",
+   "For a small residential connection in Bangladesh, the first question is not what one extra unit costs in isolation. The first question is whether the month still qualifies for the lifeline row. At 50 units, an eligible home prices those units on the lifeline basis shown in the calculator. At 51 units, the regular first band covers all 51 units, including the first 50. That is why a household in a one room flat, a small family home outside a city, or a lightly used village connection can see a jump that feels larger than one unit should cause. The extra unit did not only add itself. It also changed the row used for every unit already consumed during that billing month."
+  ],
+  [
+   "Compare 50 to 51, then compare 51 to 52",
+   "Use the calculator twice and keep the two comparisons separate. First, price 50 units and then 51 units with the same sanctioned load and the same meter rent. The difference between those two results is the boundary effect, because the pricing row for the whole month has changed. Next, price 51 units and then 52 units, again changing nothing else. That second difference is much closer to the cost of one additional regular unit, plus tax on that added amount where tax applies. Mixing the two comparisons leads to a common mistake: dividing the 50 to 51 jump by one and then assuming every later unit will cost the same high amount. It will not, unless another boundary or charge changes."
+  ],
+  [
+   "What to check before you try to stay under the line",
+   "Read the meter on a fixed day each week and write the reading down with the date, rather than guessing from appliance use. In the last week of the billing period, divide the units remaining before 50 by the days remaining, so you know whether normal lighting, fans, phone charging, a router, and refrigeration can fit. Check the sanctioned load on the bill separately, because crossing or not crossing 50 does not by itself change that line. The brief example notes that at 2 kW the published demand rate gives 84 taka on either side of the boundary, unless you have a documented exception from your distributor. Meter rent, arrears, and adjustments also sit outside the lifeline decision and should be checked line by line."
+  ],
+  [
+   "Limits of this way of planning",
+   "Staying at or below 50 units is only useful if the connection is actually eligible for lifeline treatment and the reading period matches the period on the bill. A longer reading interval, a corrected previous reading, a shared meter, or consumption recorded after a meter change can push a normally small home over the line even when daily habits did not change. Do not unplug essential equipment or leave food to spoil in a fridge just to chase the boundary, because the saving belongs to one month while the loss can be immediate. If your bill shows 51 units but your own dated readings suggest 50 or fewer, keep the readings, photograph the meter display if it is safe to do so, and ask the distributor to explain the opening reading, closing reading, and number of days. The calculator can model the boundary, but it cannot settle a disputed reading."
+  ]
+ ],
+ "meter-reading-multiplier": [
+  [
+   "A difference and a billed quantity can both be correct",
+   "Sometimes the subtraction on a meter looks simple, yet the billed quantity is larger. Before assuming an error, look for a printed multiplication factor on the bill or meter documents. Some metering arrangements record consumption in a scaled way, so the displayed difference must be multiplied by a confirmed factor to obtain billed units. In the example used here, readings of 8,112 and 8,177 differ by 65. With a confirmed multiplier of two, the billed quantity becomes 130 units. Both numbers can be correct at the same time: 65 is the movement on the display, and 130 is the quantity after the factor is applied. The important word is confirmed. A factor guessed from the size of the bill is not evidence."
+  ],
+  [
+   "Check whether the display is already scaled",
+   "The opposite mistake is just as costly. If the displayed value is already scaled, multiplying again doubles the estimate and can push a home into higher slab slices on paper. Look at the meter face, the bill format, and any installation document you were given, and check whether a multiplier, CT ratio, or similar factor is printed for your account. Compare a normal month with the calculator by pricing the unmultiplied difference and the multiplied quantity separately, then see which one matches the energy lines on the bill. For most small residential connections in Bangladesh, do not assume a multiplier exists just because a neighbour with a larger connection has one. Larger loads and different metering arrangements can be treated differently, and copying another building method can create the very error you are trying to find."
+  ],
+  [
+   "Handle meter replacement as two separate intervals",
+   "A replacement month needs extra care. Use the final reading of the old meter and the opening reading of the new meter as separate endpoints. Calculate the consumption for the old meter interval, apply any confirmed factor that belonged to that interval, then calculate the new meter interval on its own terms. Add the two measured intervals before pricing the month in the calculator. Do not subtract the new meter opening reading from the old meter final reading as if they were one continuous display, because the two devices may start from different values. Keep the replacement date, both meter numbers if they are shown on your documents, and any slip given by the field team. Those details matter if the first bill after replacement combines a part period, an estimate, or a correction."
+  ],
+  [
+   "Limits and questions to ask the distributor",
+   "This method explains arithmetic, but it cannot confirm that the correct factor was assigned to your connection or that the meter was configured properly. If the bill shows a multiplier you have never seen before, ask when it was applied, what document supports it, and whether earlier bills used the same factor. If the factor changed, ask whether past bills will be corrected and how that correction will appear. Keep identifying details in official private channels, and send reading dates with the opening and closing values for each interval. Avoid relying on a photograph of a neighbour meter or a social media post about multipliers, because the right factor belongs to a specific installation. The calculator can price 65 units and 130 units so you can see the money difference, but only the distributor records can settle which quantity should have been billed."
+  ]
+ ],
+ "one-ton-ac": [
+  [
+   "Capacity is not the same as electricity input",
+   "A one ton air conditioner is described by cooling capacity, but the bill depends on electrical input over time. Two rooms with the same one ton unit can produce very different bills in Bangladesh if one room is shaded and well sealed while the other faces afternoon sun, has a hot roof above it, or is opened frequently. Humidity matters as well, because the unit works to remove moisture as well as heat. That is why a measured night is a better starting point than the tonnage printed in an advertisement. It captures your room, your temperature setting, your fan speed, and the way the compressor actually cycled on that night, instead of assuming the unit drew a fixed amount every minute."
+  ],
+  [
+   "Turn one measured night into a monthly estimate",
+   "Suppose the room uses 4.8 kilowatt hours over a night after accounting for other loads that were also running. Thirty similar nights would add 144 units to the month. That figure is an energy estimate, not yet a money estimate. Price the home without that cooling load and then with it added, so you can see the full effect. In the calculator example, a home at 120 units is compared with the same home at 264 units, which is 120 plus the 144 cooling units. The comparison matters because crossing 200 units places the additional units in higher slab slices. The air conditioner therefore costs more than a simple average price per unit would suggest when it pushes the household across a boundary."
+  ],
+  [
+   "Measure in a way you can repeat",
+   "Choose a representative night rather than the coolest night of the month. Note the meter reading and time when cooling starts, note them again when it stops, and list other loads that ran in between, such as a fridge, fans, lights, a pump, or a television. If those other loads are hard to separate, repeat the measurement over several nights and look at the pattern instead of trusting one result. Record the temperature setting and whether the door and windows stayed closed. A week of readings, including a weekend if routines differ, gives a better basis for the next bill than a single night. You can also use the rated input for an explicit constant power scenario, but label it as a scenario and compare it with actual runtime before budgeting around it."
+  ],
+  [
+   "Limits before you promise yourself a fixed AC budget",
+   "A measured night can still mislead if the weather turns hotter, guests arrive, the filter is dirty, refrigerant or installation problems reduce performance, or the room is used for longer hours during holidays. Load shedding and voltage problems can also change running patterns in ways a simple monthly multiplication will not capture. Servicing, cleaning filters, sealing obvious gaps, using curtains against direct sun, and choosing a sensible temperature setting can help comfort and efficiency, but this guide cannot promise a specific saving for your room. If the unit trips breakers, smells of burning, leaks water onto electrical fittings, or makes unusual noises, switch it off and seek qualified help. Use the 120 and 264 unit comparison to plan cash, then check the real meter weekly so the month does not surprise you."
+  ]
+ ],
+ "prepaid-first-recharge": [
+  [
+   "The deposit is not the same as the energy credit",
+   "A first prepaid recharge often surprises new users in Bangladesh because the amount paid and the credit that appears for energy are different numbers. The deposit may have to cover tax, monthly charges that are due, and only then leave a balance that can be converted into usable credit after any rebate that applies. If outstanding monthly charges from an earlier period are settled from that first recharge, the usable credit can look much smaller than expected even though the payment was accepted in full. Keep the vend receipt, the payment confirmation from the bank or mobile financial service, and a photograph of the meter balance if you can take one safely. Those three records let you reconcile the transaction instead of relying on memory."
+  ],
+  [
+   "Follow the deduction order in the worked example",
+   "The example in this guide starts with a VAT inclusive deposit of 1,000 taka at 5 percent. Because the tax is already inside the deposit, you extract it as 1,000 multiplied by 5 and divided by 105, rather than adding 5 percent on top of 1,000. With a sanctioned load of two kilowatts and illustrative meter rent of 40 taka, the example then subtracts a further 124 taka for those monthly lines. Only after those deductions do you apply the rebate to the remaining balance, in the order shown by the calculator. Compare each deduction with the vend receipt line by line. If a line on the receipt has a name you do not recognise, note the exact wording and amount before asking the distributor or vending agent to explain it."
+  ],
+  [
+   "Why the next top up may look completely different",
+   "A second recharge in the same month can produce more usable credit from the same deposit, simply because the monthly charges have already been settled. The opposite can also happen if a new month has started, if several months were missing, or if emergency credit taken earlier is being recovered. Look for evidence of settled monthly charges on the receipt before assuming the meter or the vending system made a mistake. In the Recharge tool, mark monthly charges as paid only when that settlement is confirmed, otherwise the model will flatter the next top up. Check emergency credit recovery separately from ordinary monthly charges, and check missing months separately again, because each one explains a different pattern and each one needs different evidence if you raise a query."
+  ],
+  [
+   "Limits of reconciling from the receipt alone",
+   "A receipt can show what was deducted, but it may not show why an older charge existed, whether a previous postpaid balance was transferred, or whether a correction is still pending. The illustrative rent in the example may not match your connection, and your sanctioned load may be different from two kilowatts, so do not treat the example deductions as your own entitlement. Rates, rebate treatment, and vending arrangements should be checked against the information provided by your distributor for your account. If the credit added to the meter does not match the receipt after allowing time for the token or vend to be applied, record the meter number, the time of payment, and the balance before and after. Share those details through the official support channel, and keep the original receipt until the balance and the following recharge both make sense."
+  ]
+ ],
+ "prepaid-versus-postpaid": [
+  [
+   "Compare charges for the same dates, not piles of receipts",
+   "A stack of prepaid recharge slips measures deposits made on particular days. A postpaid bill measures charges for a dated reading interval. Putting those two piles side by side without adjusting for balances gives a misleading answer, especially at the end of a month. A large recharge made on the last evening can make prepaid spending look high even though most of that credit will be used next month. A month with no recharge can look cheap even though the home lived on credit bought earlier. For a fair comparison in Bangladesh, choose one complete period, note the opening and closing prepaid balance, and compare the energy actually debited during those dates with a postpaid style calculation for the same consumption."
+  ],
+  [
+   "Use opening credit, net credits, and closing credit",
+   "Start with the credit balance at the beginning of the period. Add the net vend credits that were actually added during the period, meaning the usable credit after deductions taken during vending, not the gross deposits. Then subtract the closing credit balance at the end of the period. The result is the credit consumed in that interval. Keep fees or charges already taken during vending outside that particular result, and record them separately if you want a full cash comparison. Next, compare the energy debit with the change in the meter reading for the same dates. If the units debited and the units shown by the meter move together, the comparison is grounded. If they drift apart, check reading times, emergency credit, and whether a recharge was applied after you recorded the closing balance."
+  ],
+  [
+   "Watch the boundary at 150 and 151 units",
+   "The calculator comparison around 150 and 151 units is a reminder to keep consumption identical when you compare payment methods. A difference of one unit can change the energy subtotal slightly, and it can also move part of the month into a different slab slice. That is a consumption effect, not proof that prepaid or postpaid supply is cheaper. To compare methods, hold the units, sanctioned load, meter rent, and dates constant, then list the cash timing separately. Prepaid supply asks for money before use and can settle monthly charges at vending time. Postpaid supply asks for money after the reading period and can include arrears or adjustments on the bill. The timing difference matters for household cash flow, but it should not be confused with a difference in the price of the same units."
+  ],
+  [
+   "Limits that can still distort the comparison",
+   "Even a careful reconciliation has limits. Prepaid balances may be shown in taka, in units, or in a form that needs conversion, and the display may update at a different moment from your reading. Postpaid bills can include a corrected earlier reading, which moves consumption between periods and spoils a one month comparison. Shared meters, sub meters in rented buildings, and informal arrangements with a landlord can also separate the person who pays from the person who uses the electricity. For a decision about changing connection type, compare at least a few representative months, including a hot month if air conditioning is used, and ask the distributor about eligibility, fees, and process for your account. One quiet month is not enough evidence for a permanent change."
+  ]
+ ],
+ "residential-slab-calculation": [
+  [
+   "Draw the line after unit 75",
+   "Progressive slabs price a month in slices. Once a residential home in Bangladesh goes above 75 units, the bill should not apply the second band price to the whole quantity. Imagine a line drawn after unit 75 on a strip of paper. Every unit to the left of that line belongs to the first regular band. Unit 76, the first unit to the right of the line, belongs to the next band. A bill for 76 units therefore has two energy lines, one for 75 units and one for 1 unit. Applying the higher second price to all 76 units would overstate the energy subtotal, even though the total quantity of 76 would still be correct."
+  ],
+  [
+   "Repeat the same slicing at each boundary",
+   "The same method continues as consumption rises. The boundaries named in this guide are 75, 200, 300, 400, and 600 units. For any monthly total, fill the first band up to its limit, then put only the additional units into the next band, and continue until no units remain. For example, a total between 201 and 300 units fills the bands up to 200 completely and places only the amount above 200 in the following band. It does not restart the count, and it does not move the first 200 units into the higher band. This is the key difference from the lifeline boundary at 50 units, where eligibility for the starting row can change. Above that point, think in slices rather than in a single price for the whole month."
+  ],
+  [
+   "A practical check you can do on paper",
+   "Write your monthly units at the top of a page, then subtract each full band in order and note what remains. Check that the slices add back to the original total before you look at any money amount. If the slices add to more than the metered quantity, a band has been counted twice. If they add to less, some units have been dropped. Only after the unit slices reconcile should you compare the energy subtotal in the calculator, because demand charge, meter rent, tax, rebate where it applies, and any arrears are separate lines. For prepaid users, use accumulated consumption in the billing month for this model. A top up payment by itself does not establish a new billing period, so restarting the first slab after every recharge would understate the slice that belongs in a higher band."
+  ],
+  [
+   "Where the slice method can mislead",
+   "The slice method assumes one residential account, one billing period, and the slab structure selected in the calculator. It will not explain a bill that includes a corrected reading, a part month after a new connection, a meter replacement, a shared supply, or charges carried from an earlier period. It also cannot tell you which appliance used the units. A home that crosses 200 units during hot weather in Dhaka or Chattogram may have the same fans and lights as before, with cooling and refrigeration working longer, but the slab calculation alone cannot prove that. Use dated meter readings to see when consumption rose, and use appliance timing only as a supporting estimate. If the printed bill slices do not add to the printed quantity, ask the distributor for the reading dates and the slab breakup rather than adjusting your own arithmetic to match an unexplained total."
+  ]
+ ],
+ "unexpected-bill-increase": [
+  [
+   "Sort the surprise into four possible explanations",
+   "When a bill jumps, resist the urge to blame the meter first. Sort the increase into four explanations and test each one. The reading period may cover more days than usual. Daily use may genuinely have risen. The price applied to the month may have changed because consumption moved into higher slab slices or the lifeline boundary was crossed. Or the amount payable may include an older balance, a correction, or another adjustment. Each explanation calls for different evidence. More days is proved by reading dates. More daily use is proved by dated readings and appliance schedules. A price effect is shown by repricing the same units. An older balance is shown on the bill lines, not by anything happening in the home."
+  ],
+  [
+   "Turn extra units into a daily load you can recognise",
+   "The example in this guide adds 90 extra units over 30 days, which means three extra units each day. That is equivalent to a continuous 125 watt load running all day, or a 1,500 watt load running for two hours a day. Framing the increase this way helps you search in the right places. Ask what changed on a schedule large enough to matter: an air conditioner used longer during a hot spell, a water pump filling a tank more often, a fridge with a damaged door seal running almost constantly, a heater, an oven, guests staying, or a business activity started at home. Small phone chargers are unlikely to explain an increase of this size on their own. Check the largest and longest running loads first, then work down."
+  ],
+  [
+   "Build a small evidence file before contacting the distributor",
+   "Write down the opening reading, closing reading, reading dates, number of days, units billed, and each charge line for the surprising bill and for the previous normal bill. Add your own dated meter readings if you have them, and note any meter replacement, repair visit, or long power cut period you remember. Photograph the meter display only where it is safe and permitted, and keep account and meter numbers private. When you contact the distributor, use the official private support channel for identifying information and send a line by line comparison with redacted figures if you are sharing copies more widely. Ask a specific question, such as which dates the units cover or which line represents an adjustment, rather than asking only why the bill is high."
+  ],
+  [
+   "Limits of a home diagnosis",
+   "A home check can find a plausible load, but it cannot prove meter accuracy, rule out a wiring fault, or explain a correction made in the billing system. Comparing 180 units with 270 units in the calculator shows the money effect of the increase, yet it does not say whether those extra units were really consumed in your home. If readings rise even when the main switch is off and it is safe to test that briefly, or if there are signs of heating, sparking, damaged insulation, or a burning smell, stop investigating yourself and contact the distributor or a qualified electrician through proper channels. Do not open a sealed meter or tamper with supply equipment. Keep paying attention to due dates while a query is open, and ask how a disputed amount should be handled so that a late charge does not add a second problem."
+  ]
+ ],
+ "watts-kwh": [
+  [
+   "Power tells you speed, energy tells you the bill",
+   "Watts describe how fast an appliance uses electricity while it runs. Units on a Bangladesh electricity bill, measured in kilowatt hours, describe how much energy was used over time. Confusing the two makes a powerful kettle look worse than a small device that never switches off. The kettle may draw far more power, but only for minutes. A router, set top box, or similar network device may draw little power, yet it can run through the day and night, including hours when nobody is thinking about it. To compare appliances fairly, always pair the watt rating with the time it actually runs. A nameplate without a schedule is only half an estimate."
+  ],
+  [
+   "Work through the kettle and the always on device",
+   "In the example, a 1,500 watt kettle used for ten minutes per day uses 7.5 units in a 30 day month. The arithmetic is 1,500 watts converted to 1.5 kilowatts, multiplied by ten sixtieths of an hour, multiplied by 30 days. A 15 watt network device left on continuously uses 10.8 units in the same month, because 0.015 kilowatts multiplied by 24 hours and then by 30 days keeps adding up. The small device wins the unwanted contest, not because it is powerful, but because it never rests. This is why switching off standby loads, checking a pump that cycles too often, or noticing a fridge that runs constantly can matter more than worrying about a short burst from a kettle or iron."
+  ],
+  [
+   "Convert minutes before you multiply",
+   "The safest routine is to convert every running time into hours first. Divide minutes by 60, then multiply kilowatts by hours and by the number of days. One hour and thirty minutes is 1.5 hours, not 1.30 hours. Decimal 1.30 represents 78 minutes, so using it for a ninety minute session undercounts every session by twelve minutes. Over a month of daily use, that small slip becomes a visible error. Write the schedule in plain language before calculating, such as twenty minutes twice a day on weekdays only, so that weekends and holidays are not silently included. For appliances that cycle on and off, such as a fridge or air conditioner, running time means compressor or heating time, not simply the hours the switch was left on."
+  ],
+  [
+   "Limits of nameplate arithmetic",
+   "A watt rating is not a measurement. Voltage variation, appliance age, thermostat settings, load size, and how full a kettle or washing machine is can all change real consumption. Some appliances draw a brief surge at start up and then settle lower, while others vary their power continuously. Nameplate arithmetic is best for ranking likely culprits and testing whether a schedule is large enough to explain a bill increase. It is weaker as proof of exact units. For a closer estimate, compare dated meter readings over a period when the appliance is used normally with a period when it is not, keeping other habits as steady as possible. If an appliance is hot, noisy, damaged, or tripping protection devices, treat that as a safety issue first and an energy question second."
+  ]
+ ],
+ "ac-size-comparison": [
+  [
+   "Start with occupied hours, not tonnage alone",
+   "A ton label describes cooling capacity, not the electricity drawn from your meter. In a Dhaka flat, a west facing bedroom on the top floor, a shaded room in Chattogram, and a tin roofed room that heats all afternoon can ask very different work from the same machine. Before comparing sizes, write down the real schedule: when people enter, when the AC starts, the set temperature, fan speed, door openings, and whether cooking or several occupants add heat. Comfort delivered over those occupied hours is the fair basis. A unit that never quite cools the room is not cheaper in any useful sense, while an oversized unit that satisfies the thermostat quickly may still use more during pull down."
+  ],
+  [
+   "Make every quote answer the same questions",
+   "Ask each seller or installer to state the electrical input range, not only the tonnage and a star or efficiency claim. Ask what room size, ceiling height, sun exposure, occupancy, and set temperature sit behind any running cost estimate. In Bangladesh, also ask how the model behaves after load shedding when power returns to a warm room, and whether a stabiliser or extra wiring is being assumed. Note pipe length, outdoor unit placement, and drainage, because a cramped balcony with poor airflow is not the same test condition as an open roof. Reject a comparison where one quote assumes six quiet night hours and another assumes a full family evening with doors opening."
+  ],
+  [
+   "Work through the units before pricing them",
+   "Suppose three suitable options, measured or credibly estimated for your room, average 1.0, 1.1, and 1.3 kilowatts over six occupied hours a night. Over 30 nights the arithmetic is 180, 198, and 234 units. The middle option uses 18 more units than the first, and the third uses 54 more than the first. Those inputs are illustrations, not values you can assign to a particular tonnage. Once you have a unit gap you trust, price only that gap using the marginal rate that applies on your own bill or prepaid meter history. Pricing the whole household bill again would mix in the fridge, lights, and fans."
+  ],
+  [
+   "Know where this comparison can mislead",
+   "Monsoon humidity, dirty filters, low voltage in the evening, refrigerant problems, and a leaking door seal can all change the average draw after purchase. A short showroom test cannot capture a bedroom that stays closed all night or a drawing room opened for Eid guests. Hardwired ACs also make plug in measurement awkward, so do not open wiring yourself; use meter readings over comparable nights or ask a qualified electrician. Keep at least a week of notes before judging, and separate nights with long outages. If two options are close in units, installation quality, service access, noise, and warranty support in your district may matter more than a tiny estimated gap. Keep the notes with the quotation papers so a later service visit, room change, or second AC purchase starts from evidence rather than memory of one hot week."
+  ]
+ ],
+ "ceiling-fan-hours": [
+  [
+   "Count hours room by room before buying motors",
+   "Two identical ceiling fans can have very different value depending on where they hang. A bedroom fan in Dhaka may run through the night for months, while a guest room fan works only when relatives visit. Before replacing motors, walk through the flat and list each fan, its usual speed, and realistic hours on a normal day. Include study rooms during exam season, a dining space used for evening adda, and rooms that sit empty while everyone is at work or university. This room by room count stops you spending first on the fan you notice most rather than the fan that actually accumulates watt hours. That order also spreads cost across months instead of replacing every fan at once on a guess."
+  ],
+  [
+   "The same swap saves more where hours are long",
+   "Compare measured inputs of 75 watts and 35 watts at a speed that gives acceptable airflow. The difference is 40 watts, or 0.04 kilowatts. At twelve hours a day for 30 days, that saves 14.4 units in the month. Put the same swap in a guest room used two hours a day and the saving falls to 2.4 units. The hardware did not change; the schedule did. This is why a high use bedroom or a mess room fan shared by students should usually be assessed before a rarely used room, even if the rarely used fan looks older or sounds worse."
+  ],
+  [
+   "Measure at the speed people really use",
+   "Check wattage at the usual regulator setting, not only the lowest speed that looks good in a shop. Note whether the replacement moves enough air at that setting for sleeping, studying, or drying clothes indoors during monsoon. If weaker airflow makes someone lower the AC temperature or run AC longer, the household result can move the wrong way. Also record wobble, bearing noise, and whether the fan is on an IPS circuit during load shedding, because backup runtime may matter to the family beyond the monthly unit count. A qualified electrician should handle ceiling wiring, hooks, and any sign of heat or loose fittings."
+  ],
+  [
+   "Limits when ranking fan replacements",
+   "Nameplate watts, shop claims, and a single phone app reading are weak evidence. Voltage variation, regulator type, blade condition, dust, and ceiling height can change both draw and comfort. Hours also shift with season, Ramadan routines, school holidays, and guests, so a count taken in a cool week may understate a hot month. Do not promise a payback date from units alone until you price the unit gap from your own bill and include installation cost. If a fan is unsafe, sparking, or badly unbalanced, repair or replacement is a safety decision first and an energy calculation second. Start with the highest hour room, live with the result through several ordinary nights, and only then decide whether the next room deserves the same spending."
+  ]
+ ],
+ "fridge-duty-cycle": [
+  [
+   "Connected all day does not mean running all day",
+   "A refrigerator stays plugged in around the clock, but its compressor cycles on and off to hold temperature. That is why multiplying the nameplate wattage by 24 hours usually overstates use. In a Bangladeshi kitchen, the cycle changes with room heat, how often children open the door, warm food put inside, frost build up, and how full the shelves are. A fridge beside a stove or in direct afternoon sun works under a different load from one in a cooler corner. The practical approach is to measure energy over complete days. Then the on and off pattern is already inside the reading, and you do not need to guess a duty percentage."
+  ],
+  [
+   "Turn a week of readings into a monthly estimate",
+   "If a plug in meter or careful meter isolation shows 8.4 units in seven days, the daily average is 1.2 units. Projected over 30 days, that gives 36 units. If a hotter or busier week shows 12.6 units, the same projection gives 54 units. The 18 unit gap is a signal to investigate, not proof that the fridge suddenly became faulty. Check whether that week included Eid cooking, more door openings, a defrost problem, blocked vents, or a long outage followed by a long recovery run. Keep the two weeks labelled with conditions so you can see whether the higher figure repeats when life returns to normal."
+  ],
+  [
+   "Measure safely in a real household",
+   "Use a plug in energy meter only if the fridge plug, socket, and meter rating suit the appliance and the connection stays firm and dry. Otherwise, compare whole house meter readings over periods when other loads are known, accepting that fans and lights add noise. Write down start and end readings at the same time of day, plus notes on load shedding, guests, and big cooking days. Do not unplug the fridge for long tests or move food into unsafe warmth just to get a cleaner number. If the compressor seems to run without pause, the door seal is torn, or cooling is poor, a technician check matters more than another week of arithmetic."
+  ],
+  [
+   "What a weekly projection cannot tell you",
+   "A 30 day projection assumes the measured week represents the month. It will miss seasonal heat, a change in family size, a new freezer load, or a fault that develops later. It also cannot separate the fridge from an IPS charging period or another appliance on the same measured circuit unless you recorded them. Do not apply an extra duty factor to measured kilowatt hours, because that would discount the off periods twice. Use the estimate to decide whether cleaning coils, fixing a seal, moving the fridge away from heat, or calling service is worth trying, then measure again under similar conditions to see whether anything changed. A dated note on the fridge door, covering guests, outages, and cleaning, often explains a strange week faster than another calculation made from memory later."
+  ]
+ ],
+ "gaming-pc": [
+  [
+   "Budget by activity, not by power supply rating",
+   "A gaming PC power supply rating is a capacity ceiling, not a diary of what the machine draws. A student in Bangladesh may split the day between online classes, browsing, documents, video, and a few hours of gaming, each with a different load. Build the budget by activity blocks and include the monitor, speakers, router if it sits on the same strip, and any external drive that stays awake. Note whether the PC runs from an IPS during load shedding, because charging losses and limited backup time become part of the household picture. Separate a heavy gaming evening from a normal study day instead of averaging them into a fiction."
+  ],
+  [
+   "Worked blocks for a mixed day",
+   "Suppose the PC and screen together average 120 watts for five hours a day. That is 0.6 units a day, or 18 units over 30 days. Add two gaming hours at a combined 400 watts and those hours add 0.8 units a day, or 24 units a month, bringing the illustrated total to 42 units. The catch is overlap. If gaming replaces two of the five lighter hours rather than extending the day, subtract the displaced light use first: two hours at 120 watts over 30 days is 7.2 units. Clear blocks prevent double counting the same evening twice."
+  ],
+  [
+   "Measure a session you can repeat",
+   "A plug in meter on the PC strip is the simplest route if ratings and connections are suitable. Record a class or browsing session, a typical game with your usual settings, and idle time when downloads or updates run. Write down exactly which devices were included, because adding the monitor later when it was already measured will inflate the budget. Frame rate caps, graphics settings, background recording, and a second screen can change the result, so note them beside each reading. During summer, also note if extra PC heat makes a fan or AC work harder in a small bedroom; that indirect load belongs in a household decision even if it is hard to isolate."
+  ],
+  [
+   "Limits of a PC electricity budget",
+   "Short benchmark runs do not represent a month of classes, patches, idle downloads, and late night matches. Different games, scenes, and settings can pull very different power, and a meter that samples poorly may miss spikes, though total kilowatt hours over a full session are more useful than a peak watt glance. Do not buy a new power supply or graphics card from this arithmetic alone without checking performance, heat, noise, and warranty support locally. If the PC shares a circuit with a fridge or pump, whole house meter changes will not isolate it. Keep the budget as a planning range and update it when your routine changes. Revisit the blocks during exam weeks, holidays, and new game releases, because those routine changes usually move the monthly total more than small idle savings."
+  ]
+ ],
+ "inverter-ac-profile": [
+  [
+   "Separate pull down from steady running",
+   "An inverter AC rarely draws one flat amount from switch on to switch off. The first period pulls a hot room down, then the compressor can slow while it holds the set temperature. In Bangladesh this pattern is easy to misread after sunset, when walls still release daytime heat and humidity stays high. Record the session in blocks instead of taking one reading in the first hour. Note the starting room condition, set temperature, fan setting, number of people, and any load shedding restart. A profile with a strong start and a quiet middle tells a different story from a machine that works hard until midnight because the room load never falls."
+  ],
+  [
+   "Read a whole night in kilowatt hours",
+   "Take an illustrative profile of two hours at 1.3 kilowatts followed by six hours at 0.4 kilowatts. That is 2.6 units plus 2.4 units, or five units for the night. A comparison machine averaging 1 kilowatt across the same eight hours uses eight units. The gap is three units a night, so multiply three by the number of occupied nights you actually expect, not by every calendar night if the room is empty during travel or cooler weather. This keeps the claim tied to your schedule. It also shows why a family that cools one bedroom all night sees a different result from a household using AC only before sleep."
+  ],
+  [
+   "Compare sessions that faced similar weather",
+   "For a fair test at home, choose nights with similar outdoor heat, similar starting time, and the same set temperature. Close curtains before the afternoon sun hits west windows, clean or check filters first, and keep the door habit consistent. If you use a prepaid meter, note the balance or unit reading at the same points each night and list other heavy loads such as a water pump or rice cooker. Do not change the set temperature halfway through one test and then credit the machine. In a shared flat, also note when another room starts its AC, because the household meter cannot tell you which unit used what."
+  ],
+  [
+   "Limits of the inverter saving story",
+   "This method does not prove a universal saving. A fixed speed unit can cycle off once the room is cool, and an inverter unit can run hard for hours in an undersized, sun baked, or leaky room. Very low set temperatures, frequent door opening, and guests sleeping in the room can keep demand high. Voltage dips and outage restarts add further variation that a single night will hide. Treat seller examples as scenarios to test, not promises for your flat. The useful question is narrower: over complete, comparable sessions in your room, how many units did each option use to give the comfort your family accepted? Keep at least three comparable nights in the record before changing settings, buying accessories, or blaming the installation for a result that weather may explain."
+  ]
+ ],
+ "laptop-charging": [
+  [
+   "Charging and working are easy to count twice",
+   "A laptop battery stores energy, so charging while you work can make the same electricity appear in two stories. If you count wall power during a desk session and then count battery use later as if it were extra, you double count stored energy. Choose a consistent start and end charge level for any test. For example, begin and finish at a similar battery percentage, or include the later recharge needed to restore the starting level. This matters for students moving between home, campus, and a coaching centre in Bangladesh, where part of the day runs from battery and the recharge happens on a different meter. It also prevents a charger upgrade being sold as an energy saving without measured evidence."
+  ],
+  [
+   "Desk use and a second display in units",
+   "Suppose a laptop at the wall averages 30 watts over a five hour desk session each day. That uses 0.15 units a day, or 4.5 units over 30 days. Add a second display drawing 18 watts over the same schedule and it adds 2.7 units, for an illustrated total of 7.2 units. These are session averages, not adapter ratings. A bright screen, video calls, compiling code, or charging a phone from the laptop can raise the average, while writing documents at lower brightness can reduce it. Label each estimate with the task so a light writing day is not used to price a rendering day."
+  ],
+  [
+   "A clean way to test at home",
+   "Use a plug in meter for complete work cycles where possible, starting and ending at a similar charge. Record screen brightness, external monitor use, video calls, and whether the battery was recovering from a low level after load shedding or travel. If you test a travel day, add the energy used later to bring the battery back to its starting point. Keep chargers and cables in good condition, and avoid covering the adapter with bedding or papers while it runs warm. For a shared mess or family desk, note who else plugs into the same strip before blaming the laptop for a meter change."
+  ],
+  [
+   "Why adapter watts mislead",
+   "Multiplying the adapter rating by hours assumes full rated output throughout, which is rarely how a laptop behaves across a whole session. Battery health, charge limits, heat, and background updates also shift the reading. A nearly full battery may draw little while the processor still works hard, and a depleted battery may draw more even during light tasks. The estimate also excludes the router, desk lamp, fan, and monitor unless you deliberately include them. Use the result to compare routines, such as one screen versus two, rather than to claim an exact monthly cost for every student or freelancer with a different workload. For freelancers and students, this small range is still useful when deciding whether a second screen, brighter display, or longer desk day fits the household budget."
+  ]
+ ],
+ "led-lighting": [
+  [
+   "Rank sockets by watt hours, not by lamp size",
+   "The best lamp to replace first is usually the one that avoids the most watt hours each evening, not simply the largest bulb in the house. A bright lamp in a store room used for ten minutes may matter less than modest lamps over a study table, kitchen counter, or shopfront that stay on for hours. Walk through the home after maghrib, when real lighting habits show. Note each socket, current wattage if known, hours used, and whether the light is bright enough. In many Bangladeshi homes, the ranking changes once you include a tube over the dining table, a bulb near the entrance, and lights left on for security. That patience protects both comfort and cash while the highest value sockets change first."
+  ],
+  [
+   "A four lamp example shows the scale",
+   "Four 60 watt lamps used five hours a day draw 240 watts together. Over 30 days that is 36 units. Four 9 watt replacements draw 36 watts together and use 5.4 units over the same schedule. The difference is 30.6 units a month, but only if the replacements give acceptable light output and coverage in those rooms. Do not assume wattage alone proves equal brightness. Check the lumen rating where available, the fitting type, and whether a shaded lamp or high ceiling wastes light. A dim replacement that leads someone to switch on a second lamp can erase the neat arithmetic."
+  ],
+  [
+   "Include purchase cost honestly",
+   "To estimate payback, divide the extra purchase cost of the replacements by the monthly bill reduction from the units saved. If a lamp has already failed, the fair extra cost is only the premium over the alternative lamp you would have bought anyway. If you replace working lamps early, count the full price and keep the removed lamps as spares only if they are safe and useful. Buy from a seller who will honour warranty claims, and keep receipts with the date and room. In a rented flat, check whether fittings belong to the landlord and whether you can take efficient lamps when you move."
+  ],
+  [
+   "Limits, quality, and comfort checks",
+   "Cheap lamps can flicker, run hot, fail early, or give harsh colour that makes a bedroom or study unpleasant. Voltage swings and poor holders can shorten life, and a sealed fitting may trap heat. Test one lamp in the most used room before buying a full set, especially where older family members read or children do homework. Outdoor and bathroom fittings need suitable protection from moisture. The unit saving also depends on behaviour: brighter, cheaper light sometimes stays on longer. Recheck hours after the change, and judge success by units avoided plus light quality, not by the number of boxes bought. Replace in the ranked order, check comfort after each room, and stop when the remaining sockets run so briefly that new lamps would sit underused for years."
+  ]
+ ],
+ "router-ont": [
+  [
+   "Count both boxes that keep fibre alive",
+   "A fibre connection often depends on two small devices: the optical network terminal where the fibre ends, and the router that provides Wi-Fi. Looking at only the router understates the cost of staying connected overnight. In many Bangladeshi flats both adapters sit near the entrance or television, sometimes on a mini UPS so classes, work calls, and mobile banking continue during load shedding. List every always on item in that corner, including a set top box, a second access point, or a network switch. Small watts matter here because the hours are long, even when each adapter feels insignificant beside an AC or fridge."
+  ],
+  [
+   "Long hours turn small watts into units",
+   "A 10 watt router running for 720 hours in a 30 day month uses 7.2 units. A 7 watt optical terminal over the same period adds 5.04 units. Together the illustrated pair uses 12.24 units before any backup losses. That arithmetic assumes both run all day and night. If your household switches them off while away or during sleep, replace 720 hours with the real schedule. If a mini UPS keeps them alive through outages, measure upstream of the UPS over a full discharge and recharge cycle, because the wall socket sees both the devices and the energy needed to refill the battery."
+  ],
+  [
+   "Measure the corner as one system",
+   "Put both adapters on one suitable plug in meter or measured strip if connections are safe, tidy, and within rating. Record at least a full day, and better a few days that include normal work, streaming, and an outage if one occurs. Note battery level at the start and end when a mini UPS is involved; ending with a fuller battery than you started with means some measured energy is stored, not yet used by the router. Keep adapters ventilated and away from water, dust, and overloaded multi plugs. If the fibre terminal belongs to the provider, do not open it or change its power supply without asking the provider."
+  ],
+  [
+   "Outages move energy, they may not save it",
+   "An outage does not automatically save these units. If backup keeps the router and terminal running, the energy may simply move to a recharge period after power returns, with some loss in the battery system. Switching off at night can save units, but weigh it against emergency contact, security cameras, smart devices, or family members in another time zone. Adapter labels show maximum output, not measured draw, so a label based estimate is only a starting point. Signal quality also matters: moving the router to save a cable run is a poor bargain if weak Wi-Fi makes everyone use mobile data or add another access point. Label both adapters and their backup connection, so a family member does not unplug the terminal while trying to restart only the Wi-Fi during an important call."
+  ]
+ ],
+ "washing-machine": [
+  [
+   "Start with wash count, not the biggest watt figure",
+   "A washing machine label may show a high watt figure, yet a cycle does not draw that amount from start to finish. Motors start and stop, water fills, and heated programmes behave differently from cold washes. The better starting point is how many loads your household runs each month and which programmes you choose. In Bangladesh, monsoon laundry, school uniforms, office shirts, and heavy bedding can change the pattern quickly. Separate regular family loads from occasional blankets or curtains. Then attach a measured energy figure to each programme type instead of forcing every wash into one average that hides the expensive cycles. Share the tally with whoever loads the machine, since habits matter as much as programme choice."
+  ],
+  [
+   "Price programmes by load and by weight",
+   "Suppose twelve measured cycles use 0.75 units each. That is nine units for the month. Add four extra heavy cycles at 1.5 units each and they add six more units, taking the illustrated total to 15. To compare programmes fairly, divide total energy by the dry weight of laundry washed. A fuller load may use a little more energy in one cycle but less per kilogram than several small loads. Weighing every basket is not necessary forever; a few typical loads will show whether you are washing half empty drums. Keep colours, fabric care, and hygiene needs in the decision, not units alone. Record exceptions beside the tally rather than silently changing the average afterwards."
+  ],
+  [
+   "Record cycles in a way you can trust",
+   "Use a plug in meter only if it suits the machine rating and the socket area stays dry and firm. Otherwise note household meter readings around a wash when other heavy loads are off, and accept some uncertainty. Record programme name, temperature setting, load size, spin speed, and whether a separate dryer or ironing session followed. Air drying on a balcony or roof is common, but humid weeks may push clothes indoors with a fan running, which is a separate load. Do not overload the machine to chase efficiency if it strains the motor, leaves detergent in clothes, or forces a second rinse."
+  ],
+  [
+   "Limits and hidden laundry costs",
+   "Water heating, inlet water temperature, drainage, and a blocked filter can change cycle energy. A long cold programme may use less than a shorter heated one, so time alone is a poor guide. Shared laundry in a mess, hostel, or building adds allocation questions: agree whether cost follows cycles, weight, or equal shares before arguing over a meter. Detergent, water, machine repairs, and clothing wear sit outside the unit count but affect the real cost of a programme. If the machine vibrates badly, leaks, or trips protection, stop and get service rather than finishing an energy experiment. A one month tally on paper near the machine, marked by programme and load size, gives a better basis for changing habits than guessing after the bill arrives."
+  ]
+ ],
+ "water-pump": [
+  [
+   "Agree the sharing rule before doing arithmetic",
+   "A water pump may serve several flats while sitting on one common meter. The calculation is easy; the disagreement usually comes from the allocation rule. Before pricing shares, agree whether cost follows equal shares, flat size, number of occupants, tank use, or recorded runtime for each line. In a Bangladeshi building, rooftop tank filling, ground floor shops, caretaker use, and leakage can all blur who benefited from a pump run. Write the rule down, note who reads the meter, and decide how repairs and common lighting are handled. A clear rule prevents a small unit gap from becoming a monthly argument between neighbours. Put any change in writing before the next meter reading so nobody is surprised later."
+  ],
+  [
+   "Runtime turns pump watts into monthly units",
+   "Suppose the pump input is measured at 750 watts while running. One hour a day over 30 days uses 22.5 units. Add an extra half hour a day and the same pump uses 33.75 units, an increase of 11.25 units. Those figures depend on the measured input and real runtime, not only the horsepower printed on the motor. Tank size, lift height, pipe condition, voltage, and how often the tank overflows can change both. If four flats agree to equal shares, price the common connection first from its own bill, then divide that agreed common cost by four."
+  ],
+  [
+   "Keep a simple pump log for the building",
+   "Record meter readings, pump start and stop times, tank overflow incidents, and days when supply pressure or load shedding changed the routine. A float switch, timer, or caretaker log can make runtime visible without complicated metering. Check for leaking valves, a tank that never quite fills, and taps left open in common areas, because wasted water often means wasted pumping. Any electrical measurement on a hardwired pump should be left to a qualified electrician, especially near water. Review the log after a month and compare it with the common bill before changing shares. If one flat runs a separate booster, meter or estimate that separately."
+  ],
+  [
+   "Why separate slab maths can leave a gap",
+   "Avoid pricing each flat share as if it had its own fresh low slab. One common meter has one billing history, one set of charges, and one invoice to pay. Restarting a low band four times can leave part of the actual bill unpaid and push the shortfall onto whoever collects money. The same caution applies to demand or fixed charges on the common connection: decide how they are shared rather than pretending they vanish. Equal shares are simple but may feel unfair where occupancy differs. Runtime based shares feel precise but need trusted records. Choose the method the building can actually maintain. Review the rule when a flat falls vacant, a shop opens, or a new tank is added, because a fair split can become outdated without anyone changing the pump."
+  ]
+ ],
+ "water-heater": [
+  [
+   "Start with powered time, not bathroom time",
+   "In many Bangladeshi flats the geyser switch stays on long after the water is hot, especially on cold Dhaka, Rajshahi or Sylhet mornings when several people shower in turn. That switch-on window is not the same as powered time. Once the tank reaches its set temperature, the thermostat cuts the element and only reconnects it as hot water is drawn or heat leaks away. So record three things for a normal week: the nameplate watts printed on the heater, the hours the switch is left on, and how many showers or bucket fills actually use hot water. A 1,000 watt element powered for a full two hours uses 2 units in a day, or 60 units in 30 days, but that is the ceiling for that window, not a promise."
+  ],
+  [
+   "Estimate the thermostat duty cycle honestly",
+   "Duty cycle means the share of the switch-on window when the element is truly drawing power. If the same 1,000 watt heater is active for 60 percent of a two hour window, the daily use falls to 1.2 units and the 30 day total falls to 36 units. You can narrow the guess without opening any wiring. Note the indicator light if your model has one, listen for the thermostat click if it is audible, or compare meter readings on two similar mornings, one with the heater used normally and one without it. Keep other loads, such as a room heater, kettle or water pump, as similar as possible, otherwise the difference will blame the geyser for somebody else's consumption."
+  ],
+  [
+   "Turn the estimate into a household routine",
+   "Once you have a range, test one change at a time for several days. Heat water shortly before the first shower instead of leaving the switch on from dawn, turn it off after the last person, and check whether a lower thermostat setting still feels comfortable. In a rented flat, ask the landlord before changing any fixed setting or timer, and never bypass a thermostat or safety cut-out to save units. Families sharing one bathroom often save more from sequencing showers close together than from reheating a cooled tank twice. Write the meter reading, date and routine in a notebook or phone note, because memory of a single busy morning is a poor basis for a monthly budget."
+  ],
+  [
+   "Know what this calculation cannot prove",
+   "A nameplate rating may differ from the draw at your actual supply voltage, an old tank may lose heat faster, and hard water scale can change heating behaviour. The estimate also says nothing by itself about the final bill, because a residential LT-A account prices the whole home through slab boundaries, and demand, meter rent, VAT and other printed lines sit outside the energy units. That is why a flat custom price per unit and a residential slab calculation can disagree even when both start from 36 or 60 units. Use the heater figure to compare routines, then price the full household month separately. If the heater trips a breaker, leaks, or heats unevenly, stop estimating and call a qualified electrician."
+  ]
+ ],
+ "ips-backup": [
+  [
+   "Separate stored energy from usable energy",
+   "During load shedding in Bangladesh, an IPS is often judged by the number printed on the battery, yet that number only describes nominal storage. A 12 volt, 100 ampere-hour battery stores a nominal 1,200 watt-hours, found by multiplying volts by ampere-hours. You should not plan to use all of it. The usable fraction depends on battery type, age, discharge rate and the low voltage cut-off set by the manufacturer or installer. If half is usable in a planning example, 600 watt-hours remain before conversion losses. That distinction matters in a small flat where lights, fans and a router must last through an evening outage, because promising the full 1,200 watt-hours sets the household up for an early shutdown."
+  ],
+  [
+   "Apply conversion losses before promising hours",
+   "The inverter changes battery direct current into alternating current for household loads, and that step wastes some energy as heat. Continuing the example, 600 usable watt-hours at 80 percent conversion efficiency leaves 480 watt-hours at the sockets. A steady 120 watt load could then run for about four hours, because 480 divided by 120 equals four. Real loads are rarely steady. A ceiling fan on a higher speed, a television, phone chargers and a fridge starting surge all change the picture, and some appliances should only be connected if the IPS rating and wiring were designed for them. List the loads you truly need, add their watts, and keep a margin instead of planning to the last minute."
+  ],
+  [
+   "Count the recharge units as well as the backup hours",
+   "Backup energy is not free energy. When grid power returns, the IPS recharges the battery, and charging and discharging together lose energy. If a system delivers 12 units to household loads over a month and its round trip efficiency is 75 percent in your planning example, it needs 16 units from the wall to deliver those 12. The extra four units are the cost of having power during outages. To check your own pattern, note outage hours, which loads stayed on, and the meter reading before a recharge period when other big loads are off. Do not compare a heavy outage week in summer with a quiet winter week and call the difference a fault without checking fan and fridge use."
+  ],
+  [
+   "Treat runtime as a range with safety limits",
+   "An ageing battery, a hot battery corner, loose terminals, a high discharge rate and inverter self-consumption can all shorten runtime below the neat example. Follow the battery and IPS manuals for ventilation, water topping where the type requires it, cable size and cut-off settings, and use a qualified technician for installation or battery replacement. Never open a sealed unit or improvise connections to squeeze out extra minutes. For planning, keep two figures: a cautious runtime for essential loads such as lights, one fan and the router, and a shorter runtime if the family adds television or extra fans. Review both after a few real outages, because measured behaviour in your home is more useful than a showroom claim."
+  ]
+ ],
+ "solar-net-import": [
+  [
+   "Keep four columns and do not merge them",
+   "A rooftop solar home in Bangladesh has several different flows, and mixing them creates most net metering confusion. Keep separate columns for units imported from the grid, units exported to the grid, units generated on the roof, and any credit carried from an earlier period. The inverter or generation screen can show production, while the utility meter registers show import and export according to the meter arrangement and agreement. Copy each register with its date and reading, rather than writing only a net figure in a notebook. If a reading looks wrong, dated photos of the meter display and the bill give the distributor office something concrete to check, instead of a memory of what the app showed last week."
+  ],
+  [
+   "Work the guideline example in the right order",
+   "The Power Division guideline example in the brief starts with 500 imported units, subtracts 350 exported units and zero prior credit, and leaves 150 net imported units. The order matters. Self-consumed solar power has already done its work by reducing the import register, because electricity used instantly by a fan, fridge or pump never needed to come from the grid. Subtracting self-consumption again would count the same benefit twice and understate imports. Likewise, exported units should not be added to generation and then subtracted a second time. Before doing any money calculation, check that import, export and credit all belong to the same billing period and that no register has rolled over or been replaced during that period."
+  ],
+  [
+   "Check the agreement before valuing exports",
+   "Exported units are not automatically worth the same as imported units in every situation. The settlement rules in your net metering agreement, the applicable tariff order, the billing period and any carry-forward or expiry rule decide how credits are treated. Keep carried units in a units column and money in a separate column, so a credit is never quietly converted at a guessed price. When you visit or call your distributor, whether that is a city company or a Palli Bidyut Samity, ask which register is import, which is export, how prior credit is shown, and when settlement happens. Write down the answers with the date, because a verbal explanation is hard to reconstruct when the next bill arrives."
+  ],
+  [
+   "Use the columns to spot real problems",
+   "Separate columns also help diagnosis. If generation falls on clear days, check for new shade from a neighbouring building, dust on panels, an inverter fault message or a tripped breaker, using the installer for anything on the roof or inside equipment. If exports look high while daytime imports also rise, the household may be away at noon and running heavy loads after sunset, which is a timing issue rather than a meter issue. Cloudy monsoon weeks, panel cleaning, battery settings if you have storage, and a changed work routine can all move the numbers. The limitation is simple: an app total alone cannot prove a billing error. Reconcile dated meter registers first, then ask for correction with that record in hand."
+  ]
+ ],
+ "family-budget": [
+  [
+   "Translate a monthly limit into a daily target",
+   "A family electricity budget works better when it is expressed in units per day as well as money per month. Suppose the household sets a target of 210 units over 30 days. Dividing 210 by 30 gives a starting allowance of seven units a day. That daily figure is easy to check against the meter each morning or evening, and it suits Bangladeshi homes where fan hours, fridge use, a water pump and occasional air conditioning decide whether the month stays on track. Choose a fixed reading time, write the reading down, and subtract yesterday's reading. A prepaid meter balance can help, but the unit target still matters because a recharge amount does not tell you whether consumption itself is drifting upward."
+  ],
+  [
+   "Do a mid-month check and reset the allowance",
+   "Halfway through the month, compare what you planned with what the meter says. If 15 days have passed and the home has used 120 units against the 210 unit target, only 90 units remain for the last 15 days. The new allowance is six units a day, not the original seven. Continuing at eight units a day for the remaining 15 days would add 120 more units and finish at 240, which is 30 units over target. This reset is the useful moment. The family can decide which load changes for the second half, such as fewer air conditioner hours, tighter pump timing or fans instead of a second fridge, instead of discovering the overshoot only when the bill or recharge demand arrives."
+  ],
+  [
+   "Reserve fixed charges before dividing money",
+   "Do not split a taka budget equally across days and assume each day costs the same. A postpaid bill can include demand charge, meter rent, VAT and other printed lines that do not rise in step with daily use. Reserve those fixed or semi-fixed amounts first, then judge the remaining money against projected units for the full month. Residential pricing also uses slab boundaries for the whole home, so extra units late in the month may fall in a higher band than the first units did. For a prepaid account, keep the same discipline: note recharges, units used and days covered together. A cheap-looking recharge week may simply mean the balance was already high."
+  ],
+  [
+   "Make the budget fair and realistic at home",
+   "A budget fails if it ignores real life: guests during Eid, a newborn, illness, exam study at night, a heatwave in Khulna or Chattogram, or extra pumping when water supply is irregular. Build the target from a recent normal month, then mark special weeks honestly instead of blaming one person for a household pattern. Agree which loads are essential, which are comfort, and which can shift to cooler hours. Check the meter at the same time, keep the log where everyone can see it, and review the range over several months rather than one unusual bill. The limitation is that a unit target controls consumption, not tariff changes or fixed charges, so reprice the full projected month whenever the printed tariff or sanctioned load changes."
+  ]
+ ],
+ "night-baseload": [
+  [
+   "Measure a quiet window, not a single glance",
+   "A persistent overnight load is easiest to find when the home is quiet and the same window is measured more than once. Choose a period when cooking, pumping, ironing and air conditioning are normally off, then record the meter reading at the start and end with the exact times. In the example, the meter moves by 0.3 kilowatt-hours over six hours. Dividing 0.3 by six gives an average of 0.05 kilowatts, or 50 watts. That average may come from a router, standby devices, a fridge cycling, an IPS keeping itself ready, a security light or something forgotten in a store room. The point of the window is repeatability, so use the same hours on several nights."
+  ],
+  [
+   "Scale the result carefully before worrying",
+   "A small average becomes meaningful only when you know how long it persists. The six hour overnight window at 50 watts contributes 0.3 units a night, or nine units over 30 nights. If the same 50 watt load truly runs for 12 hours a day, it represents 18 units in 30 days. If it runs all day and night, it represents 36 units. Those are three different claims, and only the first was measured. Many Bangladeshi households discover that a load is overnight only, such as a yard light, or daytime only, such as a shop sign or office equipment left on after closing. Do not annualise a single night until the pattern repeats."
+  ],
+  [
+   "Isolate suspects one switch at a time",
+   "After a few baseline nights, change one thing at a time and repeat the same window. Unplug a television cluster, switch off a spare charger strip, or turn off a non-essential light, then compare the new average with the earlier range. Keep the fridge and any medical or safety equipment running normally. Note IPS recharge after load shedding, because a battery charging overnight can look like a mystery load. Also note water pump timing, guests, and whether a fan ran all night during hot weather. If your meter display only shows whole units, a short window may be too coarse, so use a longer window or read the decimal register if the meter provides one, without opening any sealed part."
+  ],
+  [
+   "Respect the limits of the method",
+   "A cycling fridge makes single nights jump around, because the compressor may run more after a hot day, a full load of warm food or frequent door opening. That is why the brief advises several complete nights and a range rather than one exact culprit. Standby savings are real only if the device is safe to switch off and the household will actually keep doing it. Never disconnect earthing, protective devices or meter seals to investigate, and call a qualified electrician if a circuit feels hot, smells burnt or trips repeatedly. Used patiently, the overnight window turns a vague feeling that the bill is high into a short list of loads worth checking."
+  ]
+ ],
+ "shared-meter-reconciliation": [
+  [
+   "Reconcile units before arguing about money",
+   "In a Dhaka building or shared house with one main meter and room submeters, the first question is not who pays what. It is whether the units add up over the same dates. Suppose the main meter records 320 units for the billing period. Two rooms report 120 and 160 units, which together make 280. The water pump and stair lights account for another 25 units. That leaves 15 units unexplained. Writing the gap in units keeps the discussion factual. A money gap can look large or small depending on the price someone chooses, but 15 missing units point directly to a reading date, a shared load or a meter problem that needs checking before any tenant is charged."
+  ],
+  [
+   "Check reading dates and shared loads first",
+   "Most gaps begin with timing. If one room was read three days before the main meter cutoff and that room uses about five units a day, the missing 15 units are explained by the calendar, not by dishonesty. Ask for every submeter reading on the main billing cutoff date, or as close to it as the landlord or caretaker can manage, and keep dated photos. Then list shared loads separately: pump, stair and corridor lights, gate light, lift if present, caretaker room, rooftop or garage use, and any IPS or common fridge. Give each shared item its own line, even if the amount is estimated, so it is not silently loaded onto the last tenant who complained."
+  ],
+  [
+   "Agree the sharing rule in writing",
+   "After the units reconcile, the building still needs a fair rule for money. A single LT-A account sees the combined load of the whole connection, so higher slab bands apply to combined consumption rather than to each room as if it were a separate home. Pricing every room from the first slab can therefore under-collect the main bill, while charging everyone the top rate can over-collect. Agree in advance how energy, demand charge, meter rent, VAT, shared loads, arrears and any credit will be allocated. A common approach is to share common costs by an agreed proportion and divide the remaining energy cost by submeter units, but the exact rule should be written, dated and shown with the main bill copy."
+  ],
+  [
+   "Handle a stubborn gap without guessing",
+   "If readings share the same cutoff and shared loads are listed, yet a gap remains, check for a faulty submeter, a swapped room label, a decimal point copied wrongly, a new load wired to the wrong board, or a main meter multiplier shown on the bill. Compare two or three cycles rather than judging from one month with guests, Eid travel or heavy pump use. Do not assign the unexplained units to a tenant just to make the sheet balance. Keep the gap visible, ask the landlord or account holder to raise it with the distributor if the main meter itself is in question, and use qualified help for wiring checks. A transparent reconciliation protects both tenants and the person collecting the money."
+  ]
+ ],
+ "irrigation-pump-account": [
+  [
+   "Confirm the tariff class on the pump statement",
+   "For a dry season rice field or vegetable plot in Bangladesh, start with the class printed on the pump statement rather than with a neighbour's bill. The brief uses a dedicated LT-B irrigation account, separate from household loads. That separation matters. If lights, a house fridge or a small shop load share the same connection, the calculation no longer describes a clean pump account and the distributor's classification should be checked. Copy the account name, meter number, sanctioned load, previous and present readings, multiplier if printed, and billing dates. A photo of the meter at the start and end of a pumping week also helps when the next statement arrives and memory of irrigation turns has faded."
+  ],
+  [
+   "Check energy units against pumping hours",
+   "In the worked example, the farmer records 450 units in the month on a dedicated LT-B meter with 5 kilowatts sanctioned. Before pricing anything, ask whether 450 units fits the season: how many days the pump ran, roughly how many hours a day, whether the water table had fallen, and whether a second plot was irrigated. If the next month falls to 300 units on the same account, energy use has dropped by 150 units while the sanctioned load stays the same, so any demand related line should not be expected to fall just because pumping fell. Keep a simple field log with date, start and stop time, and plot name. That log often explains a high month better than an argument at the billing office."
+  ],
+  [
+   "Read every line, not only the energy line",
+   "A pump bill is more than units multiplied by an energy rate. Demand related charges, meter rent, VAT, arrears, adjustments or other printed lines may appear, and the current tariff order and distributor statement decide what applies. Because rates can change by order and account type, do not copy a rate from an old bill, a Facebook post or another district and assume it still holds. Compare the sanctioned load on the statement with the pump and motor actually installed. If a larger motor was fitted, a second pump added, or the connection now serves a different purpose, ask the Palli Bidyut Samity or distributor office what must be updated before the mismatch becomes a dispute or a penalty issue."
+  ],
+  [
+   "Stop when the heading does not match",
+   "If the statement heading shows a different class, such as MT-8, stop the LT-B calculation. Match the voltage level, tariff category and register type in the applicable order and on the bill. Timed billing needs each register read separately, because a single total cannot show how much pumping happened in each period. Also watch for estimated readings, a replaced meter, a multiplier, or a billing period longer than a month after access problems in the field. The limitation of a home check is that it can flag an inconsistency, not rewrite the account. Take the statement, meter photos and pumping log to the responsible office and ask for the reading history in writing."
+  ]
+ ],
+ "shop-registers": [
+  [
+   "Reconcile each register before pricing the month",
+   "A small shop in a market in Chattogram, Khulna or Dhaka may have a meter that records peak and off-peak use separately. A flat total can hide a register error, so begin with the registers themselves. Write the previous and present reading for peak, then do the same for off-peak, keeping the two subtractions apart. In the brief example, the shop uses 140 off-peak units and 60 peak units, giving 200 units in total. Check that both readings belong to the same billing cycle, that neither register was estimated or replaced mid-cycle, and that any multiplier printed on the statement has been applied once, not twice. Dated photos at closing time on the reading day make later questions much easier."
+  ],
+  [
+   "Confirm the commercial code and billing arrangement",
+   "Next, read the tariff code printed on the bill and compare it with the contract or connection documents held by the shop owner or landlord. The example is an LT-E commercial shop, but the valid calculation depends on the actual billing arrangement with the distributor, not on which method gives a smaller answer. A timed calculation and a flat comparison can differ even on the same 200 units, and that difference alone does not prove an overcharge. If the shop is rented, ask who holds the account, whether the meter serves only the shop or also a godown or signboard, and how shared loads are divided. Many market disputes are really tenancy and shared-load disputes wearing a tariff costume."
+  ],
+  [
+   "Use the peak split to change habits, not history",
+   "Once the registers reconcile, the split becomes a management tool. Note which loads run in peak hours: display lights, a fridge or freezer, air conditioning, a sewing or cutting machine, a photocopier, or charging for delivery bikes. Some tasks can move earlier or later without hurting customers, such as pre-cooling, charging, ironing garments or running a water pump, while customer-facing lights and cooling usually cannot. Track peak and off-peak units for a few cycles, including a busy festival week and a quiet week, before claiming a saving. A single month with Eid closure, a fair, or a broken freezer is not a fair baseline for judging staff or a new routine."
+  ],
+  [
+   "Know when to ask the distributor to check",
+   "Ask for a check when the peak register jumps while the shop was closed, when readings move backwards without a meter change, when the billed code differs from the connection papers, or when the same cycle is billed twice. Take the statement, dated meter photos, tenancy or account papers and a short note of opening hours. Do not open the meter, move seals or rewire loads to chase a cheaper register. The limitation is that a calculator can compare arrangements, but only the distributor can confirm the contracted category, register mapping and any correction. Keep the comparison labelled as a comparison until that confirmation arrives, especially if a landlord collects the money from several shops."
+  ]
+ ],
+ "pbs-first-bill": [
+  [
+   "Find the handover reading before judging the bill",
+   "Moving into a home served by a Palli Bidyut Samity can be confusing when the first bill covers days before you arrived. Start with the handover note, rent agreement or landlord message that shows the meter reading and date when you took possession. In the example, the handover reading is 1,040 and the bill closes at 1,100, so your interval is 60 units with a multiplier of one. Photograph the meter on moving day, including the meter number if visible, and keep the landlord's confirmation in writing. Without that opening point, every later discussion becomes guesswork, especially if the previous tenant left arrears, a running fridge, a pump shared with another house or lights on in a vacant room."
+  ],
+  [
+   "Understand why the statement may span more units",
+   "The main statement may still span a larger interval than your stay. If the previous invoice closed at 1,000 and the new bill closes at 1,100, the billing month covers 100 units, even though only 60 units fall after your handover reading. The first 40 units were already recorded before you arrived. A separate estimate for your 60 units is useful for settling with a landlord or previous tenant, but it will not match the full statement, and slab pricing on the whole account means the money split needs an agreed method. Ask how arrears, demand charge, meter rent and VAT will be shared for the part-month, and write the settlement down before paying cash or mobile banking money."
+  ],
+  [
+   "Identify the exact PBS office from the statement",
+   "Read the full society name and number from the statement before calling anyone. Similar names can belong to separate offices, as the brief notes with Comilla PBS-3 and Comilla PBS-4 having separate directory entries. Copy the account or consumer number exactly as printed, the meter number, billing month and due date. Then ask the office or landlord for the opening reading used, the date any old dues were posted, whether the reading was actual or estimated, and what documents are needed if the account name should change. Keep the answers with the bill. A new tenant often needs the landlord's cooperation for account matters, so raise name transfer early rather than after a disconnection notice."
+  ],
+  [
+   "Check the home before the second bill arrives",
+   "Use the first month to learn the house. Note the reading weekly at the same time, list heavy loads such as a pump, fridge, rice cooker, iron and any air conditioner, and check whether outdoor or shared lights are on your meter. Confirm the sanctioned load printed on the bill fits the home, and tell the landlord if breakers trip under normal use. Do not tamper with seals or bypass wiring to test a suspicion. The limitation is that a first bill can mix two households, an estimated reading and old dues in one total. Separate those parts with dates and readings, settle the human share fairly, and judge your own consumption from the second full cycle onward."
+  ]
+ ],
+ "connection-load-list": [
+  [
+   "Inventory devices before filling the load field",
+   "Before applying for a home connection in Bangladesh, walk room by room and list what will actually be used. Include lights, fans, fridge, television, router, water pump, rice cooker, iron, washing machine, air conditioner if planned, and any workshop or home office equipment. For each item, copy the watts from the nameplate or manual where available and note how many there are. Four 75 watt fans plus a 1,000 watt heater have a combined nameplate input of 1,300 watts, or 1.3 kilowatts. That sum is a starting inventory, not a promise that everything runs at once. Mark which items are essential during load shedding if an IPS is planned, because that is a separate design question."
+  ],
+  [
+   "Keep power and monthly energy in separate columns",
+   "Power, measured in kilowatts, describes how much a device draws while running. Energy, measured in units or kilowatt-hours, describes power multiplied by time. One 75 watt fan running for eight hours uses 0.6 units, even though its label still says 75 watts. Running it longer changes monthly energy without changing the nameplate. Keeping two columns prevents a common mistake: asking for a large connection because monthly units look high, or underestimating the load because each appliance seems small. Add a realistic hours-per-day column for a normal week and a hot summer week. A pump that runs briefly and a fridge that cycles all day should not be treated as the same kind of load."
+  ],
+  [
+   "Think about simultaneous use and future plans",
+   "The distributor confirms the sanctioned load and phase, so your list should be honest about simultaneous use. Note the likely worst normal moment, such as evening cooking, fans in every room, fridge, pump and an air conditioner together, and separate it from a rare moment when every socket is full. Mention planned additions within the next year, such as a second air conditioner, a freezer for a home business, or a lift or pump in a small building. Ask the distributor office which loads and documents must be included for your area and connection type, because requirements and forms can differ between a city distributor and a Palli Bidyut Samity. Keep copies of what you submit."
+  ],
+  [
+   "Leave design and sealed equipment to qualified people",
+   "A load list helps the application, but it does not replace installation design. Cable size, breaker selection, earthing, phase balancing and meter position need qualified help and distributor approval. Never open sealed equipment, move a meter or connect a load before approval to test whether it works. If the approved load later proves too small because the family adds major appliances, ask about a load enhancement instead of quietly overloading the service. The limitation is that nameplate watts may not match real draw, especially for motors, older fridges and air conditioners at start-up. Treat the list as a clear, dated estimate, update it when the home changes, and let the distributor confirm the final sanctioned figure."
+  ]
+ ]
+}

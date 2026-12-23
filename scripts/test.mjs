@@ -183,3 +183,10 @@ test("calculator boundaries 0/50/51/75/76/200/201, empty and negative", () => {
   assert.equal(budgetUnits(331.28, opts).units, 50);
   assert.equal(budgetUnits(369.87, opts).units, 51);
 });
+test("v11 regression fixtures and postpaid rebate", () => {
+  const expected = [[50,23150],[51,26826],[60,31560],[75,39450],[76,40300],[100,60700],[200,145700],[300,236700],[600,633100],[700,806600]];
+  for (const [u,e] of expected) assert.equal(bill(u).energy, e, String(u));
+  assert.equal(bill(100).rebate, 0);
+  assert.ok(bill(100,{pre:true}).rebate > 0);
+  assert.equal(units(1000,1,2,30,100), 60);
+});

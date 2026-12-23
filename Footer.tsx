@@ -14,6 +14,7 @@ const columns = [
     icon: Calculator,
     title: ["Calculators", "ক্যালকুলেটর"],
     links: [
+      ["calculators", "All calculators", "সব ক্যালকুলেটর"],
       ["electricity-bill-to-units", "Taka to units", "টাকা থেকে ইউনিট"],
       ["meter-reading-calculator", "Meter reading", "মিটার রিডিং"],
       ["appliance-calculator", "Appliance costs", "যন্ত্রের খরচ"],
@@ -49,7 +50,7 @@ const columns = [
   },
 ];
 export default function Footer({ path = "" }: { path?: string }) {
-  const bn = path === "bn",
+  const bn = (path === "bn" || path.startsWith("bn/")),
     i = bn ? 1 : 0,
     year = currentYear(bn);
   return (
@@ -84,16 +85,16 @@ export default function Footer({ path = "" }: { path?: string }) {
             <Clear bn={bn} />
             {bn && (
               <p>
-                নিচের লিংকগুলো ইংরেজি পেজে যাবে; সেখানে উপরের বাংলা বোতাম চাপলে পুরো পেজ বাংলায় দেখা যাবে। <a href="/">English home</a>
+                ক্যালকুলেটর ও ব্লগের লিংক বাংলায় যাবে; বাকি পেজ ইংরেজিতে, সেখানে উপরের বাংলা বোতাম চাপলে পুরো পেজ বাংলায় দেখা যাবে। <a href="/">English home</a>
               </p>
             )}
           </div>
           {columns.map(({ icon: Icon, title, links }) => (
             <div key={title[0]}>
-              <h2>
+              <h3>
                 <Icon aria-hidden />
                 {title[i]}
-              </h2>
+              </h3>
               <ul>
                 {links.map(([slug, en, local]) => (
                   <li key={slug}>
@@ -106,7 +107,15 @@ export default function Footer({ path = "" }: { path?: string }) {
                           ? "faq"
                           : undefined
                       }
-                      href={"/" + slug}
+                      href={
+                        bn &&
+                        (slug === "blog" ||
+                          slug.endsWith("calculator") ||
+                          slug === "bill-comparison" ||
+                          slug === "electricity-bill-to-units")
+                          ? "/bn/" + slug
+                          : "/" + slug
+                      }
                     >
                       {bn ? local : en}
                     </a>

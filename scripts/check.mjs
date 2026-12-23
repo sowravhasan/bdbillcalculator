@@ -42,8 +42,9 @@ try {
         "load-shedding",
       ])
         assert.ok(d.getElementById("category-" + key), key);
-    if (p.startsWith("/blog/") || p === "/blog")
+    if ((p.startsWith("/blog/") && !p.startsWith("/blog/page/")) || p === "/blog")
       assert.ok(d.getElementById("faq"), p);
+    assert.ok(!d.querySelector("main").textContent.includes("\u2014"), "em dash " + p);
     if (p === "/") {
       for (const id of legacy.anchors)
         assert.ok(d.getElementById(id), "Missing legacy anchor " + id);
@@ -68,7 +69,7 @@ try {
       assert.ok(meta("keywords"), "Missing legacy keyword metadata on " + p);
       assert.ok(!/noindex/i.test(meta("robots") || ""));
     }
-    assert.equal(d.documentElement.lang, p === "/bn" ? "bn" : "en");
+    assert.equal(d.documentElement.lang, p === "/bn" || p.startsWith("/bn/") ? "bn" : "en", p);
     assert.ok(!meta("robots")?.includes("noindex"));
     assert.ok(
       meta("description") &&
@@ -89,7 +90,13 @@ try {
       assert.ok(a, p);
       if (a.startsWith("#")) assert.ok(d.getElementById(a.slice(1)), p + a);
       if (a.startsWith("/"))
-        assert.ok(paths.includes(a) || a === "/feed.xml" || a === "/ads.txt", p + " " + a);
+        assert.ok(
+          paths.includes(a.split("#")[0]) ||
+            a === "/feed.xml" ||
+            a === "/ads.txt" ||
+            /^\/blog\/page\/[2-5]$/.test(a),
+          p + " " + a,
+        );
       if (a.startsWith("https:")) external.add(a);
     }
     for (const a of d.querySelectorAll("img")) {
@@ -121,6 +128,20 @@ try {
     assert.equal(r.headers.get("location"), target, p);
     assert.equal((await get(target)).status, 200, target);
     assert.ok(paths.includes(target.split("?")[0]), target);
+  }
+  for (const f of ["app/[[...slug]]/page.tsx", "Calculator.tsx", "Desk.tsx", "ServicePages.tsx", "BelowFold.tsx", "content.ts", "site.ts", "cases.txt", "notes.txt"])
+    assert.ok(!read("../" + f).includes("\u2014"), "em dash in " + f);
+  const feed = read("feed.xml");
+  const pubDates = [...feed.matchAll(/<pubDate>([^<]+)<\/pubDate>/g)].map((m) => Date.parse(m[1]));
+  assert.equal(pubDates.length, 40);
+  assert.ok(pubDates.every((d, i) => i === 0 || pubDates[i - 1] >= d), "RSS not newest first");
+  assert.ok(!read("sitemap.xml").includes("/blog/page/"), "pagination in XML sitemap");
+  for (const p of ["/blog/page/2", "/blog/page/3", "/blog/page/4", "/blog/page/5", "/bn/blog"]) {
+    const r = await get(p);
+    assert.equal(r.status, 200, p);
+    const { document: d } = parseHTML(await r.text());
+    assert.equal(d.querySelector("link[rel=canonical]").href, site + p);
+    assert.equal(d.querySelectorAll("h1").length, 1, p);
   }
   console.log(
     "Preservation passed for",

@@ -12,7 +12,7 @@ export default async function Layout({
   params: Promise<{ slug?: string[] }>;
 }) {
   const path = (await params).slug?.join("/") || "",
-    bn = path === "bn";
+    bn = (path === "bn" || path.startsWith("bn/"));
   return (
     <html lang={bn ? "bn" : "en"} suppressHydrationWarning>
       <body id="top">

@@ -199,13 +199,13 @@ export function ask(input: string, forceBn = false) {
         provider.organization +
           " public helpline " +
           provider.public_phone +
-          " (checked 22 December 2026; hours and call cost unconfirmed). For an outage or billing problem, keep the complaint reference. Meter codes and service-area boundaries are unverified here — confirm them with " +
+          " (checked 22 December 2026; hours and call cost unconfirmed). For an outage or billing problem, keep the complaint reference. Meter codes and service-area boundaries are unverified here, confirm them with " +
           provider.organization +
           ".",
         bareNames[provider.id] +
           " সরকারি হেল্পলাইন " +
           provider.public_phone +
-          " (২২ ডিসেম্বর ২০২৬ যাচাই; সময় ও কল খরচ অনিশ্চিত)। বিদ্যুৎ না থাকলে বা বিলে সমস্যা হলে অভিযোগ নম্বর রাখুন। মিটার কোড ও সেবা এলাকার সীমানা এখানে যাচাই করা নয় — সংস্থার কাছে মিলিয়ে নিন।",
+          " (২২ ডিসেম্বর ২০২৬ যাচাই; সময় ও কল খরচ অনিশ্চিত)। বিদ্যুৎ না থাকলে বা বিলে সমস্যা হলে অভিযোগ নম্বর রাখুন। মিটার কোড ও সেবা এলাকার সীমানা এখানে যাচাই করা নয়, সংস্থার কাছে মিলিয়ে নিন।",
       ),
       refs: getSources(["power"]),
       page: "/services/hotlines",

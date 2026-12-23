@@ -1491,3 +1491,5 @@ body {
 ins.adsbygoogle{display:block;min-height:280px}
 .google-auto-placed{min-height:280px;contain:layout style}
 iframe[id^="aswift_"],iframe[name^="aswift_"]{max-width:100%}
+.avatarInitials{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--accent,#134be0);color:#fff;font-weight:700;font-size:22px;vertical-align:middle;margin-right:12px}
+form textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit}

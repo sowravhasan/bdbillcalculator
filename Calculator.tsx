@@ -99,7 +99,7 @@ export default function Calculator({
   useEffect(() => {
     const q = new URLSearchParams(location.search),
       p = q.get("provider");
-    if (p && providers.includes(p)) A(p);
+    const norm=p?.toUpperCase(); const match=providers.find(x=>x.toUpperCase()===norm||x.toUpperCase().startsWith(norm+" ")); if(match) A(match);
     if (q.get("mode") === "appliances") M(2);
     try {
       const list = JSON.parse(localStorage.bdb || "[]");
@@ -875,8 +875,8 @@ export default function Calculator({
                     {field(
                       "rent",
                       t(
-                        "Meter rent (৳, example — use your bill)",
-                        "মিটার ভাড়া (৳, উদাহরণ — বিল দেখুন)",
+                        "Meter rent (৳, example, use your bill)",
+                        "মিটার ভাড়া (৳, উদাহরণ, বিল দেখুন)",
                       ),
                     )}
                     {field("demand", t("Demand (৳/kW)", "ডিমান্ড (৳/কিলোওয়াট)"))}
@@ -978,8 +978,8 @@ export default function Calculator({
                 </p>
                 <p>
                   {t(
-                    "Tariff: residential LT-A from June 2026, documents checked 22 December 2026. No newer retail order was found in that check, so any later change is unverified here — confirm with your distributor.",
-                    "দর: জুন ২০২৬ থেকে আবাসিক এলটি-এ, নথি যাচাই ২২ ডিসেম্বর ২০২৬। ওই যাচাইয়ে নতুন খুচরা আদেশ পাওয়া যায়নি, তাই পরের কোনো পরিবর্তন এখানে যাচাই করা নয় — সংস্থার কাছে মিলিয়ে নিন।",
+                    "Tariff: residential LT-A from June 2026, documents checked 22 December 2026. No newer retail order was found in that check, so any later change is unverified here, confirm with your distributor.",
+                    "দর: জুন ২০২৬ থেকে আবাসিক এলটি-এ, নথি যাচাই ২২ ডিসেম্বর ২০২৬। ওই যাচাইয়ে নতুন খুচরা আদেশ পাওয়া যায়নি, তাই পরের কোনো পরিবর্তন এখানে যাচাই করা নয়, সংস্থার কাছে মিলিয়ে নিন।",
                   )}
                 </p>
               </details>
@@ -1000,7 +1000,7 @@ export default function Calculator({
                       "এক মাসের তথ্য দিন। বিল দেখে ভাড়া ও লাইফলাইন যাচাই করুন। ফল স্বয়ংক্রিয়ভাবে বদলায়।",
                     )}
             </p>
-            <a href={bn ? "#rates" : "/methodology"}>
+            <a href={bn ? (home ? "#rates" : "/bn#rates") : "/methodology"}>
               {t("How we calculate", "হিসাবের নিয়ম")} →
             </a>
           </div>

@@ -92,7 +92,7 @@ export function Assistant({ bn = false }) {
   const result = sent ? ask(sent, bnMode) : null;
   return (
     <section className="desk">
-      <h2>{bn ? "বিদ্যুৎ সহায়িকা" : "Ask the electricity guide"}</h2>
+      <h2>{bn ? "বিদ্যুৎ সহায়িকা" : "Ask in English, Bangla or Banglish"}</h2>
       <p>
         English · বাংলা · Banglish ·{" "}
         {bn
@@ -181,7 +181,7 @@ export function Finder({ full = false }) {
       );
   return (
     <section className="desk">
-      <h2>Who supplies my electricity?</h2>
+      <h2>Check the name printed on your statement</h2>
       {input(
         "Name or logo on the bill · e.g. DESCO, Polli Biddut or Comilla PBS-3",
         q,
@@ -427,7 +427,7 @@ export function Explorer() {
                     p.length === 4 ? p[2] : null,
                     p.length > 1 ? p.at(-1) : null,
                   ].map((r, i) => (
-                    <td key={i}>{r ? cash(r) : !i ? "Slabs" : "—"}</td>
+                    <td key={i}>{r ? cash(r) : !i ? "Slabs" : "-"}</td>
                   ))}
                   <td>{x.demand}</td>
                 </tr>

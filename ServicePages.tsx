@@ -1,4 +1,28 @@
 import { tasks } from "./services";
+import { serviceGuides, type Guide } from "./content";
+export function GuideBlock({ guide }: { guide: Guide }) {
+  return (
+    <section>
+      <h2>How to use this page</h2>
+      <p>{guide.intent}</p>
+      <h3>Formula and method</h3>
+      <p>{guide.formula}</p>
+      <h3>Worked example</h3>
+      <p>{guide.example}</p>
+      <h3>What to enter or prepare</h3>
+      <ul>{guide.inputs.map((x) => <li key={x}>{x}</li>)}</ul>
+      <h3>Assumptions and limitations</h3>
+      <p>{guide.limits}</p>
+      <h3>Questions</h3>
+      {guide.faqs.map(([q, a]) => (
+        <details key={q}><summary>{q}</summary><p>{a}</p></details>
+      ))}
+      <div className="links">
+        {guide.links.map(([href, label]) => <a key={href} href={href}>{label}</a>)}
+      </div>
+    </section>
+  );
+}
 import {
   Assistant,
   Cite,
@@ -37,7 +61,7 @@ export function Tasks({ bn = false }) {
           return (
             <a key={key} href={"/services/" + key}>
               <Icon aria-hidden />
-              {bn ? local + " (EN)" : title}
+              {bn ? local : title}
             </a>
           );
         })}
@@ -168,7 +192,7 @@ export function ServicePage({ path }: { path: string }) {
               Worked example: the main meter records 320 units. Room A reports
               120, Room B reports 160 and measured common use (pump, stairs)
               is 25, leaving 15 units unexplained. Do not price a tenant
-              share until that gap is explained — a room read three days
+              share until that gap is explained, a room read three days
               early at five units a day would explain it exactly. If the
               rooms then agree to split only the measured common use equally,
               the allocated totals are 132.5 and 172.5 units. Pricing each
@@ -208,7 +232,7 @@ export function ServicePage({ path }: { path: string }) {
             Check whether your device expects a private keypad token, card
             transfer or remote posting. Confirm the model and receipt status
             with support. For a smart meter check whether the displayed register
-            is taka or kWh. Meter balance codes are unverified here — no
+            is taka or kWh. Meter balance codes are unverified here, no
             verified manual for your exact model is loaded, so ask your
             distributor before entering any code. Never share a token, open a
             cover or try undocumented codes.
@@ -264,6 +288,7 @@ export function ServicePage({ path }: { path: string }) {
             ))}
         </section>
       )}
+      {k && serviceGuides[k] && <GuideBlock guide={serviceGuides[k]} />}
       {k && <a href="/services">All services →</a>}
     </>
   );

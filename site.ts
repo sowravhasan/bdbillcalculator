@@ -1,7 +1,30 @@
 import { currentYear } from "./calendar";
 import { servicePages } from "./services";
 import old from "./original.json";
+import expansionsData from "./expansions.json";
+export const expansions: Record<string, [string, string][]> =
+  expansionsData as unknown as Record<string, [string, string][]>;
 import fs from "node:fs";
+import bnArticles from "./data/bn/articles.json";
+import bnPages from "./data/bn/pages.json";
+import bnUi from "./data/bn/ui.json";
+import bnGenerated from "./data/bn/generated.json";
+export const bnDict: Record<string, string> = {
+  ...(bnGenerated as Record<string, string>),
+  ...(bnUi as Record<string, string>),
+  ...(bnPages as Record<string, string>),
+  ...(bnArticles as Record<string, string>),
+};
+export const tr = (text: string) => bnDict[text] || text;
+export const bnToolNames: Record<string, [string, string]> = {
+  "meter-reading-calculator": ["মিটার রিডিং ক্যালকুলেটর", "শুরুর ও শেষের রিডিং থেকে ব্যবহৃত ইউনিট হিসাব করুন, গুণকসহ।"],
+  "appliance-calculator": ["যন্ত্রের বিদ্যুৎ খরচ ক্যালকুলেটর", "ওয়াট, ঘণ্টা ও দিন থেকে প্রতিটি যন্ত্রের মাসিক ইউনিট ও খরচ দেখুন।"],
+  "prepaid-calculator": ["প্রিপেইড রিচার্জ ক্যালকুলেটর", "রিচার্জের টাকা থেকে ভ্যাট ও ফি বাদ দিয়ে অবশিষ্ট ক্রেডিট মিলিয়ে দেখুন।"],
+  "bill-comparison": ["মাসিক বিল তুলনা", "দুই মাসের বিল দিন অনুযায়ী মিলিয়ে প্রকৃত পার্থক্য দেখুন।"],
+  "ips-calculator": ["আইপিএস ব্যাকআপ ক্যালকুলেটর", "ব্যাটারির ভোল্ট, অ্যাম্পিয়ার-ঘণ্টা ও লোড থেকে ব্যাকআপ সময় হিসাব করুন।"],
+  "solar-calculator": ["ছাদের সৌরবিদ্যুৎ হিসাব", "প্যানেলের উৎপাদন, নিজের ব্যবহার ও খরচ ফেরতের সময় অনুমান করুন।"],
+  "electricity-bill-to-units": ["টাকা থেকে ইউনিট ক্যালকুলেটর", "মাসিক বাজেট বা বিলের টাকায় কত ইউনিট পাওয়া যায় তা দেখুন।"],
+};
 export const origin = "https://bdbillcalculator.netlify.app";
 export const pub = "ca-pub-1255729468967104";
 export const email = "sowravhasan101@gmail.com";
@@ -43,7 +66,8 @@ export const posts = fs
           (
             line +
             (notes[slug]?.join(" ") || "") +
-            JSON.stringify(previous[path] || "")
+            JSON.stringify(previous[path] || "") +
+            JSON.stringify(expansions[slug] || "")
           ).split(/\s+/).length / 200,
         ),
       ),
@@ -95,8 +119,12 @@ export const pages: Record<string, string[]> = {
     "বাংলাদেশ বিদ্যুৎ বিল ক্যালকুলেটর " + currentYear(true),
     "ইউনিট, মিটার রিডিং বা যন্ত্রের ব্যবহার থেকে মাসিক খরচ হিসাব করুন।",
   ],
+  calculators: [
+    "Electricity Calculators for Bangladesh",
+    "All BD Bill Calculator tools in one place: meter reading, appliance cost, prepaid recharge, bill comparison, IPS backup, rooftop solar and bill to units.",
+  ],
   blog: [
-    "Energy Saving Tips and Electricity Guides | Blog",
+    "Energy Saving Tips & Guides",
     "Explore household bills, appliance measurements and energy decisions in Bangladesh.",
   ],
   "energy-tips": [
@@ -159,6 +187,32 @@ export const pages: Record<string, string[]> = {
     "Site directory",
     "Browse the calculators, electricity references, editorial policies and all household guides.",
   ],
+  "blog/page/2": [
+    "Electricity Guides, Page 2",
+    "Bangladesh electricity guides, page 2 of 5: bills, meters, appliances and saving, with worked examples.",
+  ],
+  "blog/page/3": [
+    "Electricity Guides, Page 3",
+    "Bangladesh electricity guides, page 3 of 5: bills, meters, appliances and saving, with worked examples.",
+  ],
+  "blog/page/4": [
+    "Electricity Guides, Page 4",
+    "Bangladesh electricity guides, page 4 of 5: bills, meters, appliances and saving, with worked examples.",
+  ],
+  "blog/page/5": [
+    "Electricity Guides, Page 5",
+    "Bangladesh electricity guides, page 5 of 5: bills, meters, appliances and saving, with worked examples.",
+  ],
+  "bn/blog": [
+    "বিদ্যুৎ সহায়িকা ও সাশ্রয়ের উপায়",
+    "বাংলাদেশের বাসাবাড়ির বিল, মিটার, যন্ত্র ও সাশ্রয় নিয়ে বাংলায় সব সহায়িকা এক জায়গায়।",
+  ],
+  ...Object.fromEntries(
+    Object.entries(bnToolNames).map(([k, v]) => ["bn/" + k, v]),
+  ),
+  ...Object.fromEntries(
+    posts.map((p) => ["bn/" + p.path, [tr(p.title), tr(p.intro)]]),
+  ),
   ...tools,
   ...servicePages,
   ...Object.fromEntries(posts.map((p) => [p.path, [p.title, p.intro]])),

@@ -9,3 +9,11 @@
 /terms-of-service /terms 301
 /articles/* /blog/:splat 301
 /posts/* /blog/:splat 301
+/appliance-cost-calculator /appliance-calculator 301
+/prepaid-recharge-calculator /prepaid-calculator 301
+/ips-backup-calculator /ips-calculator 301
+/services/load-shedding /services/hotlines 301
+/services/smart /services/saving 301
+/services/solar /solar-calculator 301
+/nesco-calculator /?provider=NESCO 301
+/palli-bidyut-calculator /?provider=BREB 301
