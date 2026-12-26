@@ -1,46 +1,47 @@
-# BD Electricity, Bangladesh Electricity Bill Calculator
+# BD Bill Calculator
 
-**Live:** https://bdbillcalculator.netlify.app/
-**Built by [Sowrav Hasan](https://sowravhasan.pages.dev/)**, AI Automation & Web Developer, Bangladesh.
-Creator of [Pixira](https://pixira.pages.dev/) · [GitHub](https://github.com/sowravhasan) · [LinkedIn](https://www.linkedin.com/in/sowrav-hasan/) · [Fiverr](https://www.fiverr.com/sowrav_hasan)
+[Open the calculator](https://bdbillcalculator.netlify.app/) · English / বাংলা · Built by [Sowrav Hasan](https://sowravhasan.pages.dev/)
 
-A free, bilingual (English / বাংলা) electricity bill calculator and A–Z guide for Bangladesh. Estimate your monthly bill before it arrives, understand unit prices and tariff slabs, find your distributor, and solve common billing and meter problems, no sign-up, no account number needed.
+BD Bill Calculator helps households in Bangladesh estimate their electricity bill, understand prepaid deductions, and plan how much electricity they can use on a monthly budget. It shows how the cost of electricity, demand charges, meter rent, and VAT contribute to the total.
 
-## Features
+## How to use it
 
-- **Bill calculator**, residential, commercial and other customer classes; prepaid and postpaid meters; unit-based slab pricing with VAT and demand charges
-- **75 pages**, 40 blog articles plus calculators, tariff/rate pages, service guides, area/distributor pages, FAQ and an Electricity A–Z directory
-- **Bilingual**, full English and বাংলা versions with a language switch, including Banglish search terms (polli bidyut, current bill, load shedding, মিটারে টাকা ঢুকেনি)
-- **Distributor finder**, DPDC, DESCO, NESCO, WZPDCL, BREB/Palli Bidyut and more, with emergency and help contacts reachable from every page
-- **Guides**, meter reading, bill correction, new connection, load increase, prepaid recharge problems, solar, energy-saving tips and safety
-- **SEO-preserved migration**, original ranking URLs, keyword targeting, titles, structured data, Google verification and AdSense integration carried over from the legacy site
-- **Fast and private**, Next.js static export, works on low-bandwidth phones, calculations run in your browser
+1. Choose a mode based on what you have, such as a meter reading, a prepaid receipt, or a budget in taka.
+2. Select your distributor and review the settings for your connection. Use the billing period, sanctioned load, meter rent, and VAT from your statement where applicable.
+3. Change an input to see the estimate update. Open the slab breakdown to see how units are priced, or use PDF, CSV, or Print to keep a copy of the bill estimate.
 
-## Tech stack
+| Mode | What to enter | What you can learn |
+| --- | --- | --- |
+| Units | Monthly consumption in kWh and, optionally, your printed bill total | See which charges account for the difference between the energy cost and the amount due. |
+| Meter | Previous and current readings, plus the meter multiplier | Check how many units you used between readings. |
+| Appliances | Watts, quantity, hours per day, and days used | See which appliances contribute most to consumption and try a shorter schedule. |
+| Recharge | Prepaid top-up amount and units already used this month | Estimate how much of the payment goes toward electricity after deductions. |
+| Compare | Units and billing days for two periods | Check whether a higher bill coincides with higher usage or a longer billing period. |
+| Budget | A monthly spending limit in taka | Turn a spending goal into an estimated allowance in kWh. |
 
-- Next.js (static export) + React + TypeScript
-- Deployed on Netlify (GitHub → Netlify auto-deploy)
+The distributor menu includes BPDB, DESCO, DPDC, BREB / Palli Bidyut, WZPDCL, and NESCO.
 
-## Run locally
+## What a 100-unit bill can look like
 
-Use Node 24 and npm.
+Try **Units** with BPDB, residential postpaid, 100 kWh over 30 days, and a sanctioned load of 2 kW. Under the calculator’s June 2026 LT-A example, with no meter rent, arrears, or adjustments, the estimate is **৳725.55**.
 
-    npm ci
-    npm run dev        # http://localhost:3000
+| Charge | Amount |
+| --- | ---: |
+| Electricity used | ৳607.00 |
+| Demand charge at ৳42 per kW × 2 kW | ৳84.00 |
+| Example VAT at 5% of ৳691.00 | ৳34.55 |
+| **Estimated total** | **৳725.55** |
 
-Production:
+In this example, the total is ৳118.55 above the energy charge. If you want to see what cutting consumption could save, compare 100 and 90 kWh with the same settings. The energy charge changes while the demand charge stays the same.
 
-    npm run build      # static site in out/
-    npm run preview    # http://127.0.0.1:3100
+These figures illustrate the calculator’s assumptions. Your distributor’s statement determines what you owe. Check the [calculation method](https://bdbillcalculator.netlify.app/methodology) and use your actual charges when comparing bills.
 
-Press Ctrl+C to stop. No account credentials are needed to build.
+## Developer note
 
-Security headers live only in `public/_headers`, see [docs/security-headers.md](docs/security-headers.md) and run `npm run check:headers`. AdSense script (`ca-pub-1255729468967104`) loads on home + article pages for Google review/ad serving; approval is Google's decision and is not guaranteed. Bangla: every page has a বাংলা toggle (in-page translation, same 75 URLs); audit with `npm run check:bn` after a build.
+Built with Next.js and TypeScript and hosted on Netlify. Run `npm ci` and `npm run dev` for local development. Run `npm run build` to generate `out/` and `npm run preview` to inspect the production build. After building, run `npm run check:bn` and `npm run check:headers` to check Bangla coverage and security headers.
 
-## Credit
+## Creator
 
-Designed and built by **Sowrav Hasan**, [portfolio](https://sowravhasan.pages.dev/).
+Designed and built by **Sowrav Hasan**, an AI automation and web developer based in Bangladesh, to help households understand their bills and make informed decisions about electricity use.
 
-## Project structure
-
-- `app/` routes, `src/components/` UI, `src/lib/` logic, `data/` content data, `public/` static files, `scripts/` checks, `docs/` notes and changelogs.
+[Portfolio](https://sowravhasan.pages.dev/) · [GitHub](https://github.com/sowravhasan) · [Pixira](https://pixira.pages.dev/)
